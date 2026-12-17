@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "units": "probabilities in percentage points, positive places gained = improvement",
+  "consecutive": [],
+  "matchdays": [],
+  "weekly": [],
+  "allDivisionsByCutoff": [],
+  "allDivisionsWeekly": []
+}

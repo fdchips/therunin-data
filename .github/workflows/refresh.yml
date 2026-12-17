@@ -1,0 +1,49 @@
+name: Update validated EFL data
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 5,11,16,19,22 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: runin-archive
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: Extract verified initial archive once
+        if: hashFiles('runin-initial.zip') != ''
+        run: |
+          set -eu
+          test ! -e store
+          echo '04c7d2f3df76729b7bafcb48165a5b838a1298fda3e00724aeeccf1a01c2c147  runin-initial.zip' | sha256sum --check
+          unzip -q runin-initial.zip
+          node update.mjs verify
+          git add -- dist inputs lib store exports SOURCES.md update.mjs
+          git rm -- runin-initial.zip
+      - name: Check existing records
+        run: node update.mjs verify
+      - name: Refresh and preserve successful divisions
+        shell: bash
+        run: |
+          set -euo pipefail
+          status=0
+          node update.mjs refresh || status=$?
+          node update.mjs verify
+          node update.mjs export
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- store exports
+          if ! git diff --cached --quiet; then
+            git commit -m "Validated EFL data $(date -u +%FT%TZ)"
+            git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+          fi
+          exit "$status"

@@ -5,23 +5,23 @@
     {
       "division": "eng-championship",
       "results": {
-        "url": "https://en.wikipedia.org/wiki/2026–27_EFL_Championship?oldid=1392296978",
-        "asOf": "2026-12-18",
-        "checked": "2026-12-19T10:53:37.330Z"
+        "url": "https://en.wikipedia.org/wiki/2026–27_EFL_Championship?oldid=1392388112",
+        "asOf": "2026-12-19",
+        "checked": "2026-12-19T15:57:29.053Z"
       },
       "leaders": [
         {
-          "checked": "2026-12-19T10:53:37.330Z",
-          "url": "https://en.wikipedia.org/wiki/2026–27_EFL_Championship?oldid=1392296978"
+          "checked": "2026-12-19T15:57:29.053Z",
+          "url": "https://en.wikipedia.org/wiki/2026–27_EFL_Championship?oldid=1392388112"
         },
         {
-          "checked": "2026-12-19T10:53:37.330Z",
-          "url": "https://en.wikipedia.org/wiki/2026–27_EFL_Championship?oldid=1392296978"
+          "checked": "2026-12-19T15:57:29.053Z",
+          "url": "https://en.wikipedia.org/wiki/2026–27_EFL_Championship?oldid=1392388112"
         }
       ],
       "openFootball": {
         "url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.2.json",
-        "checked": "2026-12-19T10:53:37.330Z"
+        "checked": "2026-12-19T15:57:29.053Z"
       },
       "clubPages": [],
       "roster": null
@@ -31,11 +31,11 @@
       "results": {
         "url": "https://en.wikipedia.org/wiki/2026–27_EFL_League_One?oldid=1392285769",
         "asOf": "2026-12-18",
-        "checked": "2026-12-19T10:53:37.772Z"
+        "checked": "2026-12-19T15:57:29.696Z"
       },
       "leaders": [
         {
-          "checked": "2026-12-19T10:53:37.772Z",
+          "checked": "2026-12-19T15:57:29.696Z",
           "url": "https://en.wikipedia.org/wiki/2026–27_EFL_League_One?oldid=1392285769"
         },
         null
@@ -194,15 +194,15 @@
       "results": {
         "url": "https://en.wikipedia.org/wiki/2026–27_EFL_League_Two?oldid=1392130776",
         "asOf": "2026-12-17",
-        "checked": "2026-12-19T10:53:39.368Z"
+        "checked": "2026-12-19T15:57:31.923Z"
       },
       "leaders": [
         {
-          "checked": "2026-12-19T10:53:39.368Z",
+          "checked": "2026-12-19T15:57:31.923Z",
           "url": "https://en.wikipedia.org/wiki/2026–27_EFL_League_Two?oldid=1392130776"
         },
         {
-          "checked": "2026-12-19T10:53:39.368Z",
+          "checked": "2026-12-19T15:57:31.923Z",
           "url": "https://en.wikipedia.org/wiki/2026–27_EFL_League_Two?oldid=1392130776"
         }
       ],

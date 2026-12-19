@@ -1350,6 +1350,719 @@
     },
     {
       "season": "2026-27",
+      "division": "eng-championship",
+      "series": "54bf4eeca7637e5c5e33a8928af977d3eaa4103b157814d5fc20fc7b4ce5133b",
+      "from": "b4e1fbb1ebbf51a65b597bd7300aa4ffbc18a0ba2337cb92ed07d1367b6afbf7",
+      "to": "2ed8ff856579172265ac78f6d7c25b52b35ee98e2537bf9d0bac1422d1780830",
+      "fromDate": "2026-12-19",
+      "toDate": "2026-12-19",
+      "fromRecorded": "2026-12-19T15:57:38.733Z",
+      "toRecorded": "2026-12-19T19:55:45.994Z",
+      "trigger": [
+        "results"
+      ],
+      "resultCount": 6,
+      "clubs": [
+        {
+          "clubId": "eng-middlesbrough",
+          "name": "Middlesbrough",
+          "playedChange": 1,
+          "projectedPoints": 1.41766,
+          "placesGained": 0,
+          "meanPlacesGained": 0.42447,
+          "promotionPP": 8.51,
+          "relegationPP": 0,
+          "titlePP": 12.077,
+          "playoffsPP": -9.889,
+          "automaticPP": 10.522
+        },
+        {
+          "clubId": "eng-west-bromwich-albion",
+          "name": "West Brom",
+          "playedChange": 0,
+          "projectedPoints": 0.03773,
+          "placesGained": 1,
+          "meanPlacesGained": 0.0531,
+          "promotionPP": 2.121,
+          "relegationPP": 0,
+          "titlePP": 1.187,
+          "playoffsPP": -3.098,
+          "automaticPP": 2.868
+        },
+        {
+          "clubId": "eng-wolverhampton-wanderers",
+          "name": "Wolves",
+          "playedChange": 1,
+          "projectedPoints": -2.71848,
+          "placesGained": -1,
+          "meanPlacesGained": -0.80593,
+          "promotionPP": -14.823,
+          "relegationPP": 0,
+          "titlePP": -13.455,
+          "playoffsPP": 13.979,
+          "automaticPP": -16.437
+        },
+        {
+          "clubId": "eng-stoke-city",
+          "name": "Stoke",
+          "playedChange": 1,
+          "projectedPoints": -0.72507,
+          "placesGained": 0,
+          "meanPlacesGained": -0.27038,
+          "promotionPP": -2.608,
+          "relegationPP": 0,
+          "titlePP": -1.209,
+          "playoffsPP": -0.031,
+          "automaticPP": -2.068
+        },
+        {
+          "clubId": "eng-west-ham-united",
+          "name": "West Ham",
+          "playedChange": 0,
+          "projectedPoints": 0.00139,
+          "placesGained": 0,
+          "meanPlacesGained": -0.00465,
+          "promotionPP": 0.692,
+          "relegationPP": 0,
+          "titlePP": 0.081,
+          "playoffsPP": -1.455,
+          "automaticPP": 0.741
+        },
+        {
+          "clubId": "eng-southampton",
+          "name": "Southampton",
+          "playedChange": 1,
+          "projectedPoints": 1.36503,
+          "placesGained": 1,
+          "meanPlacesGained": 0.62347,
+          "promotionPP": 4.163,
+          "relegationPP": 0,
+          "titlePP": 0.874,
+          "playoffsPP": 3.704,
+          "automaticPP": 2.752
+        },
+        {
+          "clubId": "eng-birmingham-city",
+          "name": "Birmingham",
+          "playedChange": 0,
+          "projectedPoints": 0.06066,
+          "placesGained": -1,
+          "meanPlacesGained": 0.01387,
+          "promotionPP": 0.789,
+          "relegationPP": 0,
+          "titlePP": 0.267,
+          "playoffsPP": -1.218,
+          "automaticPP": 0.76
+        },
+        {
+          "clubId": "eng-swansea-city",
+          "name": "Swansea",
+          "playedChange": 0,
+          "projectedPoints": 0.01152,
+          "placesGained": 0,
+          "meanPlacesGained": -0.03082,
+          "promotionPP": 0.279,
+          "relegationPP": 0,
+          "titlePP": 0.029,
+          "playoffsPP": -1.375,
+          "automaticPP": 0.217
+        },
+        {
+          "clubId": "eng-norwich-city",
+          "name": "Norwich",
+          "playedChange": 1,
+          "projectedPoints": 2.39559,
+          "placesGained": 2,
+          "meanPlacesGained": 1.19575,
+          "promotionPP": 3.236,
+          "relegationPP": -0.009,
+          "titlePP": 0.313,
+          "playoffsPP": 12.337,
+          "automaticPP": 1.128
+        },
+        {
+          "clubId": "eng-sheffield-united",
+          "name": "Sheffield United",
+          "playedChange": 0,
+          "projectedPoints": 0.02232,
+          "placesGained": 0,
+          "meanPlacesGained": -0.02844,
+          "promotionPP": -0.158,
+          "relegationPP": 0,
+          "titlePP": 0.042,
+          "playoffsPP": -0.919,
+          "automaticPP": 0.11
+        },
+        {
+          "clubId": "eng-queens-park-rangers",
+          "name": "QPR",
+          "playedChange": 1,
+          "projectedPoints": -1.93599,
+          "placesGained": -2,
+          "meanPlacesGained": -1.01006,
+          "promotionPP": -2.481,
+          "relegationPP": 0.004,
+          "titlePP": -0.243,
+          "playoffsPP": -11.906,
+          "automaticPP": -0.742
+        },
+        {
+          "clubId": "eng-wrexham",
+          "name": "Wrexham",
+          "playedChange": 1,
+          "projectedPoints": 2.1624,
+          "placesGained": 0,
+          "meanPlacesGained": 1.02919,
+          "promotionPP": 0.782,
+          "relegationPP": -0.04,
+          "titlePP": 0.042,
+          "playoffsPP": 6.418,
+          "automaticPP": 0.183
+        },
+        {
+          "clubId": "eng-portsmouth",
+          "name": "Portsmouth",
+          "playedChange": 1,
+          "projectedPoints": -1.47667,
+          "placesGained": 0,
+          "meanPlacesGained": -0.71014,
+          "promotionPP": -0.301,
+          "relegationPP": 0.055,
+          "titlePP": -0.007,
+          "playoffsPP": -3.666,
+          "automaticPP": -0.026
+        },
+        {
+          "clubId": "eng-cardiff-city",
+          "name": "Cardiff",
+          "playedChange": 0,
+          "projectedPoints": 0.07966,
+          "placesGained": 1,
+          "meanPlacesGained": 0.02526,
+          "promotionPP": -0.013,
+          "relegationPP": -0.015,
+          "titlePP": -0.003,
+          "playoffsPP": -0.24,
+          "automaticPP": 0
+        },
+        {
+          "clubId": "eng-bolton-wanderers",
+          "name": "Bolton",
+          "playedChange": 0,
+          "projectedPoints": 0.06156,
+          "placesGained": 1,
+          "meanPlacesGained": 0.03199,
+          "promotionPP": 0.004,
+          "relegationPP": -0.035,
+          "titlePP": 0.006,
+          "playoffsPP": -0.101,
+          "automaticPP": 0.008
+        },
+        {
+          "clubId": "eng-blackburn-rovers",
+          "name": "Blackburn",
+          "playedChange": 1,
+          "projectedPoints": -1.25339,
+          "placesGained": -2,
+          "meanPlacesGained": -0.58829,
+          "promotionPP": -0.181,
+          "relegationPP": 0.086,
+          "titlePP": -0.001,
+          "playoffsPP": -2.425,
+          "automaticPP": -0.016
+        },
+        {
+          "clubId": "eng-millwall",
+          "name": "Millwall",
+          "playedChange": 0,
+          "projectedPoints": 0.0341,
+          "placesGained": 0,
+          "meanPlacesGained": 0.02379,
+          "promotionPP": -0.005,
+          "relegationPP": 0.022,
+          "titlePP": 0,
+          "playoffsPP": -0.042,
+          "automaticPP": 0
+        },
+        {
+          "clubId": "eng-charlton-athletic",
+          "name": "Charlton",
+          "playedChange": 0,
+          "projectedPoints": 0.02072,
+          "placesGained": 0,
+          "meanPlacesGained": 0.02326,
+          "promotionPP": -0.006,
+          "relegationPP": -0.004,
+          "titlePP": 0,
+          "playoffsPP": -0.062,
+          "automaticPP": 0
+        },
+        {
+          "clubId": "eng-lincoln-city",
+          "name": "Lincoln",
+          "playedChange": 1,
+          "projectedPoints": -0.00494,
+          "placesGained": 0,
+          "meanPlacesGained": 0.00627,
+          "promotionPP": 0,
+          "relegationPP": -0.51,
+          "titlePP": 0,
+          "playoffsPP": -0.007,
+          "automaticPP": 0
+        },
+        {
+          "clubId": "eng-watford",
+          "name": "Watford",
+          "playedChange": 0,
+          "projectedPoints": 0.06395,
+          "placesGained": 0,
+          "meanPlacesGained": 0.01618,
+          "promotionPP": 0,
+          "relegationPP": -0.11,
+          "titlePP": 0,
+          "playoffsPP": 0,
+          "automaticPP": 0
+        },
+        {
+          "clubId": "eng-burnley",
+          "name": "Burnley",
+          "playedChange": 1,
+          "projectedPoints": 0.23501,
+          "placesGained": 0,
+          "meanPlacesGained": 0.07828,
+          "promotionPP": 0,
+          "relegationPP": -1.301,
+          "titlePP": 0,
+          "playoffsPP": -0.002,
+          "automaticPP": 0
+        },
+        {
+          "clubId": "eng-derby-county",
+          "name": "Derby",
+          "playedChange": 1,
+          "projectedPoints": -0.24446,
+          "placesGained": 0,
+          "meanPlacesGained": -0.09036,
+          "promotionPP": 0,
+          "relegationPP": 1.595,
+          "titlePP": 0,
+          "playoffsPP": -0.002,
+          "automaticPP": 0
+        },
+        {
+          "clubId": "eng-bristol-city",
+          "name": "Bristol City",
+          "playedChange": 0,
+          "projectedPoints": 0.01331,
+          "placesGained": 0,
+          "meanPlacesGained": -0.00963,
+          "promotionPP": 0,
+          "relegationPP": 0.207,
+          "titlePP": 0,
+          "playoffsPP": 0,
+          "automaticPP": 0
+        },
+        {
+          "clubId": "eng-preston-north-end",
+          "name": "Preston",
+          "playedChange": 0,
+          "projectedPoints": 0.05449,
+          "placesGained": 0,
+          "meanPlacesGained": 0.00382,
+          "promotionPP": 0,
+          "relegationPP": 0.055,
+          "titlePP": 0,
+          "playoffsPP": 0,
+          "automaticPP": 0
+        }
+      ],
+      "leaders": {
+        "promotionPP": {
+          "increases": [
+            {
+              "clubId": "eng-middlesbrough",
+              "name": "Middlesbrough",
+              "change": 8.51
+            },
+            {
+              "clubId": "eng-southampton",
+              "name": "Southampton",
+              "change": 4.163
+            },
+            {
+              "clubId": "eng-norwich-city",
+              "name": "Norwich",
+              "change": 3.236
+            },
+            {
+              "clubId": "eng-west-bromwich-albion",
+              "name": "West Brom",
+              "change": 2.121
+            },
+            {
+              "clubId": "eng-birmingham-city",
+              "name": "Birmingham",
+              "change": 0.789
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-wolverhampton-wanderers",
+              "name": "Wolves",
+              "change": -14.823
+            },
+            {
+              "clubId": "eng-stoke-city",
+              "name": "Stoke",
+              "change": -2.608
+            },
+            {
+              "clubId": "eng-queens-park-rangers",
+              "name": "QPR",
+              "change": -2.481
+            },
+            {
+              "clubId": "eng-portsmouth",
+              "name": "Portsmouth",
+              "change": -0.301
+            },
+            {
+              "clubId": "eng-blackburn-rovers",
+              "name": "Blackburn",
+              "change": -0.181
+            }
+          ]
+        },
+        "relegationPP": {
+          "increases": [
+            {
+              "clubId": "eng-derby-county",
+              "name": "Derby",
+              "change": 1.595
+            },
+            {
+              "clubId": "eng-bristol-city",
+              "name": "Bristol City",
+              "change": 0.207
+            },
+            {
+              "clubId": "eng-blackburn-rovers",
+              "name": "Blackburn",
+              "change": 0.086
+            },
+            {
+              "clubId": "eng-portsmouth",
+              "name": "Portsmouth",
+              "change": 0.055
+            },
+            {
+              "clubId": "eng-preston-north-end",
+              "name": "Preston",
+              "change": 0.055
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-burnley",
+              "name": "Burnley",
+              "change": -1.301
+            },
+            {
+              "clubId": "eng-lincoln-city",
+              "name": "Lincoln",
+              "change": -0.51
+            },
+            {
+              "clubId": "eng-watford",
+              "name": "Watford",
+              "change": -0.11
+            },
+            {
+              "clubId": "eng-wrexham",
+              "name": "Wrexham",
+              "change": -0.04
+            },
+            {
+              "clubId": "eng-bolton-wanderers",
+              "name": "Bolton",
+              "change": -0.035
+            }
+          ]
+        },
+        "titlePP": {
+          "increases": [
+            {
+              "clubId": "eng-middlesbrough",
+              "name": "Middlesbrough",
+              "change": 12.077
+            },
+            {
+              "clubId": "eng-west-bromwich-albion",
+              "name": "West Brom",
+              "change": 1.187
+            },
+            {
+              "clubId": "eng-southampton",
+              "name": "Southampton",
+              "change": 0.874
+            },
+            {
+              "clubId": "eng-norwich-city",
+              "name": "Norwich",
+              "change": 0.313
+            },
+            {
+              "clubId": "eng-birmingham-city",
+              "name": "Birmingham",
+              "change": 0.267
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-wolverhampton-wanderers",
+              "name": "Wolves",
+              "change": -13.455
+            },
+            {
+              "clubId": "eng-stoke-city",
+              "name": "Stoke",
+              "change": -1.209
+            },
+            {
+              "clubId": "eng-queens-park-rangers",
+              "name": "QPR",
+              "change": -0.243
+            },
+            {
+              "clubId": "eng-portsmouth",
+              "name": "Portsmouth",
+              "change": -0.007
+            },
+            {
+              "clubId": "eng-cardiff-city",
+              "name": "Cardiff",
+              "change": -0.003
+            }
+          ]
+        },
+        "playoffsPP": {
+          "increases": [
+            {
+              "clubId": "eng-wolverhampton-wanderers",
+              "name": "Wolves",
+              "change": 13.979
+            },
+            {
+              "clubId": "eng-norwich-city",
+              "name": "Norwich",
+              "change": 12.337
+            },
+            {
+              "clubId": "eng-wrexham",
+              "name": "Wrexham",
+              "change": 6.418
+            },
+            {
+              "clubId": "eng-southampton",
+              "name": "Southampton",
+              "change": 3.704
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-queens-park-rangers",
+              "name": "QPR",
+              "change": -11.906
+            },
+            {
+              "clubId": "eng-middlesbrough",
+              "name": "Middlesbrough",
+              "change": -9.889
+            },
+            {
+              "clubId": "eng-portsmouth",
+              "name": "Portsmouth",
+              "change": -3.666
+            },
+            {
+              "clubId": "eng-west-bromwich-albion",
+              "name": "West Brom",
+              "change": -3.098
+            },
+            {
+              "clubId": "eng-blackburn-rovers",
+              "name": "Blackburn",
+              "change": -2.425
+            }
+          ]
+        },
+        "automaticPP": {
+          "increases": [
+            {
+              "clubId": "eng-middlesbrough",
+              "name": "Middlesbrough",
+              "change": 10.522
+            },
+            {
+              "clubId": "eng-west-bromwich-albion",
+              "name": "West Brom",
+              "change": 2.868
+            },
+            {
+              "clubId": "eng-southampton",
+              "name": "Southampton",
+              "change": 2.752
+            },
+            {
+              "clubId": "eng-norwich-city",
+              "name": "Norwich",
+              "change": 1.128
+            },
+            {
+              "clubId": "eng-birmingham-city",
+              "name": "Birmingham",
+              "change": 0.76
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-wolverhampton-wanderers",
+              "name": "Wolves",
+              "change": -16.437
+            },
+            {
+              "clubId": "eng-stoke-city",
+              "name": "Stoke",
+              "change": -2.068
+            },
+            {
+              "clubId": "eng-queens-park-rangers",
+              "name": "QPR",
+              "change": -0.742
+            },
+            {
+              "clubId": "eng-portsmouth",
+              "name": "Portsmouth",
+              "change": -0.026
+            },
+            {
+              "clubId": "eng-blackburn-rovers",
+              "name": "Blackburn",
+              "change": -0.016
+            }
+          ]
+        },
+        "projectedPoints": {
+          "increases": [
+            {
+              "clubId": "eng-norwich-city",
+              "name": "Norwich",
+              "change": 2.39559
+            },
+            {
+              "clubId": "eng-wrexham",
+              "name": "Wrexham",
+              "change": 2.1624
+            },
+            {
+              "clubId": "eng-middlesbrough",
+              "name": "Middlesbrough",
+              "change": 1.41766
+            },
+            {
+              "clubId": "eng-southampton",
+              "name": "Southampton",
+              "change": 1.36503
+            },
+            {
+              "clubId": "eng-burnley",
+              "name": "Burnley",
+              "change": 0.23501
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-wolverhampton-wanderers",
+              "name": "Wolves",
+              "change": -2.71848
+            },
+            {
+              "clubId": "eng-queens-park-rangers",
+              "name": "QPR",
+              "change": -1.93599
+            },
+            {
+              "clubId": "eng-portsmouth",
+              "name": "Portsmouth",
+              "change": -1.47667
+            },
+            {
+              "clubId": "eng-blackburn-rovers",
+              "name": "Blackburn",
+              "change": -1.25339
+            },
+            {
+              "clubId": "eng-stoke-city",
+              "name": "Stoke",
+              "change": -0.72507
+            }
+          ]
+        },
+        "placesGained": {
+          "increases": [
+            {
+              "clubId": "eng-norwich-city",
+              "name": "Norwich",
+              "change": 2
+            },
+            {
+              "clubId": "eng-bolton-wanderers",
+              "name": "Bolton",
+              "change": 1
+            },
+            {
+              "clubId": "eng-cardiff-city",
+              "name": "Cardiff",
+              "change": 1
+            },
+            {
+              "clubId": "eng-southampton",
+              "name": "Southampton",
+              "change": 1
+            },
+            {
+              "clubId": "eng-west-bromwich-albion",
+              "name": "West Brom",
+              "change": 1
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-queens-park-rangers",
+              "name": "QPR",
+              "change": -2
+            },
+            {
+              "clubId": "eng-blackburn-rovers",
+              "name": "Blackburn",
+              "change": -2
+            },
+            {
+              "clubId": "eng-wolverhampton-wanderers",
+              "name": "Wolves",
+              "change": -1
+            },
+            {
+              "clubId": "eng-birmingham-city",
+              "name": "Birmingham",
+              "change": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "season": "2026-27",
       "division": "eng-league-one",
       "series": "8ffb692f6e3274ebf3ad2348d7c7341f3a72b39786af027a8191bcceaf84a440",
       "from": "baa31675065253ee7f4b9d548ad318936b7fccd434702a3e52d44c087ab94287",
@@ -2033,6 +2746,724 @@
     },
     {
       "season": "2026-27",
+      "division": "eng-league-one",
+      "series": "8ffb692f6e3274ebf3ad2348d7c7341f3a72b39786af027a8191bcceaf84a440",
+      "from": "e238a7efc47220228ddf0f36a1083902964c784d270a1af89adc014b7c7bfd11",
+      "to": "2acf8b4b4fee1df1f792fa31f4c8dcb58cda54a2cc9086b454e5baa6f5fe6cde",
+      "fromDate": "2026-12-18",
+      "toDate": "2026-12-19",
+      "fromRecorded": "2026-12-19T01:26:10.238Z",
+      "toRecorded": "2026-12-19T19:55:49.335Z",
+      "trigger": [
+        "results"
+      ],
+      "resultCount": 11,
+      "clubs": [
+        {
+          "clubId": "eng-huddersfield-town",
+          "name": "Huddersfield",
+          "playedChange": 1,
+          "projectedPoints": 0.87255,
+          "placesGained": 0,
+          "meanPlacesGained": 0.00057,
+          "promotionPP": -0.321,
+          "relegationPP": 0,
+          "titlePP": -2.757,
+          "playoffsPP": 1.22,
+          "automaticPP": -0.777
+        },
+        {
+          "clubId": "eng-stockport-county",
+          "name": "Stockport",
+          "playedChange": 1,
+          "projectedPoints": 2.0841,
+          "placesGained": 0,
+          "meanPlacesGained": 0.3474,
+          "promotionPP": 5.857,
+          "relegationPP": 0,
+          "titlePP": 4.207,
+          "playoffsPP": -3.744,
+          "automaticPP": 6.532
+        },
+        {
+          "clubId": "eng-oxford-united",
+          "name": "Oxford",
+          "playedChange": 1,
+          "projectedPoints": 1.51457,
+          "placesGained": 0,
+          "meanPlacesGained": 0.23071,
+          "promotionPP": 2.599,
+          "relegationPP": 0,
+          "titlePP": 0.527,
+          "playoffsPP": 0.537,
+          "automaticPP": 1.992
+        },
+        {
+          "clubId": "eng-bradford-city",
+          "name": "Bradford",
+          "playedChange": 1,
+          "projectedPoints": 1.73038,
+          "placesGained": 1,
+          "meanPlacesGained": 0.77172,
+          "promotionPP": 3.674,
+          "relegationPP": -0.005,
+          "titlePP": 0.122,
+          "playoffsPP": 11.233,
+          "automaticPP": 0.533
+        },
+        {
+          "clubId": "eng-luton-town",
+          "name": "Luton",
+          "playedChange": 1,
+          "projectedPoints": -0.40118,
+          "placesGained": -1,
+          "meanPlacesGained": -0.13815,
+          "promotionPP": -2.628,
+          "relegationPP": 0.002,
+          "titlePP": -0.896,
+          "playoffsPP": 2.078,
+          "automaticPP": -2.86
+        },
+        {
+          "clubId": "eng-reading",
+          "name": "Reading",
+          "playedChange": 1,
+          "projectedPoints": 1.62681,
+          "placesGained": 0,
+          "meanPlacesGained": 0.76627,
+          "promotionPP": 3.208,
+          "relegationPP": -0.006,
+          "titlePP": 0.058,
+          "playoffsPP": 10.566,
+          "automaticPP": 0.433
+        },
+        {
+          "clubId": "eng-leyton-orient",
+          "name": "Leyton Orient",
+          "playedChange": 1,
+          "projectedPoints": -2.59954,
+          "placesGained": 0,
+          "meanPlacesGained": -1.18888,
+          "promotionPP": -5.866,
+          "relegationPP": 0.013,
+          "titlePP": -0.639,
+          "playoffsPP": -10.709,
+          "automaticPP": -2.759
+        },
+        {
+          "clubId": "eng-leicester-city",
+          "name": "Leicester",
+          "playedChange": 1,
+          "projectedPoints": -1.78508,
+          "placesGained": 1,
+          "meanPlacesGained": -0.81485,
+          "promotionPP": -2.43,
+          "relegationPP": 0.033,
+          "titlePP": -0.251,
+          "playoffsPP": -6.374,
+          "automaticPP": -1.095
+        },
+        {
+          "clubId": "eng-milton-keynes-dons",
+          "name": "Milton Keynes Dons",
+          "playedChange": 1,
+          "projectedPoints": -2.34482,
+          "placesGained": -1,
+          "meanPlacesGained": -1.13359,
+          "promotionPP": -4.168,
+          "relegationPP": 0.03,
+          "titlePP": -0.27,
+          "playoffsPP": -9.435,
+          "automaticPP": -1.355
+        },
+        {
+          "clubId": "eng-sheffield-wednesday",
+          "name": "Sheffield Weds",
+          "playedChange": 1,
+          "projectedPoints": -0.60546,
+          "placesGained": 0,
+          "meanPlacesGained": -0.21226,
+          "promotionPP": -0.902,
+          "relegationPP": -0.008,
+          "titlePP": -0.082,
+          "playoffsPP": -1.716,
+          "automaticPP": -0.483
+        },
+        {
+          "clubId": "eng-notts-county",
+          "name": "Notts County",
+          "playedChange": 1,
+          "projectedPoints": 2.64679,
+          "placesGained": 1,
+          "meanPlacesGained": 1.47139,
+          "promotionPP": 1.461,
+          "relegationPP": -0.364,
+          "titlePP": 0.014,
+          "playoffsPP": 7.127,
+          "automaticPP": 0.134
+        },
+        {
+          "clubId": "eng-cambridge-united",
+          "name": "Cambridge",
+          "playedChange": 0,
+          "projectedPoints": -0.05254,
+          "placesGained": -1,
+          "meanPlacesGained": 0.06116,
+          "promotionPP": -0.217,
+          "relegationPP": -0.052,
+          "titlePP": -0.021,
+          "playoffsPP": 0.466,
+          "automaticPP": -0.169
+        },
+        {
+          "clubId": "eng-stevenage",
+          "name": "Stevenage",
+          "playedChange": 0,
+          "projectedPoints": 0.03068,
+          "placesGained": 0,
+          "meanPlacesGained": 0.08929,
+          "promotionPP": 0.083,
+          "relegationPP": -0.063,
+          "titlePP": -0.004,
+          "playoffsPP": 0.435,
+          "automaticPP": -0.044
+        },
+        {
+          "clubId": "eng-wycombe-wanderers",
+          "name": "Wycombe",
+          "playedChange": 1,
+          "projectedPoints": -2.33611,
+          "placesGained": 0,
+          "meanPlacesGained": -1.15793,
+          "promotionPP": -0.3,
+          "relegationPP": 0.89,
+          "titlePP": -0.008,
+          "playoffsPP": -1.924,
+          "automaticPP": -0.068
+        },
+        {
+          "clubId": "eng-plymouth-argyle",
+          "name": "Plymouth",
+          "playedChange": 1,
+          "projectedPoints": -0.31717,
+          "placesGained": 0,
+          "meanPlacesGained": -0.12784,
+          "promotionPP": -0.036,
+          "relegationPP": -0.326,
+          "titlePP": 0,
+          "playoffsPP": -0.186,
+          "automaticPP": -0.009
+        },
+        {
+          "clubId": "eng-mansfield-town",
+          "name": "Mansfield",
+          "playedChange": 1,
+          "projectedPoints": -0.1303,
+          "placesGained": 0,
+          "meanPlacesGained": -0.02958,
+          "promotionPP": -0.052,
+          "relegationPP": -0.54,
+          "titlePP": 0,
+          "playoffsPP": -0.091,
+          "automaticPP": -0.005
+        },
+        {
+          "clubId": "eng-doncaster-rovers",
+          "name": "Doncaster",
+          "playedChange": 1,
+          "projectedPoints": 2.65537,
+          "placesGained": 1,
+          "meanPlacesGained": 1.21921,
+          "promotionPP": 0.03,
+          "relegationPP": -7.348,
+          "titlePP": 0,
+          "playoffsPP": 0.378,
+          "automaticPP": 0.001
+        },
+        {
+          "clubId": "eng-burton-albion",
+          "name": "Burton",
+          "playedChange": 1,
+          "projectedPoints": 2.30158,
+          "placesGained": 1,
+          "meanPlacesGained": 1.03819,
+          "promotionPP": 0.014,
+          "relegationPP": -7.368,
+          "titlePP": 0,
+          "playoffsPP": 0.213,
+          "automaticPP": 0.001
+        },
+        {
+          "clubId": "eng-wigan-athletic",
+          "name": "Wigan",
+          "playedChange": 1,
+          "projectedPoints": -0.62812,
+          "placesGained": -2,
+          "meanPlacesGained": -0.2668,
+          "promotionPP": -0.003,
+          "relegationPP": -0.277,
+          "titlePP": 0,
+          "playoffsPP": -0.067,
+          "automaticPP": -0.002
+        },
+        {
+          "clubId": "eng-afc-wimbledon",
+          "name": "AFC Wimbledon",
+          "playedChange": 1,
+          "projectedPoints": -1.34046,
+          "placesGained": 0,
+          "meanPlacesGained": -0.41303,
+          "promotionPP": -0.003,
+          "relegationPP": 5.248,
+          "titlePP": 0,
+          "playoffsPP": -0.006,
+          "automaticPP": 0
+        },
+        {
+          "clubId": "eng-blackpool",
+          "name": "Blackpool",
+          "playedChange": 1,
+          "projectedPoints": -2.07116,
+          "placesGained": 0,
+          "meanPlacesGained": -0.55435,
+          "promotionPP": 0,
+          "relegationPP": 10.557,
+          "titlePP": 0,
+          "playoffsPP": -0.002,
+          "automaticPP": 0
+        },
+        {
+          "clubId": "eng-peterborough-united",
+          "name": "Peterboro",
+          "playedChange": 1,
+          "projectedPoints": 0.25007,
+          "placesGained": 0,
+          "meanPlacesGained": 0.19666,
+          "promotionPP": 0,
+          "relegationPP": -3.13,
+          "titlePP": 0,
+          "playoffsPP": 0.001,
+          "automaticPP": 0
+        },
+        {
+          "clubId": "eng-bromley",
+          "name": "Bromley",
+          "playedChange": 1,
+          "projectedPoints": -1.26864,
+          "placesGained": 0,
+          "meanPlacesGained": -0.15955,
+          "promotionPP": 0,
+          "relegationPP": 2.281,
+          "titlePP": 0,
+          "playoffsPP": 0,
+          "automaticPP": 0
+        },
+        {
+          "clubId": "eng-barnsley",
+          "name": "Barnsley",
+          "playedChange": 1,
+          "projectedPoints": -0.59497,
+          "placesGained": 0,
+          "meanPlacesGained": 0.00424,
+          "promotionPP": 0,
+          "relegationPP": 0.433,
+          "titlePP": 0,
+          "playoffsPP": 0,
+          "automaticPP": 0
+        }
+      ],
+      "leaders": {
+        "promotionPP": {
+          "increases": [
+            {
+              "clubId": "eng-stockport-county",
+              "name": "Stockport",
+              "change": 5.857
+            },
+            {
+              "clubId": "eng-bradford-city",
+              "name": "Bradford",
+              "change": 3.674
+            },
+            {
+              "clubId": "eng-reading",
+              "name": "Reading",
+              "change": 3.208
+            },
+            {
+              "clubId": "eng-oxford-united",
+              "name": "Oxford",
+              "change": 2.599
+            },
+            {
+              "clubId": "eng-notts-county",
+              "name": "Notts County",
+              "change": 1.461
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-leyton-orient",
+              "name": "Leyton Orient",
+              "change": -5.866
+            },
+            {
+              "clubId": "eng-milton-keynes-dons",
+              "name": "Milton Keynes Dons",
+              "change": -4.168
+            },
+            {
+              "clubId": "eng-luton-town",
+              "name": "Luton",
+              "change": -2.628
+            },
+            {
+              "clubId": "eng-leicester-city",
+              "name": "Leicester",
+              "change": -2.43
+            },
+            {
+              "clubId": "eng-sheffield-wednesday",
+              "name": "Sheffield Weds",
+              "change": -0.902
+            }
+          ]
+        },
+        "relegationPP": {
+          "increases": [
+            {
+              "clubId": "eng-blackpool",
+              "name": "Blackpool",
+              "change": 10.557
+            },
+            {
+              "clubId": "eng-afc-wimbledon",
+              "name": "AFC Wimbledon",
+              "change": 5.248
+            },
+            {
+              "clubId": "eng-bromley",
+              "name": "Bromley",
+              "change": 2.281
+            },
+            {
+              "clubId": "eng-wycombe-wanderers",
+              "name": "Wycombe",
+              "change": 0.89
+            },
+            {
+              "clubId": "eng-barnsley",
+              "name": "Barnsley",
+              "change": 0.433
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-burton-albion",
+              "name": "Burton",
+              "change": -7.368
+            },
+            {
+              "clubId": "eng-doncaster-rovers",
+              "name": "Doncaster",
+              "change": -7.348
+            },
+            {
+              "clubId": "eng-peterborough-united",
+              "name": "Peterboro",
+              "change": -3.13
+            },
+            {
+              "clubId": "eng-mansfield-town",
+              "name": "Mansfield",
+              "change": -0.54
+            },
+            {
+              "clubId": "eng-notts-county",
+              "name": "Notts County",
+              "change": -0.364
+            }
+          ]
+        },
+        "titlePP": {
+          "increases": [
+            {
+              "clubId": "eng-stockport-county",
+              "name": "Stockport",
+              "change": 4.207
+            },
+            {
+              "clubId": "eng-oxford-united",
+              "name": "Oxford",
+              "change": 0.527
+            },
+            {
+              "clubId": "eng-bradford-city",
+              "name": "Bradford",
+              "change": 0.122
+            },
+            {
+              "clubId": "eng-reading",
+              "name": "Reading",
+              "change": 0.058
+            },
+            {
+              "clubId": "eng-notts-county",
+              "name": "Notts County",
+              "change": 0.014
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-huddersfield-town",
+              "name": "Huddersfield",
+              "change": -2.757
+            },
+            {
+              "clubId": "eng-luton-town",
+              "name": "Luton",
+              "change": -0.896
+            },
+            {
+              "clubId": "eng-leyton-orient",
+              "name": "Leyton Orient",
+              "change": -0.639
+            },
+            {
+              "clubId": "eng-milton-keynes-dons",
+              "name": "Milton Keynes Dons",
+              "change": -0.27
+            },
+            {
+              "clubId": "eng-leicester-city",
+              "name": "Leicester",
+              "change": -0.251
+            }
+          ]
+        },
+        "playoffsPP": {
+          "increases": [
+            {
+              "clubId": "eng-bradford-city",
+              "name": "Bradford",
+              "change": 11.233
+            },
+            {
+              "clubId": "eng-reading",
+              "name": "Reading",
+              "change": 10.566
+            },
+            {
+              "clubId": "eng-notts-county",
+              "name": "Notts County",
+              "change": 7.127
+            },
+            {
+              "clubId": "eng-luton-town",
+              "name": "Luton",
+              "change": 2.078
+            },
+            {
+              "clubId": "eng-huddersfield-town",
+              "name": "Huddersfield",
+              "change": 1.22
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-leyton-orient",
+              "name": "Leyton Orient",
+              "change": -10.709
+            },
+            {
+              "clubId": "eng-milton-keynes-dons",
+              "name": "Milton Keynes Dons",
+              "change": -9.435
+            },
+            {
+              "clubId": "eng-leicester-city",
+              "name": "Leicester",
+              "change": -6.374
+            },
+            {
+              "clubId": "eng-stockport-county",
+              "name": "Stockport",
+              "change": -3.744
+            },
+            {
+              "clubId": "eng-wycombe-wanderers",
+              "name": "Wycombe",
+              "change": -1.924
+            }
+          ]
+        },
+        "automaticPP": {
+          "increases": [
+            {
+              "clubId": "eng-stockport-county",
+              "name": "Stockport",
+              "change": 6.532
+            },
+            {
+              "clubId": "eng-oxford-united",
+              "name": "Oxford",
+              "change": 1.992
+            },
+            {
+              "clubId": "eng-bradford-city",
+              "name": "Bradford",
+              "change": 0.533
+            },
+            {
+              "clubId": "eng-reading",
+              "name": "Reading",
+              "change": 0.433
+            },
+            {
+              "clubId": "eng-notts-county",
+              "name": "Notts County",
+              "change": 0.134
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-luton-town",
+              "name": "Luton",
+              "change": -2.86
+            },
+            {
+              "clubId": "eng-leyton-orient",
+              "name": "Leyton Orient",
+              "change": -2.759
+            },
+            {
+              "clubId": "eng-milton-keynes-dons",
+              "name": "Milton Keynes Dons",
+              "change": -1.355
+            },
+            {
+              "clubId": "eng-leicester-city",
+              "name": "Leicester",
+              "change": -1.095
+            },
+            {
+              "clubId": "eng-huddersfield-town",
+              "name": "Huddersfield",
+              "change": -0.777
+            }
+          ]
+        },
+        "projectedPoints": {
+          "increases": [
+            {
+              "clubId": "eng-doncaster-rovers",
+              "name": "Doncaster",
+              "change": 2.65537
+            },
+            {
+              "clubId": "eng-notts-county",
+              "name": "Notts County",
+              "change": 2.64679
+            },
+            {
+              "clubId": "eng-burton-albion",
+              "name": "Burton",
+              "change": 2.30158
+            },
+            {
+              "clubId": "eng-stockport-county",
+              "name": "Stockport",
+              "change": 2.0841
+            },
+            {
+              "clubId": "eng-bradford-city",
+              "name": "Bradford",
+              "change": 1.73038
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-leyton-orient",
+              "name": "Leyton Orient",
+              "change": -2.59954
+            },
+            {
+              "clubId": "eng-milton-keynes-dons",
+              "name": "Milton Keynes Dons",
+              "change": -2.34482
+            },
+            {
+              "clubId": "eng-wycombe-wanderers",
+              "name": "Wycombe",
+              "change": -2.33611
+            },
+            {
+              "clubId": "eng-blackpool",
+              "name": "Blackpool",
+              "change": -2.07116
+            },
+            {
+              "clubId": "eng-leicester-city",
+              "name": "Leicester",
+              "change": -1.78508
+            }
+          ]
+        },
+        "placesGained": {
+          "increases": [
+            {
+              "clubId": "eng-bradford-city",
+              "name": "Bradford",
+              "change": 1
+            },
+            {
+              "clubId": "eng-burton-albion",
+              "name": "Burton",
+              "change": 1
+            },
+            {
+              "clubId": "eng-doncaster-rovers",
+              "name": "Doncaster",
+              "change": 1
+            },
+            {
+              "clubId": "eng-leicester-city",
+              "name": "Leicester",
+              "change": 1
+            },
+            {
+              "clubId": "eng-notts-county",
+              "name": "Notts County",
+              "change": 1
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-wigan-athletic",
+              "name": "Wigan",
+              "change": -2
+            },
+            {
+              "clubId": "eng-milton-keynes-dons",
+              "name": "Milton Keynes Dons",
+              "change": -1
+            },
+            {
+              "clubId": "eng-luton-town",
+              "name": "Luton",
+              "change": -1
+            },
+            {
+              "clubId": "eng-cambridge-united",
+              "name": "Cambridge",
+              "change": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "season": "2026-27",
       "division": "eng-league-two",
       "series": "8f478179ef79fa9fe09b9c77d71d0742aa900d90b49a867324509ef2d225188e",
       "from": "88279055987169f84daef7dc48393eaedeb712b5b5562445579aaf254d9dde52",
@@ -2709,6 +4140,729 @@
               "clubId": "eng-salford-city",
               "name": "Salford",
               "change": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "season": "2026-27",
+      "division": "eng-league-two",
+      "series": "8f478179ef79fa9fe09b9c77d71d0742aa900d90b49a867324509ef2d225188e",
+      "from": "4232c5452d5f6792b2bcaaa035bf0a600a36cb8f5823fdb9afee93e9fed78907",
+      "to": "d644b6c526cf7eb12591d8f4b1ce139160bfb4f0f7c2ce1484ac7c26fde9e236",
+      "fromDate": "2026-12-17",
+      "toDate": "2026-12-19",
+      "fromRecorded": "2026-12-18T01:34:52.531Z",
+      "toRecorded": "2026-12-19T19:55:52.599Z",
+      "trigger": [
+        "results"
+      ],
+      "resultCount": 10,
+      "clubs": [
+        {
+          "clubId": "eng-barnet",
+          "name": "Barnet",
+          "playedChange": 1,
+          "projectedPoints": -0.418,
+          "placesGained": 0,
+          "meanPlacesGained": 0.11908,
+          "promotionPP": 1.281,
+          "relegationPP": 0,
+          "titlePP": 4.995,
+          "playoffsPP": -2.609,
+          "automaticPP": 2.368
+        },
+        {
+          "clubId": "eng-salford-city",
+          "name": "Salford",
+          "playedChange": 0,
+          "projectedPoints": -0.13284,
+          "placesGained": 1,
+          "meanPlacesGained": 0.13035,
+          "promotionPP": 2.974,
+          "relegationPP": 0,
+          "titlePP": 3.358,
+          "playoffsPP": -5.035,
+          "automaticPP": 4.38
+        },
+        {
+          "clubId": "eng-chesterfield",
+          "name": "Chesterfield",
+          "playedChange": 1,
+          "projectedPoints": -2.79844,
+          "placesGained": -1,
+          "meanPlacesGained": -0.97477,
+          "promotionPP": -12.854,
+          "relegationPP": 0,
+          "titlePP": -5.99,
+          "playoffsPP": 3.309,
+          "automaticPP": -12.624
+        },
+        {
+          "clubId": "eng-walsall",
+          "name": "Walsall",
+          "playedChange": 1,
+          "projectedPoints": -3.17408,
+          "placesGained": 0,
+          "meanPlacesGained": -1.19326,
+          "promotionPP": -14.589,
+          "relegationPP": 0.001,
+          "titlePP": -6.034,
+          "playoffsPP": 2.459,
+          "automaticPP": -14.373
+        },
+        {
+          "clubId": "eng-grimsby-town",
+          "name": "Grimsby",
+          "playedChange": 1,
+          "projectedPoints": -0.81936,
+          "placesGained": 0,
+          "meanPlacesGained": -0.3155,
+          "promotionPP": -1.524,
+          "relegationPP": -0.001,
+          "titlePP": -0.014,
+          "playoffsPP": -4.831,
+          "automaticPP": -0.147
+        },
+        {
+          "clubId": "eng-tranmere-rovers",
+          "name": "Tranmere",
+          "playedChange": 1,
+          "projectedPoints": -0.73482,
+          "placesGained": 0,
+          "meanPlacesGained": -0.33722,
+          "promotionPP": -0.938,
+          "relegationPP": 0.001,
+          "titlePP": 0.233,
+          "playoffsPP": -5.602,
+          "automaticPP": 0.261
+        },
+        {
+          "clubId": "eng-york-city",
+          "name": "York",
+          "playedChange": 1,
+          "projectedPoints": 2.73219,
+          "placesGained": 0,
+          "meanPlacesGained": 1.55425,
+          "promotionPP": 10.816,
+          "relegationPP": -0.062,
+          "titlePP": 1.662,
+          "playoffsPP": 7.368,
+          "automaticPP": 8.187
+        },
+        {
+          "clubId": "eng-port-vale",
+          "name": "Port Vale",
+          "playedChange": 1,
+          "projectedPoints": 2.47321,
+          "placesGained": 0,
+          "meanPlacesGained": 1.38328,
+          "promotionPP": 7.661,
+          "relegationPP": -0.079,
+          "titlePP": 0.883,
+          "playoffsPP": 7.148,
+          "automaticPP": 5.549
+        },
+        {
+          "clubId": "eng-accrington-stanley",
+          "name": "Accrington",
+          "playedChange": 1,
+          "projectedPoints": 2.6952,
+          "placesGained": 3,
+          "meanPlacesGained": 1.51872,
+          "promotionPP": 5.915,
+          "relegationPP": -0.213,
+          "titlePP": 0.523,
+          "playoffsPP": 8.268,
+          "automaticPP": 3.628
+        },
+        {
+          "clubId": "eng-gillingham",
+          "name": "Gillingham",
+          "playedChange": 1,
+          "projectedPoints": 1.91149,
+          "placesGained": 3,
+          "meanPlacesGained": 1.00163,
+          "promotionPP": 3.049,
+          "relegationPP": -0.236,
+          "titlePP": 0.263,
+          "playoffsPP": 4.453,
+          "automaticPP": 1.94
+        },
+        {
+          "clubId": "eng-fleetwood-town",
+          "name": "Fleetwood Town",
+          "playedChange": 0,
+          "projectedPoints": -0.11532,
+          "placesGained": -2,
+          "meanPlacesGained": -0.19728,
+          "promotionPP": 0.458,
+          "relegationPP": -0.007,
+          "titlePP": 0.133,
+          "playoffsPP": -2.45,
+          "automaticPP": 0.82
+        },
+        {
+          "clubId": "eng-exeter-city",
+          "name": "Exeter",
+          "playedChange": 1,
+          "projectedPoints": -0.33952,
+          "placesGained": -2,
+          "meanPlacesGained": -0.33673,
+          "promotionPP": -0.342,
+          "relegationPP": -0.004,
+          "titlePP": 0.004,
+          "playoffsPP": -3.012,
+          "automaticPP": 0.381
+        },
+        {
+          "clubId": "eng-newport-county",
+          "name": "Newport County",
+          "playedChange": 1,
+          "projectedPoints": -1.0949,
+          "placesGained": -2,
+          "meanPlacesGained": -0.81072,
+          "promotionPP": -1.326,
+          "relegationPP": 0.096,
+          "titlePP": -0.025,
+          "playoffsPP": -4.847,
+          "automaticPP": -0.418
+        },
+        {
+          "clubId": "eng-crewe-alexandra",
+          "name": "Crewe",
+          "playedChange": 0,
+          "projectedPoints": -0.03694,
+          "placesGained": 0,
+          "meanPlacesGained": -0.18729,
+          "promotionPP": 0.186,
+          "relegationPP": -0.046,
+          "titlePP": 0.038,
+          "playoffsPP": -1.122,
+          "automaticPP": 0.271
+        },
+        {
+          "clubId": "eng-cheltenham-town",
+          "name": "Cheltenham",
+          "playedChange": 1,
+          "projectedPoints": -1.53103,
+          "placesGained": 0,
+          "meanPlacesGained": -1.08427,
+          "promotionPP": -0.853,
+          "relegationPP": 0.428,
+          "titlePP": -0.032,
+          "playoffsPP": -3.597,
+          "automaticPP": -0.281
+        },
+        {
+          "clubId": "eng-rochdale",
+          "name": "Rochdale",
+          "playedChange": 1,
+          "projectedPoints": 2.20371,
+          "placesGained": 1,
+          "meanPlacesGained": 1.10948,
+          "promotionPP": 0.061,
+          "relegationPP": -7.933,
+          "titlePP": 0,
+          "playoffsPP": 0.377,
+          "automaticPP": 0.024
+        },
+        {
+          "clubId": "eng-colchester-united",
+          "name": "Colchester",
+          "playedChange": 0,
+          "projectedPoints": 0.15373,
+          "placesGained": -1,
+          "meanPlacesGained": -0.0008,
+          "promotionPP": 0.021,
+          "relegationPP": -0.724,
+          "titlePP": 0.002,
+          "playoffsPP": -0.053,
+          "automaticPP": 0.018
+        },
+        {
+          "clubId": "eng-shrewsbury-town",
+          "name": "Shrewsbury",
+          "playedChange": 1,
+          "projectedPoints": 3.32795,
+          "placesGained": 5,
+          "meanPlacesGained": 1.65467,
+          "promotionPP": 0.052,
+          "relegationPP": -15.21,
+          "titlePP": 0.002,
+          "playoffsPP": 0.284,
+          "automaticPP": 0.012
+        },
+        {
+          "clubId": "eng-northampton-town",
+          "name": "Northampton",
+          "playedChange": 1,
+          "projectedPoints": -0.01798,
+          "placesGained": -1,
+          "meanPlacesGained": -0.07769,
+          "promotionPP": 0.003,
+          "relegationPP": -0.849,
+          "titlePP": 0,
+          "playoffsPP": -0.048,
+          "automaticPP": 0.008
+        },
+        {
+          "clubId": "eng-oldham-athletic",
+          "name": "Oldham",
+          "playedChange": 1,
+          "projectedPoints": 0.21367,
+          "placesGained": 0,
+          "meanPlacesGained": 0.07071,
+          "promotionPP": 0.004,
+          "relegationPP": -2.137,
+          "titlePP": -0.001,
+          "playoffsPP": -0.037,
+          "automaticPP": 0.004
+        },
+        {
+          "clubId": "eng-bristol-rovers",
+          "name": "Bristol Rvs",
+          "playedChange": 1,
+          "projectedPoints": -1.63248,
+          "placesGained": -2,
+          "meanPlacesGained": -0.84483,
+          "promotionPP": -0.005,
+          "relegationPP": 6.588,
+          "titlePP": 0,
+          "playoffsPP": -0.133,
+          "automaticPP": -0.001
+        },
+        {
+          "clubId": "eng-rotherham-united",
+          "name": "Rotherham",
+          "playedChange": 1,
+          "projectedPoints": -1.93004,
+          "placesGained": 0,
+          "meanPlacesGained": -0.97321,
+          "promotionPP": -0.024,
+          "relegationPP": 9.527,
+          "titlePP": 0,
+          "playoffsPP": -0.119,
+          "automaticPP": -0.005
+        },
+        {
+          "clubId": "eng-swindon-town",
+          "name": "Swindon",
+          "playedChange": 1,
+          "projectedPoints": 0.09213,
+          "placesGained": 1,
+          "meanPlacesGained": 0.0192,
+          "promotionPP": -0.004,
+          "relegationPP": -1.852,
+          "titlePP": 0,
+          "playoffsPP": -0.023,
+          "automaticPP": 0
+        },
+        {
+          "clubId": "eng-crawley-town",
+          "name": "Crawley Town",
+          "playedChange": 1,
+          "projectedPoints": -2.40962,
+          "placesGained": -3,
+          "meanPlacesGained": -1.2278,
+          "promotionPP": -0.022,
+          "relegationPP": 12.712,
+          "titlePP": 0,
+          "playoffsPP": -0.148,
+          "automaticPP": -0.002
+        }
+      ],
+      "leaders": {
+        "promotionPP": {
+          "increases": [
+            {
+              "clubId": "eng-york-city",
+              "name": "York",
+              "change": 10.816
+            },
+            {
+              "clubId": "eng-port-vale",
+              "name": "Port Vale",
+              "change": 7.661
+            },
+            {
+              "clubId": "eng-accrington-stanley",
+              "name": "Accrington",
+              "change": 5.915
+            },
+            {
+              "clubId": "eng-gillingham",
+              "name": "Gillingham",
+              "change": 3.049
+            },
+            {
+              "clubId": "eng-salford-city",
+              "name": "Salford",
+              "change": 2.974
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-walsall",
+              "name": "Walsall",
+              "change": -14.589
+            },
+            {
+              "clubId": "eng-chesterfield",
+              "name": "Chesterfield",
+              "change": -12.854
+            },
+            {
+              "clubId": "eng-grimsby-town",
+              "name": "Grimsby",
+              "change": -1.524
+            },
+            {
+              "clubId": "eng-newport-county",
+              "name": "Newport County",
+              "change": -1.326
+            },
+            {
+              "clubId": "eng-tranmere-rovers",
+              "name": "Tranmere",
+              "change": -0.938
+            }
+          ]
+        },
+        "relegationPP": {
+          "increases": [
+            {
+              "clubId": "eng-crawley-town",
+              "name": "Crawley Town",
+              "change": 12.712
+            },
+            {
+              "clubId": "eng-rotherham-united",
+              "name": "Rotherham",
+              "change": 9.527
+            },
+            {
+              "clubId": "eng-bristol-rovers",
+              "name": "Bristol Rvs",
+              "change": 6.588
+            },
+            {
+              "clubId": "eng-cheltenham-town",
+              "name": "Cheltenham",
+              "change": 0.428
+            },
+            {
+              "clubId": "eng-newport-county",
+              "name": "Newport County",
+              "change": 0.096
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-shrewsbury-town",
+              "name": "Shrewsbury",
+              "change": -15.21
+            },
+            {
+              "clubId": "eng-rochdale",
+              "name": "Rochdale",
+              "change": -7.933
+            },
+            {
+              "clubId": "eng-oldham-athletic",
+              "name": "Oldham",
+              "change": -2.137
+            },
+            {
+              "clubId": "eng-swindon-town",
+              "name": "Swindon",
+              "change": -1.852
+            },
+            {
+              "clubId": "eng-northampton-town",
+              "name": "Northampton",
+              "change": -0.849
+            }
+          ]
+        },
+        "titlePP": {
+          "increases": [
+            {
+              "clubId": "eng-barnet",
+              "name": "Barnet",
+              "change": 4.995
+            },
+            {
+              "clubId": "eng-salford-city",
+              "name": "Salford",
+              "change": 3.358
+            },
+            {
+              "clubId": "eng-york-city",
+              "name": "York",
+              "change": 1.662
+            },
+            {
+              "clubId": "eng-port-vale",
+              "name": "Port Vale",
+              "change": 0.883
+            },
+            {
+              "clubId": "eng-accrington-stanley",
+              "name": "Accrington",
+              "change": 0.523
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-walsall",
+              "name": "Walsall",
+              "change": -6.034
+            },
+            {
+              "clubId": "eng-chesterfield",
+              "name": "Chesterfield",
+              "change": -5.99
+            },
+            {
+              "clubId": "eng-cheltenham-town",
+              "name": "Cheltenham",
+              "change": -0.032
+            },
+            {
+              "clubId": "eng-newport-county",
+              "name": "Newport County",
+              "change": -0.025
+            },
+            {
+              "clubId": "eng-grimsby-town",
+              "name": "Grimsby",
+              "change": -0.014
+            }
+          ]
+        },
+        "playoffsPP": {
+          "increases": [
+            {
+              "clubId": "eng-accrington-stanley",
+              "name": "Accrington",
+              "change": 8.268
+            },
+            {
+              "clubId": "eng-york-city",
+              "name": "York",
+              "change": 7.368
+            },
+            {
+              "clubId": "eng-port-vale",
+              "name": "Port Vale",
+              "change": 7.148
+            },
+            {
+              "clubId": "eng-gillingham",
+              "name": "Gillingham",
+              "change": 4.453
+            },
+            {
+              "clubId": "eng-chesterfield",
+              "name": "Chesterfield",
+              "change": 3.309
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-tranmere-rovers",
+              "name": "Tranmere",
+              "change": -5.602
+            },
+            {
+              "clubId": "eng-salford-city",
+              "name": "Salford",
+              "change": -5.035
+            },
+            {
+              "clubId": "eng-newport-county",
+              "name": "Newport County",
+              "change": -4.847
+            },
+            {
+              "clubId": "eng-grimsby-town",
+              "name": "Grimsby",
+              "change": -4.831
+            },
+            {
+              "clubId": "eng-cheltenham-town",
+              "name": "Cheltenham",
+              "change": -3.597
+            }
+          ]
+        },
+        "automaticPP": {
+          "increases": [
+            {
+              "clubId": "eng-york-city",
+              "name": "York",
+              "change": 8.187
+            },
+            {
+              "clubId": "eng-port-vale",
+              "name": "Port Vale",
+              "change": 5.549
+            },
+            {
+              "clubId": "eng-salford-city",
+              "name": "Salford",
+              "change": 4.38
+            },
+            {
+              "clubId": "eng-accrington-stanley",
+              "name": "Accrington",
+              "change": 3.628
+            },
+            {
+              "clubId": "eng-barnet",
+              "name": "Barnet",
+              "change": 2.368
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-walsall",
+              "name": "Walsall",
+              "change": -14.373
+            },
+            {
+              "clubId": "eng-chesterfield",
+              "name": "Chesterfield",
+              "change": -12.624
+            },
+            {
+              "clubId": "eng-newport-county",
+              "name": "Newport County",
+              "change": -0.418
+            },
+            {
+              "clubId": "eng-cheltenham-town",
+              "name": "Cheltenham",
+              "change": -0.281
+            },
+            {
+              "clubId": "eng-grimsby-town",
+              "name": "Grimsby",
+              "change": -0.147
+            }
+          ]
+        },
+        "projectedPoints": {
+          "increases": [
+            {
+              "clubId": "eng-shrewsbury-town",
+              "name": "Shrewsbury",
+              "change": 3.32795
+            },
+            {
+              "clubId": "eng-york-city",
+              "name": "York",
+              "change": 2.73219
+            },
+            {
+              "clubId": "eng-accrington-stanley",
+              "name": "Accrington",
+              "change": 2.6952
+            },
+            {
+              "clubId": "eng-port-vale",
+              "name": "Port Vale",
+              "change": 2.47321
+            },
+            {
+              "clubId": "eng-rochdale",
+              "name": "Rochdale",
+              "change": 2.20371
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-walsall",
+              "name": "Walsall",
+              "change": -3.17408
+            },
+            {
+              "clubId": "eng-chesterfield",
+              "name": "Chesterfield",
+              "change": -2.79844
+            },
+            {
+              "clubId": "eng-crawley-town",
+              "name": "Crawley Town",
+              "change": -2.40962
+            },
+            {
+              "clubId": "eng-rotherham-united",
+              "name": "Rotherham",
+              "change": -1.93004
+            },
+            {
+              "clubId": "eng-bristol-rovers",
+              "name": "Bristol Rvs",
+              "change": -1.63248
+            }
+          ]
+        },
+        "placesGained": {
+          "increases": [
+            {
+              "clubId": "eng-shrewsbury-town",
+              "name": "Shrewsbury",
+              "change": 5
+            },
+            {
+              "clubId": "eng-accrington-stanley",
+              "name": "Accrington",
+              "change": 3
+            },
+            {
+              "clubId": "eng-gillingham",
+              "name": "Gillingham",
+              "change": 3
+            },
+            {
+              "clubId": "eng-rochdale",
+              "name": "Rochdale",
+              "change": 1
+            },
+            {
+              "clubId": "eng-salford-city",
+              "name": "Salford",
+              "change": 1
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-crawley-town",
+              "name": "Crawley Town",
+              "change": -3
+            },
+            {
+              "clubId": "eng-newport-county",
+              "name": "Newport County",
+              "change": -2
+            },
+            {
+              "clubId": "eng-fleetwood-town",
+              "name": "Fleetwood Town",
+              "change": -2
+            },
+            {
+              "clubId": "eng-exeter-city",
+              "name": "Exeter",
+              "change": -2
+            },
+            {
+              "clubId": "eng-bristol-rovers",
+              "name": "Bristol Rvs",
+              "change": -2
             }
           ]
         }
@@ -3364,272 +5518,272 @@
       "division": "eng-championship",
       "series": "54bf4eeca7637e5c5e33a8928af977d3eaa4103b157814d5fc20fc7b4ce5133b",
       "from": "1a74e890384d906723f99a7bb8db213954e1015d242c977842b24edbeef911b4",
-      "to": "b4e1fbb1ebbf51a65b597bd7300aa4ffbc18a0ba2337cb92ed07d1367b6afbf7",
+      "to": "2ed8ff856579172265ac78f6d7c25b52b35ee98e2537bf9d0bac1422d1780830",
       "fromDate": "2026-12-18",
       "toDate": "2026-12-19",
       "fromRecorded": "2026-12-19T01:26:05.748Z",
-      "toRecorded": "2026-12-19T15:57:38.733Z",
+      "toRecorded": "2026-12-19T19:55:45.994Z",
       "trigger": [
         "results"
       ],
-      "resultCount": 5,
+      "resultCount": 11,
       "clubs": [
         {
           "clubId": "eng-middlesbrough",
           "name": "Middlesbrough",
-          "playedChange": 0,
-          "projectedPoints": 0.00569,
+          "playedChange": 1,
+          "projectedPoints": 1.42335,
           "placesGained": 0,
-          "meanPlacesGained": 0.05866,
-          "promotionPP": 0.925,
+          "meanPlacesGained": 0.48313,
+          "promotionPP": 9.435,
           "relegationPP": 0,
-          "titlePP": 0.969,
-          "playoffsPP": -1.374,
-          "automaticPP": 1.461
-        },
-        {
-          "clubId": "eng-wolverhampton-wanderers",
-          "name": "Wolves",
-          "playedChange": 0,
-          "projectedPoints": -0.02685,
-          "placesGained": 0,
-          "meanPlacesGained": 0.0482,
-          "promotionPP": 1.026,
-          "relegationPP": 0,
-          "titlePP": 0.374,
-          "playoffsPP": -1.146,
-          "automaticPP": 1.212
+          "titlePP": 13.046,
+          "playoffsPP": -11.263,
+          "automaticPP": 11.983
         },
         {
           "clubId": "eng-west-bromwich-albion",
           "name": "West Brom",
           "playedChange": 0,
-          "projectedPoints": -0.07011,
-          "placesGained": 0,
-          "meanPlacesGained": 0.04268,
-          "promotionPP": 0.879,
+          "projectedPoints": -0.03238,
+          "placesGained": 1,
+          "meanPlacesGained": 0.09578,
+          "promotionPP": 3,
           "relegationPP": 0,
-          "titlePP": 0.285,
-          "playoffsPP": -0.668,
-          "automaticPP": 0.695
+          "titlePP": 1.472,
+          "playoffsPP": -3.766,
+          "automaticPP": 3.563
+        },
+        {
+          "clubId": "eng-wolverhampton-wanderers",
+          "name": "Wolves",
+          "playedChange": 1,
+          "projectedPoints": -2.74533,
+          "placesGained": -1,
+          "meanPlacesGained": -0.75773,
+          "promotionPP": -13.797,
+          "relegationPP": 0,
+          "titlePP": -13.081,
+          "playoffsPP": 12.833,
+          "automaticPP": -15.225
         },
         {
           "clubId": "eng-stoke-city",
           "name": "Stoke",
-          "playedChange": 0,
-          "projectedPoints": -0.04679,
+          "playedChange": 1,
+          "projectedPoints": -0.77186,
           "placesGained": 0,
-          "meanPlacesGained": 0.062,
-          "promotionPP": 0.833,
+          "meanPlacesGained": -0.20838,
+          "promotionPP": -1.775,
           "relegationPP": 0,
-          "titlePP": 0.339,
-          "playoffsPP": -0.674,
-          "automaticPP": 0.763
+          "titlePP": -0.87,
+          "playoffsPP": -0.705,
+          "automaticPP": -1.305
         },
         {
           "clubId": "eng-west-ham-united",
           "name": "West Ham",
           "playedChange": 1,
-          "projectedPoints": 2.66307,
+          "projectedPoints": 2.66446,
           "placesGained": 2,
-          "meanPlacesGained": 1.3641,
-          "promotionPP": 8.198,
+          "meanPlacesGained": 1.35945,
+          "promotionPP": 8.89,
           "relegationPP": 0,
-          "titlePP": 1.478,
-          "playoffsPP": 11.325,
-          "automaticPP": 4.391
+          "titlePP": 1.559,
+          "playoffsPP": 9.87,
+          "automaticPP": 5.132
+        },
+        {
+          "clubId": "eng-southampton",
+          "name": "Southampton",
+          "playedChange": 1,
+          "projectedPoints": 1.25936,
+          "placesGained": 0,
+          "meanPlacesGained": 0.65171,
+          "promotionPP": 4.435,
+          "relegationPP": 0,
+          "titlePP": 0.981,
+          "playoffsPP": 3.615,
+          "automaticPP": 3.05
         },
         {
           "clubId": "eng-birmingham-city",
           "name": "Birmingham",
           "playedChange": 1,
-          "projectedPoints": -2.98066,
-          "placesGained": -1,
-          "meanPlacesGained": -1.27207,
-          "promotionPP": -11.199,
+          "projectedPoints": -2.92,
+          "placesGained": -2,
+          "meanPlacesGained": -1.2582,
+          "promotionPP": -10.41,
           "relegationPP": 0,
-          "titlePP": -3.303,
-          "playoffsPP": -4.314,
-          "automaticPP": -7.94
-        },
-        {
-          "clubId": "eng-southampton",
-          "name": "Southampton",
-          "playedChange": 0,
-          "projectedPoints": -0.10567,
-          "placesGained": -1,
-          "meanPlacesGained": 0.02824,
-          "promotionPP": 0.272,
-          "relegationPP": 0,
-          "titlePP": 0.107,
-          "playoffsPP": -0.089,
-          "automaticPP": 0.298
+          "titlePP": -3.036,
+          "playoffsPP": -5.532,
+          "automaticPP": -7.18
         },
         {
           "clubId": "eng-swansea-city",
           "name": "Swansea",
           "playedChange": 1,
-          "projectedPoints": -1.2662,
+          "projectedPoints": -1.25468,
           "placesGained": 0,
-          "meanPlacesGained": -0.56474,
-          "promotionPP": -1.858,
+          "meanPlacesGained": -0.59556,
+          "promotionPP": -1.579,
           "relegationPP": 0,
-          "titlePP": -0.344,
-          "playoffsPP": -6.108,
-          "automaticPP": -1.102
+          "titlePP": -0.315,
+          "playoffsPP": -7.483,
+          "automaticPP": -0.885
         },
         {
-          "clubId": "eng-queens-park-rangers",
-          "name": "QPR",
-          "playedChange": 0,
-          "projectedPoints": 0.02891,
-          "placesGained": 0,
-          "meanPlacesGained": 0.06972,
-          "promotionPP": 0.32,
-          "relegationPP": 0,
-          "titlePP": 0.072,
-          "playoffsPP": 1.005,
-          "automaticPP": 0.149
+          "clubId": "eng-norwich-city",
+          "name": "Norwich",
+          "playedChange": 1,
+          "projectedPoints": 2.32492,
+          "placesGained": 2,
+          "meanPlacesGained": 1.21144,
+          "promotionPP": 3.419,
+          "relegationPP": -0.005,
+          "titlePP": 0.333,
+          "playoffsPP": 12.857,
+          "automaticPP": 1.153
         },
         {
           "clubId": "eng-sheffield-united",
           "name": "Sheffield United",
           "playedChange": 0,
-          "projectedPoints": -0.07406,
+          "projectedPoints": -0.05174,
           "placesGained": 0,
-          "meanPlacesGained": 0.01513,
-          "promotionPP": 0.272,
+          "meanPlacesGained": -0.01331,
+          "promotionPP": 0.114,
           "relegationPP": -0.002,
-          "titlePP": -0.008,
-          "playoffsPP": 0.459,
-          "automaticPP": 0.034
+          "titlePP": 0.034,
+          "playoffsPP": -0.46,
+          "automaticPP": 0.144
         },
         {
-          "clubId": "eng-norwich-city",
-          "name": "Norwich",
-          "playedChange": 0,
-          "projectedPoints": -0.07067,
-          "placesGained": 0,
-          "meanPlacesGained": 0.01569,
-          "promotionPP": 0.183,
+          "clubId": "eng-queens-park-rangers",
+          "name": "QPR",
+          "playedChange": 1,
+          "projectedPoints": -1.90708,
+          "placesGained": -2,
+          "meanPlacesGained": -0.94034,
+          "promotionPP": -2.161,
           "relegationPP": 0.004,
-          "titlePP": 0.02,
-          "playoffsPP": 0.52,
-          "automaticPP": 0.025
+          "titlePP": -0.171,
+          "playoffsPP": -10.901,
+          "automaticPP": -0.593
         },
         {
           "clubId": "eng-wrexham",
           "name": "Wrexham",
-          "playedChange": 0,
-          "projectedPoints": -0.06894,
+          "playedChange": 1,
+          "projectedPoints": 2.09346,
           "placesGained": 0,
-          "meanPlacesGained": -0.02775,
-          "promotionPP": 0.031,
-          "relegationPP": 0.014,
-          "titlePP": 0.006,
-          "playoffsPP": 0.101,
-          "automaticPP": 0.002
+          "meanPlacesGained": 1.00144,
+          "promotionPP": 0.813,
+          "relegationPP": -0.026,
+          "titlePP": 0.048,
+          "playoffsPP": 6.519,
+          "automaticPP": 0.185
         },
         {
           "clubId": "eng-portsmouth",
           "name": "Portsmouth",
-          "playedChange": 0,
-          "projectedPoints": -0.07241,
+          "playedChange": 1,
+          "projectedPoints": -1.54908,
           "placesGained": 0,
-          "meanPlacesGained": -0.03433,
-          "promotionPP": 0.021,
-          "relegationPP": 0.018,
-          "titlePP": 0.006,
-          "playoffsPP": 0.179,
-          "automaticPP": 0.008
-        },
-        {
-          "clubId": "eng-blackburn-rovers",
-          "name": "Blackburn",
-          "playedChange": 0,
-          "projectedPoints": 0.04831,
-          "placesGained": 1,
-          "meanPlacesGained": 0.02466,
-          "promotionPP": 0.029,
-          "relegationPP": 0.028,
-          "titlePP": -0.002,
-          "playoffsPP": 0.47,
-          "automaticPP": 0.008
+          "meanPlacesGained": -0.74447,
+          "promotionPP": -0.28,
+          "relegationPP": 0.073,
+          "titlePP": -0.001,
+          "playoffsPP": -3.487,
+          "automaticPP": -0.018
         },
         {
           "clubId": "eng-cardiff-city",
           "name": "Cardiff",
           "playedChange": 1,
-          "projectedPoints": 3.00439,
-          "placesGained": 1,
-          "meanPlacesGained": 1.40365,
-          "promotionPP": 0.241,
-          "relegationPP": -0.671,
-          "titlePP": 0.005,
-          "playoffsPP": 3.629,
+          "projectedPoints": 3.08405,
+          "placesGained": 2,
+          "meanPlacesGained": 1.42891,
+          "promotionPP": 0.228,
+          "relegationPP": -0.686,
+          "titlePP": 0.002,
+          "playoffsPP": 3.389,
           "automaticPP": 0.025
         },
         {
           "clubId": "eng-bolton-wanderers",
           "name": "Bolton",
           "playedChange": 1,
-          "projectedPoints": -1.87992,
-          "placesGained": -2,
-          "meanPlacesGained": -0.88832,
-          "promotionPP": -0.163,
-          "relegationPP": 0.149,
-          "titlePP": -0.004,
-          "playoffsPP": -3.187,
-          "automaticPP": -0.029
+          "projectedPoints": -1.81836,
+          "placesGained": -1,
+          "meanPlacesGained": -0.85633,
+          "promotionPP": -0.159,
+          "relegationPP": 0.114,
+          "titlePP": 0.002,
+          "playoffsPP": -3.288,
+          "automaticPP": -0.021
+        },
+        {
+          "clubId": "eng-blackburn-rovers",
+          "name": "Blackburn",
+          "playedChange": 1,
+          "projectedPoints": -1.20508,
+          "placesGained": -1,
+          "meanPlacesGained": -0.56363,
+          "promotionPP": -0.152,
+          "relegationPP": 0.114,
+          "titlePP": -0.003,
+          "playoffsPP": -1.955,
+          "automaticPP": -0.008
         },
         {
           "clubId": "eng-millwall",
           "name": "Millwall",
           "playedChange": 1,
-          "projectedPoints": -0.7263,
+          "projectedPoints": -0.6922,
           "placesGained": 0,
-          "meanPlacesGained": -0.32128,
-          "promotionPP": -0.012,
-          "relegationPP": 0.451,
+          "meanPlacesGained": -0.29749,
+          "promotionPP": -0.017,
+          "relegationPP": 0.473,
           "titlePP": 0,
-          "playoffsPP": -0.164,
+          "playoffsPP": -0.206,
           "automaticPP": 0
         },
         {
           "clubId": "eng-charlton-athletic",
           "name": "Charlton",
           "playedChange": 1,
-          "projectedPoints": 0.05332,
+          "projectedPoints": 0.07404,
           "placesGained": 0,
-          "meanPlacesGained": -0.01312,
-          "promotionPP": 0.002,
-          "relegationPP": -0.229,
+          "meanPlacesGained": 0.01014,
+          "promotionPP": -0.004,
+          "relegationPP": -0.233,
           "titlePP": 0,
-          "playoffsPP": 0.028,
+          "playoffsPP": -0.034,
           "automaticPP": 0
         },
         {
           "clubId": "eng-lincoln-city",
           "name": "Lincoln",
-          "playedChange": 0,
-          "projectedPoints": -0.04034,
+          "playedChange": 1,
+          "projectedPoints": -0.04528,
           "placesGained": 0,
-          "meanPlacesGained": -0.04604,
+          "meanPlacesGained": -0.03977,
           "promotionPP": 0,
-          "relegationPP": 0.771,
+          "relegationPP": 0.261,
           "titlePP": 0,
-          "playoffsPP": 0.005,
+          "playoffsPP": -0.002,
           "automaticPP": 0
         },
         {
           "clubId": "eng-watford",
           "name": "Watford",
           "playedChange": 1,
-          "projectedPoints": 2.6524,
+          "projectedPoints": 2.71635,
           "placesGained": 3,
-          "meanPlacesGained": 0.85538,
+          "meanPlacesGained": 0.87156,
           "promotionPP": 0,
-          "relegationPP": -17.569,
+          "relegationPP": -17.679,
           "titlePP": 0,
           "playoffsPP": 0.001,
           "automaticPP": 0
@@ -3637,38 +5791,38 @@
         {
           "clubId": "eng-burnley",
           "name": "Burnley",
-          "playedChange": 0,
-          "projectedPoints": -0.07156,
+          "playedChange": 1,
+          "projectedPoints": 0.16345,
           "placesGained": -1,
-          "meanPlacesGained": -0.06512,
+          "meanPlacesGained": 0.01316,
           "promotionPP": 0,
-          "relegationPP": 1.178,
+          "relegationPP": -0.123,
           "titlePP": 0,
-          "playoffsPP": -0.001,
+          "playoffsPP": -0.003,
           "automaticPP": 0
         },
         {
           "clubId": "eng-derby-county",
           "name": "Derby",
-          "playedChange": 0,
-          "projectedPoints": -0.05895,
+          "playedChange": 1,
+          "projectedPoints": -0.30341,
           "placesGained": -1,
-          "meanPlacesGained": -0.05313,
+          "meanPlacesGained": -0.14349,
           "promotionPP": 0,
-          "relegationPP": 1.259,
+          "relegationPP": 2.854,
           "titlePP": 0,
-          "playoffsPP": 0.003,
+          "playoffsPP": 0.001,
           "automaticPP": 0
         },
         {
           "clubId": "eng-bristol-city",
           "name": "Bristol City",
           "playedChange": 1,
-          "projectedPoints": -2.28942,
+          "projectedPoints": -2.27611,
           "placesGained": -1,
-          "meanPlacesGained": -0.81957,
+          "meanPlacesGained": -0.8292,
           "promotionPP": 0,
-          "relegationPP": 16.914,
+          "relegationPP": 17.121,
           "titlePP": 0,
           "playoffsPP": 0,
           "automaticPP": 0
@@ -3677,11 +5831,11 @@
           "clubId": "eng-preston-north-end",
           "name": "Preston",
           "playedChange": 1,
-          "projectedPoints": 0.47688,
+          "projectedPoints": 0.53137,
           "placesGained": 0,
-          "meanPlacesGained": 0.11736,
+          "meanPlacesGained": 0.12118,
           "promotionPP": 0,
-          "relegationPP": -2.315,
+          "relegationPP": -2.26,
           "titlePP": 0,
           "playoffsPP": 0,
           "automaticPP": 0
@@ -3691,51 +5845,56 @@
         "promotionPP": {
           "increases": [
             {
-              "clubId": "eng-west-ham-united",
-              "name": "West Ham",
-              "change": 8.198
-            },
-            {
-              "clubId": "eng-wolverhampton-wanderers",
-              "name": "Wolves",
-              "change": 1.026
-            },
-            {
               "clubId": "eng-middlesbrough",
               "name": "Middlesbrough",
-              "change": 0.925
+              "change": 9.435
+            },
+            {
+              "clubId": "eng-west-ham-united",
+              "name": "West Ham",
+              "change": 8.89
+            },
+            {
+              "clubId": "eng-southampton",
+              "name": "Southampton",
+              "change": 4.435
+            },
+            {
+              "clubId": "eng-norwich-city",
+              "name": "Norwich",
+              "change": 3.419
             },
             {
               "clubId": "eng-west-bromwich-albion",
               "name": "West Brom",
-              "change": 0.879
-            },
-            {
-              "clubId": "eng-stoke-city",
-              "name": "Stoke",
-              "change": 0.833
+              "change": 3
             }
           ],
           "decreases": [
             {
+              "clubId": "eng-wolverhampton-wanderers",
+              "name": "Wolves",
+              "change": -13.797
+            },
+            {
               "clubId": "eng-birmingham-city",
               "name": "Birmingham",
-              "change": -11.199
+              "change": -10.41
+            },
+            {
+              "clubId": "eng-queens-park-rangers",
+              "name": "QPR",
+              "change": -2.161
+            },
+            {
+              "clubId": "eng-stoke-city",
+              "name": "Stoke",
+              "change": -1.775
             },
             {
               "clubId": "eng-swansea-city",
               "name": "Swansea",
-              "change": -1.858
-            },
-            {
-              "clubId": "eng-bolton-wanderers",
-              "name": "Bolton",
-              "change": -0.163
-            },
-            {
-              "clubId": "eng-millwall",
-              "name": "Millwall",
-              "change": -0.012
+              "change": -1.579
             }
           ]
         },
@@ -3744,212 +5903,222 @@
             {
               "clubId": "eng-bristol-city",
               "name": "Bristol City",
-              "change": 16.914
+              "change": 17.121
             },
             {
               "clubId": "eng-derby-county",
               "name": "Derby",
-              "change": 1.259
-            },
-            {
-              "clubId": "eng-burnley",
-              "name": "Burnley",
-              "change": 1.178
-            },
-            {
-              "clubId": "eng-lincoln-city",
-              "name": "Lincoln",
-              "change": 0.771
+              "change": 2.854
             },
             {
               "clubId": "eng-millwall",
               "name": "Millwall",
-              "change": 0.451
+              "change": 0.473
+            },
+            {
+              "clubId": "eng-lincoln-city",
+              "name": "Lincoln",
+              "change": 0.261
+            },
+            {
+              "clubId": "eng-blackburn-rovers",
+              "name": "Blackburn",
+              "change": 0.114
             }
           ],
           "decreases": [
             {
               "clubId": "eng-watford",
               "name": "Watford",
-              "change": -17.569
+              "change": -17.679
             },
             {
               "clubId": "eng-preston-north-end",
               "name": "Preston",
-              "change": -2.315
+              "change": -2.26
             },
             {
               "clubId": "eng-cardiff-city",
               "name": "Cardiff",
-              "change": -0.671
+              "change": -0.686
             },
             {
               "clubId": "eng-charlton-athletic",
               "name": "Charlton",
-              "change": -0.229
+              "change": -0.233
             },
             {
-              "clubId": "eng-sheffield-united",
-              "name": "Sheffield United",
-              "change": -0.002
+              "clubId": "eng-burnley",
+              "name": "Burnley",
+              "change": -0.123
             }
           ]
         },
         "titlePP": {
           "increases": [
             {
-              "clubId": "eng-west-ham-united",
-              "name": "West Ham",
-              "change": 1.478
-            },
-            {
               "clubId": "eng-middlesbrough",
               "name": "Middlesbrough",
-              "change": 0.969
+              "change": 13.046
             },
             {
-              "clubId": "eng-wolverhampton-wanderers",
-              "name": "Wolves",
-              "change": 0.374
-            },
-            {
-              "clubId": "eng-stoke-city",
-              "name": "Stoke",
-              "change": 0.339
+              "clubId": "eng-west-ham-united",
+              "name": "West Ham",
+              "change": 1.559
             },
             {
               "clubId": "eng-west-bromwich-albion",
               "name": "West Brom",
-              "change": 0.285
+              "change": 1.472
+            },
+            {
+              "clubId": "eng-southampton",
+              "name": "Southampton",
+              "change": 0.981
+            },
+            {
+              "clubId": "eng-norwich-city",
+              "name": "Norwich",
+              "change": 0.333
             }
           ],
           "decreases": [
             {
+              "clubId": "eng-wolverhampton-wanderers",
+              "name": "Wolves",
+              "change": -13.081
+            },
+            {
               "clubId": "eng-birmingham-city",
               "name": "Birmingham",
-              "change": -3.303
+              "change": -3.036
+            },
+            {
+              "clubId": "eng-stoke-city",
+              "name": "Stoke",
+              "change": -0.87
             },
             {
               "clubId": "eng-swansea-city",
               "name": "Swansea",
-              "change": -0.344
+              "change": -0.315
             },
             {
-              "clubId": "eng-sheffield-united",
-              "name": "Sheffield United",
-              "change": -0.008
-            },
-            {
-              "clubId": "eng-bolton-wanderers",
-              "name": "Bolton",
-              "change": -0.004
-            },
-            {
-              "clubId": "eng-blackburn-rovers",
-              "name": "Blackburn",
-              "change": -0.002
+              "clubId": "eng-queens-park-rangers",
+              "name": "QPR",
+              "change": -0.171
             }
           ]
         },
         "playoffsPP": {
           "increases": [
             {
-              "clubId": "eng-west-ham-united",
-              "name": "West Ham",
-              "change": 11.325
-            },
-            {
-              "clubId": "eng-cardiff-city",
-              "name": "Cardiff",
-              "change": 3.629
-            },
-            {
-              "clubId": "eng-queens-park-rangers",
-              "name": "QPR",
-              "change": 1.005
-            },
-            {
               "clubId": "eng-norwich-city",
               "name": "Norwich",
-              "change": 0.52
-            },
-            {
-              "clubId": "eng-blackburn-rovers",
-              "name": "Blackburn",
-              "change": 0.47
-            }
-          ],
-          "decreases": [
-            {
-              "clubId": "eng-swansea-city",
-              "name": "Swansea",
-              "change": -6.108
-            },
-            {
-              "clubId": "eng-birmingham-city",
-              "name": "Birmingham",
-              "change": -4.314
-            },
-            {
-              "clubId": "eng-bolton-wanderers",
-              "name": "Bolton",
-              "change": -3.187
-            },
-            {
-              "clubId": "eng-middlesbrough",
-              "name": "Middlesbrough",
-              "change": -1.374
+              "change": 12.857
             },
             {
               "clubId": "eng-wolverhampton-wanderers",
               "name": "Wolves",
-              "change": -1.146
+              "change": 12.833
+            },
+            {
+              "clubId": "eng-west-ham-united",
+              "name": "West Ham",
+              "change": 9.87
+            },
+            {
+              "clubId": "eng-wrexham",
+              "name": "Wrexham",
+              "change": 6.519
+            },
+            {
+              "clubId": "eng-southampton",
+              "name": "Southampton",
+              "change": 3.615
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-middlesbrough",
+              "name": "Middlesbrough",
+              "change": -11.263
+            },
+            {
+              "clubId": "eng-queens-park-rangers",
+              "name": "QPR",
+              "change": -10.901
+            },
+            {
+              "clubId": "eng-swansea-city",
+              "name": "Swansea",
+              "change": -7.483
+            },
+            {
+              "clubId": "eng-birmingham-city",
+              "name": "Birmingham",
+              "change": -5.532
+            },
+            {
+              "clubId": "eng-west-bromwich-albion",
+              "name": "West Brom",
+              "change": -3.766
             }
           ]
         },
         "automaticPP": {
           "increases": [
             {
-              "clubId": "eng-west-ham-united",
-              "name": "West Ham",
-              "change": 4.391
-            },
-            {
               "clubId": "eng-middlesbrough",
               "name": "Middlesbrough",
-              "change": 1.461
+              "change": 11.983
             },
             {
-              "clubId": "eng-wolverhampton-wanderers",
-              "name": "Wolves",
-              "change": 1.212
-            },
-            {
-              "clubId": "eng-stoke-city",
-              "name": "Stoke",
-              "change": 0.763
+              "clubId": "eng-west-ham-united",
+              "name": "West Ham",
+              "change": 5.132
             },
             {
               "clubId": "eng-west-bromwich-albion",
               "name": "West Brom",
-              "change": 0.695
+              "change": 3.563
+            },
+            {
+              "clubId": "eng-southampton",
+              "name": "Southampton",
+              "change": 3.05
+            },
+            {
+              "clubId": "eng-norwich-city",
+              "name": "Norwich",
+              "change": 1.153
             }
           ],
           "decreases": [
             {
+              "clubId": "eng-wolverhampton-wanderers",
+              "name": "Wolves",
+              "change": -15.225
+            },
+            {
               "clubId": "eng-birmingham-city",
               "name": "Birmingham",
-              "change": -7.94
+              "change": -7.18
+            },
+            {
+              "clubId": "eng-stoke-city",
+              "name": "Stoke",
+              "change": -1.305
             },
             {
               "clubId": "eng-swansea-city",
               "name": "Swansea",
-              "change": -1.102
+              "change": -0.885
             },
             {
-              "clubId": "eng-bolton-wanderers",
-              "name": "Bolton",
-              "change": -0.029
+              "clubId": "eng-queens-park-rangers",
+              "name": "QPR",
+              "change": -0.593
             }
           ]
         },
@@ -3958,54 +6127,54 @@
             {
               "clubId": "eng-cardiff-city",
               "name": "Cardiff",
-              "change": 3.00439
-            },
-            {
-              "clubId": "eng-west-ham-united",
-              "name": "West Ham",
-              "change": 2.66307
+              "change": 3.08405
             },
             {
               "clubId": "eng-watford",
               "name": "Watford",
-              "change": 2.6524
+              "change": 2.71635
             },
             {
-              "clubId": "eng-preston-north-end",
-              "name": "Preston",
-              "change": 0.47688
+              "clubId": "eng-west-ham-united",
+              "name": "West Ham",
+              "change": 2.66446
             },
             {
-              "clubId": "eng-charlton-athletic",
-              "name": "Charlton",
-              "change": 0.05332
+              "clubId": "eng-norwich-city",
+              "name": "Norwich",
+              "change": 2.32492
+            },
+            {
+              "clubId": "eng-wrexham",
+              "name": "Wrexham",
+              "change": 2.09346
             }
           ],
           "decreases": [
             {
               "clubId": "eng-birmingham-city",
               "name": "Birmingham",
-              "change": -2.98066
+              "change": -2.92
+            },
+            {
+              "clubId": "eng-wolverhampton-wanderers",
+              "name": "Wolves",
+              "change": -2.74533
             },
             {
               "clubId": "eng-bristol-city",
               "name": "Bristol City",
-              "change": -2.28942
+              "change": -2.27611
+            },
+            {
+              "clubId": "eng-queens-park-rangers",
+              "name": "QPR",
+              "change": -1.90708
             },
             {
               "clubId": "eng-bolton-wanderers",
               "name": "Bolton",
-              "change": -1.87992
-            },
-            {
-              "clubId": "eng-swansea-city",
-              "name": "Swansea",
-              "change": -1.2662
-            },
-            {
-              "clubId": "eng-millwall",
-              "name": "Millwall",
-              "change": -0.7263
+              "change": -1.81836
             }
           ]
         },
@@ -4017,30 +6186,40 @@
               "change": 3
             },
             {
+              "clubId": "eng-cardiff-city",
+              "name": "Cardiff",
+              "change": 2
+            },
+            {
+              "clubId": "eng-norwich-city",
+              "name": "Norwich",
+              "change": 2
+            },
+            {
               "clubId": "eng-west-ham-united",
               "name": "West Ham",
               "change": 2
             },
             {
-              "clubId": "eng-blackburn-rovers",
-              "name": "Blackburn",
-              "change": 1
-            },
-            {
-              "clubId": "eng-cardiff-city",
-              "name": "Cardiff",
+              "clubId": "eng-west-bromwich-albion",
+              "name": "West Brom",
               "change": 1
             }
           ],
           "decreases": [
             {
-              "clubId": "eng-bolton-wanderers",
-              "name": "Bolton",
+              "clubId": "eng-queens-park-rangers",
+              "name": "QPR",
               "change": -2
             },
             {
-              "clubId": "eng-southampton",
-              "name": "Southampton",
+              "clubId": "eng-birmingham-city",
+              "name": "Birmingham",
+              "change": -2
+            },
+            {
+              "clubId": "eng-wolverhampton-wanderers",
+              "name": "Wolves",
               "change": -1
             },
             {
@@ -4051,11 +6230,6 @@
             {
               "clubId": "eng-burnley",
               "name": "Burnley",
-              "change": -1
-            },
-            {
-              "clubId": "eng-bristol-city",
-              "name": "Bristol City",
               "change": -1
             }
           ]
@@ -4747,6 +6921,724 @@
     },
     {
       "season": "2026-27",
+      "division": "eng-league-one",
+      "series": "8ffb692f6e3274ebf3ad2348d7c7341f3a72b39786af027a8191bcceaf84a440",
+      "from": "e238a7efc47220228ddf0f36a1083902964c784d270a1af89adc014b7c7bfd11",
+      "to": "2acf8b4b4fee1df1f792fa31f4c8dcb58cda54a2cc9086b454e5baa6f5fe6cde",
+      "fromDate": "2026-12-18",
+      "toDate": "2026-12-19",
+      "fromRecorded": "2026-12-19T01:26:10.238Z",
+      "toRecorded": "2026-12-19T19:55:49.335Z",
+      "trigger": [
+        "results"
+      ],
+      "resultCount": 11,
+      "clubs": [
+        {
+          "clubId": "eng-huddersfield-town",
+          "name": "Huddersfield",
+          "playedChange": 1,
+          "projectedPoints": 0.87255,
+          "placesGained": 0,
+          "meanPlacesGained": 0.00057,
+          "promotionPP": -0.321,
+          "relegationPP": 0,
+          "titlePP": -2.757,
+          "playoffsPP": 1.22,
+          "automaticPP": -0.777
+        },
+        {
+          "clubId": "eng-stockport-county",
+          "name": "Stockport",
+          "playedChange": 1,
+          "projectedPoints": 2.0841,
+          "placesGained": 0,
+          "meanPlacesGained": 0.3474,
+          "promotionPP": 5.857,
+          "relegationPP": 0,
+          "titlePP": 4.207,
+          "playoffsPP": -3.744,
+          "automaticPP": 6.532
+        },
+        {
+          "clubId": "eng-oxford-united",
+          "name": "Oxford",
+          "playedChange": 1,
+          "projectedPoints": 1.51457,
+          "placesGained": 0,
+          "meanPlacesGained": 0.23071,
+          "promotionPP": 2.599,
+          "relegationPP": 0,
+          "titlePP": 0.527,
+          "playoffsPP": 0.537,
+          "automaticPP": 1.992
+        },
+        {
+          "clubId": "eng-bradford-city",
+          "name": "Bradford",
+          "playedChange": 1,
+          "projectedPoints": 1.73038,
+          "placesGained": 1,
+          "meanPlacesGained": 0.77172,
+          "promotionPP": 3.674,
+          "relegationPP": -0.005,
+          "titlePP": 0.122,
+          "playoffsPP": 11.233,
+          "automaticPP": 0.533
+        },
+        {
+          "clubId": "eng-luton-town",
+          "name": "Luton",
+          "playedChange": 1,
+          "projectedPoints": -0.40118,
+          "placesGained": -1,
+          "meanPlacesGained": -0.13815,
+          "promotionPP": -2.628,
+          "relegationPP": 0.002,
+          "titlePP": -0.896,
+          "playoffsPP": 2.078,
+          "automaticPP": -2.86
+        },
+        {
+          "clubId": "eng-reading",
+          "name": "Reading",
+          "playedChange": 1,
+          "projectedPoints": 1.62681,
+          "placesGained": 0,
+          "meanPlacesGained": 0.76627,
+          "promotionPP": 3.208,
+          "relegationPP": -0.006,
+          "titlePP": 0.058,
+          "playoffsPP": 10.566,
+          "automaticPP": 0.433
+        },
+        {
+          "clubId": "eng-leyton-orient",
+          "name": "Leyton Orient",
+          "playedChange": 1,
+          "projectedPoints": -2.59954,
+          "placesGained": 0,
+          "meanPlacesGained": -1.18888,
+          "promotionPP": -5.866,
+          "relegationPP": 0.013,
+          "titlePP": -0.639,
+          "playoffsPP": -10.709,
+          "automaticPP": -2.759
+        },
+        {
+          "clubId": "eng-leicester-city",
+          "name": "Leicester",
+          "playedChange": 1,
+          "projectedPoints": -1.78508,
+          "placesGained": 1,
+          "meanPlacesGained": -0.81485,
+          "promotionPP": -2.43,
+          "relegationPP": 0.033,
+          "titlePP": -0.251,
+          "playoffsPP": -6.374,
+          "automaticPP": -1.095
+        },
+        {
+          "clubId": "eng-milton-keynes-dons",
+          "name": "Milton Keynes Dons",
+          "playedChange": 1,
+          "projectedPoints": -2.34482,
+          "placesGained": -1,
+          "meanPlacesGained": -1.13359,
+          "promotionPP": -4.168,
+          "relegationPP": 0.03,
+          "titlePP": -0.27,
+          "playoffsPP": -9.435,
+          "automaticPP": -1.355
+        },
+        {
+          "clubId": "eng-sheffield-wednesday",
+          "name": "Sheffield Weds",
+          "playedChange": 1,
+          "projectedPoints": -0.60546,
+          "placesGained": 0,
+          "meanPlacesGained": -0.21226,
+          "promotionPP": -0.902,
+          "relegationPP": -0.008,
+          "titlePP": -0.082,
+          "playoffsPP": -1.716,
+          "automaticPP": -0.483
+        },
+        {
+          "clubId": "eng-notts-county",
+          "name": "Notts County",
+          "playedChange": 1,
+          "projectedPoints": 2.64679,
+          "placesGained": 1,
+          "meanPlacesGained": 1.47139,
+          "promotionPP": 1.461,
+          "relegationPP": -0.364,
+          "titlePP": 0.014,
+          "playoffsPP": 7.127,
+          "automaticPP": 0.134
+        },
+        {
+          "clubId": "eng-cambridge-united",
+          "name": "Cambridge",
+          "playedChange": 0,
+          "projectedPoints": -0.05254,
+          "placesGained": -1,
+          "meanPlacesGained": 0.06116,
+          "promotionPP": -0.217,
+          "relegationPP": -0.052,
+          "titlePP": -0.021,
+          "playoffsPP": 0.466,
+          "automaticPP": -0.169
+        },
+        {
+          "clubId": "eng-stevenage",
+          "name": "Stevenage",
+          "playedChange": 0,
+          "projectedPoints": 0.03068,
+          "placesGained": 0,
+          "meanPlacesGained": 0.08929,
+          "promotionPP": 0.083,
+          "relegationPP": -0.063,
+          "titlePP": -0.004,
+          "playoffsPP": 0.435,
+          "automaticPP": -0.044
+        },
+        {
+          "clubId": "eng-wycombe-wanderers",
+          "name": "Wycombe",
+          "playedChange": 1,
+          "projectedPoints": -2.33611,
+          "placesGained": 0,
+          "meanPlacesGained": -1.15793,
+          "promotionPP": -0.3,
+          "relegationPP": 0.89,
+          "titlePP": -0.008,
+          "playoffsPP": -1.924,
+          "automaticPP": -0.068
+        },
+        {
+          "clubId": "eng-plymouth-argyle",
+          "name": "Plymouth",
+          "playedChange": 1,
+          "projectedPoints": -0.31717,
+          "placesGained": 0,
+          "meanPlacesGained": -0.12784,
+          "promotionPP": -0.036,
+          "relegationPP": -0.326,
+          "titlePP": 0,
+          "playoffsPP": -0.186,
+          "automaticPP": -0.009
+        },
+        {
+          "clubId": "eng-mansfield-town",
+          "name": "Mansfield",
+          "playedChange": 1,
+          "projectedPoints": -0.1303,
+          "placesGained": 0,
+          "meanPlacesGained": -0.02958,
+          "promotionPP": -0.052,
+          "relegationPP": -0.54,
+          "titlePP": 0,
+          "playoffsPP": -0.091,
+          "automaticPP": -0.005
+        },
+        {
+          "clubId": "eng-doncaster-rovers",
+          "name": "Doncaster",
+          "playedChange": 1,
+          "projectedPoints": 2.65537,
+          "placesGained": 1,
+          "meanPlacesGained": 1.21921,
+          "promotionPP": 0.03,
+          "relegationPP": -7.348,
+          "titlePP": 0,
+          "playoffsPP": 0.378,
+          "automaticPP": 0.001
+        },
+        {
+          "clubId": "eng-burton-albion",
+          "name": "Burton",
+          "playedChange": 1,
+          "projectedPoints": 2.30158,
+          "placesGained": 1,
+          "meanPlacesGained": 1.03819,
+          "promotionPP": 0.014,
+          "relegationPP": -7.368,
+          "titlePP": 0,
+          "playoffsPP": 0.213,
+          "automaticPP": 0.001
+        },
+        {
+          "clubId": "eng-wigan-athletic",
+          "name": "Wigan",
+          "playedChange": 1,
+          "projectedPoints": -0.62812,
+          "placesGained": -2,
+          "meanPlacesGained": -0.2668,
+          "promotionPP": -0.003,
+          "relegationPP": -0.277,
+          "titlePP": 0,
+          "playoffsPP": -0.067,
+          "automaticPP": -0.002
+        },
+        {
+          "clubId": "eng-afc-wimbledon",
+          "name": "AFC Wimbledon",
+          "playedChange": 1,
+          "projectedPoints": -1.34046,
+          "placesGained": 0,
+          "meanPlacesGained": -0.41303,
+          "promotionPP": -0.003,
+          "relegationPP": 5.248,
+          "titlePP": 0,
+          "playoffsPP": -0.006,
+          "automaticPP": 0
+        },
+        {
+          "clubId": "eng-blackpool",
+          "name": "Blackpool",
+          "playedChange": 1,
+          "projectedPoints": -2.07116,
+          "placesGained": 0,
+          "meanPlacesGained": -0.55435,
+          "promotionPP": 0,
+          "relegationPP": 10.557,
+          "titlePP": 0,
+          "playoffsPP": -0.002,
+          "automaticPP": 0
+        },
+        {
+          "clubId": "eng-peterborough-united",
+          "name": "Peterboro",
+          "playedChange": 1,
+          "projectedPoints": 0.25007,
+          "placesGained": 0,
+          "meanPlacesGained": 0.19666,
+          "promotionPP": 0,
+          "relegationPP": -3.13,
+          "titlePP": 0,
+          "playoffsPP": 0.001,
+          "automaticPP": 0
+        },
+        {
+          "clubId": "eng-bromley",
+          "name": "Bromley",
+          "playedChange": 1,
+          "projectedPoints": -1.26864,
+          "placesGained": 0,
+          "meanPlacesGained": -0.15955,
+          "promotionPP": 0,
+          "relegationPP": 2.281,
+          "titlePP": 0,
+          "playoffsPP": 0,
+          "automaticPP": 0
+        },
+        {
+          "clubId": "eng-barnsley",
+          "name": "Barnsley",
+          "playedChange": 1,
+          "projectedPoints": -0.59497,
+          "placesGained": 0,
+          "meanPlacesGained": 0.00424,
+          "promotionPP": 0,
+          "relegationPP": 0.433,
+          "titlePP": 0,
+          "playoffsPP": 0,
+          "automaticPP": 0
+        }
+      ],
+      "leaders": {
+        "promotionPP": {
+          "increases": [
+            {
+              "clubId": "eng-stockport-county",
+              "name": "Stockport",
+              "change": 5.857
+            },
+            {
+              "clubId": "eng-bradford-city",
+              "name": "Bradford",
+              "change": 3.674
+            },
+            {
+              "clubId": "eng-reading",
+              "name": "Reading",
+              "change": 3.208
+            },
+            {
+              "clubId": "eng-oxford-united",
+              "name": "Oxford",
+              "change": 2.599
+            },
+            {
+              "clubId": "eng-notts-county",
+              "name": "Notts County",
+              "change": 1.461
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-leyton-orient",
+              "name": "Leyton Orient",
+              "change": -5.866
+            },
+            {
+              "clubId": "eng-milton-keynes-dons",
+              "name": "Milton Keynes Dons",
+              "change": -4.168
+            },
+            {
+              "clubId": "eng-luton-town",
+              "name": "Luton",
+              "change": -2.628
+            },
+            {
+              "clubId": "eng-leicester-city",
+              "name": "Leicester",
+              "change": -2.43
+            },
+            {
+              "clubId": "eng-sheffield-wednesday",
+              "name": "Sheffield Weds",
+              "change": -0.902
+            }
+          ]
+        },
+        "relegationPP": {
+          "increases": [
+            {
+              "clubId": "eng-blackpool",
+              "name": "Blackpool",
+              "change": 10.557
+            },
+            {
+              "clubId": "eng-afc-wimbledon",
+              "name": "AFC Wimbledon",
+              "change": 5.248
+            },
+            {
+              "clubId": "eng-bromley",
+              "name": "Bromley",
+              "change": 2.281
+            },
+            {
+              "clubId": "eng-wycombe-wanderers",
+              "name": "Wycombe",
+              "change": 0.89
+            },
+            {
+              "clubId": "eng-barnsley",
+              "name": "Barnsley",
+              "change": 0.433
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-burton-albion",
+              "name": "Burton",
+              "change": -7.368
+            },
+            {
+              "clubId": "eng-doncaster-rovers",
+              "name": "Doncaster",
+              "change": -7.348
+            },
+            {
+              "clubId": "eng-peterborough-united",
+              "name": "Peterboro",
+              "change": -3.13
+            },
+            {
+              "clubId": "eng-mansfield-town",
+              "name": "Mansfield",
+              "change": -0.54
+            },
+            {
+              "clubId": "eng-notts-county",
+              "name": "Notts County",
+              "change": -0.364
+            }
+          ]
+        },
+        "titlePP": {
+          "increases": [
+            {
+              "clubId": "eng-stockport-county",
+              "name": "Stockport",
+              "change": 4.207
+            },
+            {
+              "clubId": "eng-oxford-united",
+              "name": "Oxford",
+              "change": 0.527
+            },
+            {
+              "clubId": "eng-bradford-city",
+              "name": "Bradford",
+              "change": 0.122
+            },
+            {
+              "clubId": "eng-reading",
+              "name": "Reading",
+              "change": 0.058
+            },
+            {
+              "clubId": "eng-notts-county",
+              "name": "Notts County",
+              "change": 0.014
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-huddersfield-town",
+              "name": "Huddersfield",
+              "change": -2.757
+            },
+            {
+              "clubId": "eng-luton-town",
+              "name": "Luton",
+              "change": -0.896
+            },
+            {
+              "clubId": "eng-leyton-orient",
+              "name": "Leyton Orient",
+              "change": -0.639
+            },
+            {
+              "clubId": "eng-milton-keynes-dons",
+              "name": "Milton Keynes Dons",
+              "change": -0.27
+            },
+            {
+              "clubId": "eng-leicester-city",
+              "name": "Leicester",
+              "change": -0.251
+            }
+          ]
+        },
+        "playoffsPP": {
+          "increases": [
+            {
+              "clubId": "eng-bradford-city",
+              "name": "Bradford",
+              "change": 11.233
+            },
+            {
+              "clubId": "eng-reading",
+              "name": "Reading",
+              "change": 10.566
+            },
+            {
+              "clubId": "eng-notts-county",
+              "name": "Notts County",
+              "change": 7.127
+            },
+            {
+              "clubId": "eng-luton-town",
+              "name": "Luton",
+              "change": 2.078
+            },
+            {
+              "clubId": "eng-huddersfield-town",
+              "name": "Huddersfield",
+              "change": 1.22
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-leyton-orient",
+              "name": "Leyton Orient",
+              "change": -10.709
+            },
+            {
+              "clubId": "eng-milton-keynes-dons",
+              "name": "Milton Keynes Dons",
+              "change": -9.435
+            },
+            {
+              "clubId": "eng-leicester-city",
+              "name": "Leicester",
+              "change": -6.374
+            },
+            {
+              "clubId": "eng-stockport-county",
+              "name": "Stockport",
+              "change": -3.744
+            },
+            {
+              "clubId": "eng-wycombe-wanderers",
+              "name": "Wycombe",
+              "change": -1.924
+            }
+          ]
+        },
+        "automaticPP": {
+          "increases": [
+            {
+              "clubId": "eng-stockport-county",
+              "name": "Stockport",
+              "change": 6.532
+            },
+            {
+              "clubId": "eng-oxford-united",
+              "name": "Oxford",
+              "change": 1.992
+            },
+            {
+              "clubId": "eng-bradford-city",
+              "name": "Bradford",
+              "change": 0.533
+            },
+            {
+              "clubId": "eng-reading",
+              "name": "Reading",
+              "change": 0.433
+            },
+            {
+              "clubId": "eng-notts-county",
+              "name": "Notts County",
+              "change": 0.134
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-luton-town",
+              "name": "Luton",
+              "change": -2.86
+            },
+            {
+              "clubId": "eng-leyton-orient",
+              "name": "Leyton Orient",
+              "change": -2.759
+            },
+            {
+              "clubId": "eng-milton-keynes-dons",
+              "name": "Milton Keynes Dons",
+              "change": -1.355
+            },
+            {
+              "clubId": "eng-leicester-city",
+              "name": "Leicester",
+              "change": -1.095
+            },
+            {
+              "clubId": "eng-huddersfield-town",
+              "name": "Huddersfield",
+              "change": -0.777
+            }
+          ]
+        },
+        "projectedPoints": {
+          "increases": [
+            {
+              "clubId": "eng-doncaster-rovers",
+              "name": "Doncaster",
+              "change": 2.65537
+            },
+            {
+              "clubId": "eng-notts-county",
+              "name": "Notts County",
+              "change": 2.64679
+            },
+            {
+              "clubId": "eng-burton-albion",
+              "name": "Burton",
+              "change": 2.30158
+            },
+            {
+              "clubId": "eng-stockport-county",
+              "name": "Stockport",
+              "change": 2.0841
+            },
+            {
+              "clubId": "eng-bradford-city",
+              "name": "Bradford",
+              "change": 1.73038
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-leyton-orient",
+              "name": "Leyton Orient",
+              "change": -2.59954
+            },
+            {
+              "clubId": "eng-milton-keynes-dons",
+              "name": "Milton Keynes Dons",
+              "change": -2.34482
+            },
+            {
+              "clubId": "eng-wycombe-wanderers",
+              "name": "Wycombe",
+              "change": -2.33611
+            },
+            {
+              "clubId": "eng-blackpool",
+              "name": "Blackpool",
+              "change": -2.07116
+            },
+            {
+              "clubId": "eng-leicester-city",
+              "name": "Leicester",
+              "change": -1.78508
+            }
+          ]
+        },
+        "placesGained": {
+          "increases": [
+            {
+              "clubId": "eng-bradford-city",
+              "name": "Bradford",
+              "change": 1
+            },
+            {
+              "clubId": "eng-burton-albion",
+              "name": "Burton",
+              "change": 1
+            },
+            {
+              "clubId": "eng-doncaster-rovers",
+              "name": "Doncaster",
+              "change": 1
+            },
+            {
+              "clubId": "eng-leicester-city",
+              "name": "Leicester",
+              "change": 1
+            },
+            {
+              "clubId": "eng-notts-county",
+              "name": "Notts County",
+              "change": 1
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-wigan-athletic",
+              "name": "Wigan",
+              "change": -2
+            },
+            {
+              "clubId": "eng-milton-keynes-dons",
+              "name": "Milton Keynes Dons",
+              "change": -1
+            },
+            {
+              "clubId": "eng-luton-town",
+              "name": "Luton",
+              "change": -1
+            },
+            {
+              "clubId": "eng-cambridge-united",
+              "name": "Cambridge",
+              "change": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "season": "2026-27",
       "division": "eng-league-two",
       "series": "8f478179ef79fa9fe09b9c77d71d0742aa900d90b49a867324509ef2d225188e",
       "from": "88279055987169f84daef7dc48393eaedeb712b5b5562445579aaf254d9dde52",
@@ -5423,6 +8315,729 @@
               "clubId": "eng-salford-city",
               "name": "Salford",
               "change": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "season": "2026-27",
+      "division": "eng-league-two",
+      "series": "8f478179ef79fa9fe09b9c77d71d0742aa900d90b49a867324509ef2d225188e",
+      "from": "4232c5452d5f6792b2bcaaa035bf0a600a36cb8f5823fdb9afee93e9fed78907",
+      "to": "d644b6c526cf7eb12591d8f4b1ce139160bfb4f0f7c2ce1484ac7c26fde9e236",
+      "fromDate": "2026-12-17",
+      "toDate": "2026-12-19",
+      "fromRecorded": "2026-12-18T01:34:52.531Z",
+      "toRecorded": "2026-12-19T19:55:52.599Z",
+      "trigger": [
+        "results"
+      ],
+      "resultCount": 10,
+      "clubs": [
+        {
+          "clubId": "eng-barnet",
+          "name": "Barnet",
+          "playedChange": 1,
+          "projectedPoints": -0.418,
+          "placesGained": 0,
+          "meanPlacesGained": 0.11908,
+          "promotionPP": 1.281,
+          "relegationPP": 0,
+          "titlePP": 4.995,
+          "playoffsPP": -2.609,
+          "automaticPP": 2.368
+        },
+        {
+          "clubId": "eng-salford-city",
+          "name": "Salford",
+          "playedChange": 0,
+          "projectedPoints": -0.13284,
+          "placesGained": 1,
+          "meanPlacesGained": 0.13035,
+          "promotionPP": 2.974,
+          "relegationPP": 0,
+          "titlePP": 3.358,
+          "playoffsPP": -5.035,
+          "automaticPP": 4.38
+        },
+        {
+          "clubId": "eng-chesterfield",
+          "name": "Chesterfield",
+          "playedChange": 1,
+          "projectedPoints": -2.79844,
+          "placesGained": -1,
+          "meanPlacesGained": -0.97477,
+          "promotionPP": -12.854,
+          "relegationPP": 0,
+          "titlePP": -5.99,
+          "playoffsPP": 3.309,
+          "automaticPP": -12.624
+        },
+        {
+          "clubId": "eng-walsall",
+          "name": "Walsall",
+          "playedChange": 1,
+          "projectedPoints": -3.17408,
+          "placesGained": 0,
+          "meanPlacesGained": -1.19326,
+          "promotionPP": -14.589,
+          "relegationPP": 0.001,
+          "titlePP": -6.034,
+          "playoffsPP": 2.459,
+          "automaticPP": -14.373
+        },
+        {
+          "clubId": "eng-grimsby-town",
+          "name": "Grimsby",
+          "playedChange": 1,
+          "projectedPoints": -0.81936,
+          "placesGained": 0,
+          "meanPlacesGained": -0.3155,
+          "promotionPP": -1.524,
+          "relegationPP": -0.001,
+          "titlePP": -0.014,
+          "playoffsPP": -4.831,
+          "automaticPP": -0.147
+        },
+        {
+          "clubId": "eng-tranmere-rovers",
+          "name": "Tranmere",
+          "playedChange": 1,
+          "projectedPoints": -0.73482,
+          "placesGained": 0,
+          "meanPlacesGained": -0.33722,
+          "promotionPP": -0.938,
+          "relegationPP": 0.001,
+          "titlePP": 0.233,
+          "playoffsPP": -5.602,
+          "automaticPP": 0.261
+        },
+        {
+          "clubId": "eng-york-city",
+          "name": "York",
+          "playedChange": 1,
+          "projectedPoints": 2.73219,
+          "placesGained": 0,
+          "meanPlacesGained": 1.55425,
+          "promotionPP": 10.816,
+          "relegationPP": -0.062,
+          "titlePP": 1.662,
+          "playoffsPP": 7.368,
+          "automaticPP": 8.187
+        },
+        {
+          "clubId": "eng-port-vale",
+          "name": "Port Vale",
+          "playedChange": 1,
+          "projectedPoints": 2.47321,
+          "placesGained": 0,
+          "meanPlacesGained": 1.38328,
+          "promotionPP": 7.661,
+          "relegationPP": -0.079,
+          "titlePP": 0.883,
+          "playoffsPP": 7.148,
+          "automaticPP": 5.549
+        },
+        {
+          "clubId": "eng-accrington-stanley",
+          "name": "Accrington",
+          "playedChange": 1,
+          "projectedPoints": 2.6952,
+          "placesGained": 3,
+          "meanPlacesGained": 1.51872,
+          "promotionPP": 5.915,
+          "relegationPP": -0.213,
+          "titlePP": 0.523,
+          "playoffsPP": 8.268,
+          "automaticPP": 3.628
+        },
+        {
+          "clubId": "eng-gillingham",
+          "name": "Gillingham",
+          "playedChange": 1,
+          "projectedPoints": 1.91149,
+          "placesGained": 3,
+          "meanPlacesGained": 1.00163,
+          "promotionPP": 3.049,
+          "relegationPP": -0.236,
+          "titlePP": 0.263,
+          "playoffsPP": 4.453,
+          "automaticPP": 1.94
+        },
+        {
+          "clubId": "eng-fleetwood-town",
+          "name": "Fleetwood Town",
+          "playedChange": 0,
+          "projectedPoints": -0.11532,
+          "placesGained": -2,
+          "meanPlacesGained": -0.19728,
+          "promotionPP": 0.458,
+          "relegationPP": -0.007,
+          "titlePP": 0.133,
+          "playoffsPP": -2.45,
+          "automaticPP": 0.82
+        },
+        {
+          "clubId": "eng-exeter-city",
+          "name": "Exeter",
+          "playedChange": 1,
+          "projectedPoints": -0.33952,
+          "placesGained": -2,
+          "meanPlacesGained": -0.33673,
+          "promotionPP": -0.342,
+          "relegationPP": -0.004,
+          "titlePP": 0.004,
+          "playoffsPP": -3.012,
+          "automaticPP": 0.381
+        },
+        {
+          "clubId": "eng-newport-county",
+          "name": "Newport County",
+          "playedChange": 1,
+          "projectedPoints": -1.0949,
+          "placesGained": -2,
+          "meanPlacesGained": -0.81072,
+          "promotionPP": -1.326,
+          "relegationPP": 0.096,
+          "titlePP": -0.025,
+          "playoffsPP": -4.847,
+          "automaticPP": -0.418
+        },
+        {
+          "clubId": "eng-crewe-alexandra",
+          "name": "Crewe",
+          "playedChange": 0,
+          "projectedPoints": -0.03694,
+          "placesGained": 0,
+          "meanPlacesGained": -0.18729,
+          "promotionPP": 0.186,
+          "relegationPP": -0.046,
+          "titlePP": 0.038,
+          "playoffsPP": -1.122,
+          "automaticPP": 0.271
+        },
+        {
+          "clubId": "eng-cheltenham-town",
+          "name": "Cheltenham",
+          "playedChange": 1,
+          "projectedPoints": -1.53103,
+          "placesGained": 0,
+          "meanPlacesGained": -1.08427,
+          "promotionPP": -0.853,
+          "relegationPP": 0.428,
+          "titlePP": -0.032,
+          "playoffsPP": -3.597,
+          "automaticPP": -0.281
+        },
+        {
+          "clubId": "eng-rochdale",
+          "name": "Rochdale",
+          "playedChange": 1,
+          "projectedPoints": 2.20371,
+          "placesGained": 1,
+          "meanPlacesGained": 1.10948,
+          "promotionPP": 0.061,
+          "relegationPP": -7.933,
+          "titlePP": 0,
+          "playoffsPP": 0.377,
+          "automaticPP": 0.024
+        },
+        {
+          "clubId": "eng-colchester-united",
+          "name": "Colchester",
+          "playedChange": 0,
+          "projectedPoints": 0.15373,
+          "placesGained": -1,
+          "meanPlacesGained": -0.0008,
+          "promotionPP": 0.021,
+          "relegationPP": -0.724,
+          "titlePP": 0.002,
+          "playoffsPP": -0.053,
+          "automaticPP": 0.018
+        },
+        {
+          "clubId": "eng-shrewsbury-town",
+          "name": "Shrewsbury",
+          "playedChange": 1,
+          "projectedPoints": 3.32795,
+          "placesGained": 5,
+          "meanPlacesGained": 1.65467,
+          "promotionPP": 0.052,
+          "relegationPP": -15.21,
+          "titlePP": 0.002,
+          "playoffsPP": 0.284,
+          "automaticPP": 0.012
+        },
+        {
+          "clubId": "eng-northampton-town",
+          "name": "Northampton",
+          "playedChange": 1,
+          "projectedPoints": -0.01798,
+          "placesGained": -1,
+          "meanPlacesGained": -0.07769,
+          "promotionPP": 0.003,
+          "relegationPP": -0.849,
+          "titlePP": 0,
+          "playoffsPP": -0.048,
+          "automaticPP": 0.008
+        },
+        {
+          "clubId": "eng-oldham-athletic",
+          "name": "Oldham",
+          "playedChange": 1,
+          "projectedPoints": 0.21367,
+          "placesGained": 0,
+          "meanPlacesGained": 0.07071,
+          "promotionPP": 0.004,
+          "relegationPP": -2.137,
+          "titlePP": -0.001,
+          "playoffsPP": -0.037,
+          "automaticPP": 0.004
+        },
+        {
+          "clubId": "eng-bristol-rovers",
+          "name": "Bristol Rvs",
+          "playedChange": 1,
+          "projectedPoints": -1.63248,
+          "placesGained": -2,
+          "meanPlacesGained": -0.84483,
+          "promotionPP": -0.005,
+          "relegationPP": 6.588,
+          "titlePP": 0,
+          "playoffsPP": -0.133,
+          "automaticPP": -0.001
+        },
+        {
+          "clubId": "eng-rotherham-united",
+          "name": "Rotherham",
+          "playedChange": 1,
+          "projectedPoints": -1.93004,
+          "placesGained": 0,
+          "meanPlacesGained": -0.97321,
+          "promotionPP": -0.024,
+          "relegationPP": 9.527,
+          "titlePP": 0,
+          "playoffsPP": -0.119,
+          "automaticPP": -0.005
+        },
+        {
+          "clubId": "eng-swindon-town",
+          "name": "Swindon",
+          "playedChange": 1,
+          "projectedPoints": 0.09213,
+          "placesGained": 1,
+          "meanPlacesGained": 0.0192,
+          "promotionPP": -0.004,
+          "relegationPP": -1.852,
+          "titlePP": 0,
+          "playoffsPP": -0.023,
+          "automaticPP": 0
+        },
+        {
+          "clubId": "eng-crawley-town",
+          "name": "Crawley Town",
+          "playedChange": 1,
+          "projectedPoints": -2.40962,
+          "placesGained": -3,
+          "meanPlacesGained": -1.2278,
+          "promotionPP": -0.022,
+          "relegationPP": 12.712,
+          "titlePP": 0,
+          "playoffsPP": -0.148,
+          "automaticPP": -0.002
+        }
+      ],
+      "leaders": {
+        "promotionPP": {
+          "increases": [
+            {
+              "clubId": "eng-york-city",
+              "name": "York",
+              "change": 10.816
+            },
+            {
+              "clubId": "eng-port-vale",
+              "name": "Port Vale",
+              "change": 7.661
+            },
+            {
+              "clubId": "eng-accrington-stanley",
+              "name": "Accrington",
+              "change": 5.915
+            },
+            {
+              "clubId": "eng-gillingham",
+              "name": "Gillingham",
+              "change": 3.049
+            },
+            {
+              "clubId": "eng-salford-city",
+              "name": "Salford",
+              "change": 2.974
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-walsall",
+              "name": "Walsall",
+              "change": -14.589
+            },
+            {
+              "clubId": "eng-chesterfield",
+              "name": "Chesterfield",
+              "change": -12.854
+            },
+            {
+              "clubId": "eng-grimsby-town",
+              "name": "Grimsby",
+              "change": -1.524
+            },
+            {
+              "clubId": "eng-newport-county",
+              "name": "Newport County",
+              "change": -1.326
+            },
+            {
+              "clubId": "eng-tranmere-rovers",
+              "name": "Tranmere",
+              "change": -0.938
+            }
+          ]
+        },
+        "relegationPP": {
+          "increases": [
+            {
+              "clubId": "eng-crawley-town",
+              "name": "Crawley Town",
+              "change": 12.712
+            },
+            {
+              "clubId": "eng-rotherham-united",
+              "name": "Rotherham",
+              "change": 9.527
+            },
+            {
+              "clubId": "eng-bristol-rovers",
+              "name": "Bristol Rvs",
+              "change": 6.588
+            },
+            {
+              "clubId": "eng-cheltenham-town",
+              "name": "Cheltenham",
+              "change": 0.428
+            },
+            {
+              "clubId": "eng-newport-county",
+              "name": "Newport County",
+              "change": 0.096
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-shrewsbury-town",
+              "name": "Shrewsbury",
+              "change": -15.21
+            },
+            {
+              "clubId": "eng-rochdale",
+              "name": "Rochdale",
+              "change": -7.933
+            },
+            {
+              "clubId": "eng-oldham-athletic",
+              "name": "Oldham",
+              "change": -2.137
+            },
+            {
+              "clubId": "eng-swindon-town",
+              "name": "Swindon",
+              "change": -1.852
+            },
+            {
+              "clubId": "eng-northampton-town",
+              "name": "Northampton",
+              "change": -0.849
+            }
+          ]
+        },
+        "titlePP": {
+          "increases": [
+            {
+              "clubId": "eng-barnet",
+              "name": "Barnet",
+              "change": 4.995
+            },
+            {
+              "clubId": "eng-salford-city",
+              "name": "Salford",
+              "change": 3.358
+            },
+            {
+              "clubId": "eng-york-city",
+              "name": "York",
+              "change": 1.662
+            },
+            {
+              "clubId": "eng-port-vale",
+              "name": "Port Vale",
+              "change": 0.883
+            },
+            {
+              "clubId": "eng-accrington-stanley",
+              "name": "Accrington",
+              "change": 0.523
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-walsall",
+              "name": "Walsall",
+              "change": -6.034
+            },
+            {
+              "clubId": "eng-chesterfield",
+              "name": "Chesterfield",
+              "change": -5.99
+            },
+            {
+              "clubId": "eng-cheltenham-town",
+              "name": "Cheltenham",
+              "change": -0.032
+            },
+            {
+              "clubId": "eng-newport-county",
+              "name": "Newport County",
+              "change": -0.025
+            },
+            {
+              "clubId": "eng-grimsby-town",
+              "name": "Grimsby",
+              "change": -0.014
+            }
+          ]
+        },
+        "playoffsPP": {
+          "increases": [
+            {
+              "clubId": "eng-accrington-stanley",
+              "name": "Accrington",
+              "change": 8.268
+            },
+            {
+              "clubId": "eng-york-city",
+              "name": "York",
+              "change": 7.368
+            },
+            {
+              "clubId": "eng-port-vale",
+              "name": "Port Vale",
+              "change": 7.148
+            },
+            {
+              "clubId": "eng-gillingham",
+              "name": "Gillingham",
+              "change": 4.453
+            },
+            {
+              "clubId": "eng-chesterfield",
+              "name": "Chesterfield",
+              "change": 3.309
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-tranmere-rovers",
+              "name": "Tranmere",
+              "change": -5.602
+            },
+            {
+              "clubId": "eng-salford-city",
+              "name": "Salford",
+              "change": -5.035
+            },
+            {
+              "clubId": "eng-newport-county",
+              "name": "Newport County",
+              "change": -4.847
+            },
+            {
+              "clubId": "eng-grimsby-town",
+              "name": "Grimsby",
+              "change": -4.831
+            },
+            {
+              "clubId": "eng-cheltenham-town",
+              "name": "Cheltenham",
+              "change": -3.597
+            }
+          ]
+        },
+        "automaticPP": {
+          "increases": [
+            {
+              "clubId": "eng-york-city",
+              "name": "York",
+              "change": 8.187
+            },
+            {
+              "clubId": "eng-port-vale",
+              "name": "Port Vale",
+              "change": 5.549
+            },
+            {
+              "clubId": "eng-salford-city",
+              "name": "Salford",
+              "change": 4.38
+            },
+            {
+              "clubId": "eng-accrington-stanley",
+              "name": "Accrington",
+              "change": 3.628
+            },
+            {
+              "clubId": "eng-barnet",
+              "name": "Barnet",
+              "change": 2.368
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-walsall",
+              "name": "Walsall",
+              "change": -14.373
+            },
+            {
+              "clubId": "eng-chesterfield",
+              "name": "Chesterfield",
+              "change": -12.624
+            },
+            {
+              "clubId": "eng-newport-county",
+              "name": "Newport County",
+              "change": -0.418
+            },
+            {
+              "clubId": "eng-cheltenham-town",
+              "name": "Cheltenham",
+              "change": -0.281
+            },
+            {
+              "clubId": "eng-grimsby-town",
+              "name": "Grimsby",
+              "change": -0.147
+            }
+          ]
+        },
+        "projectedPoints": {
+          "increases": [
+            {
+              "clubId": "eng-shrewsbury-town",
+              "name": "Shrewsbury",
+              "change": 3.32795
+            },
+            {
+              "clubId": "eng-york-city",
+              "name": "York",
+              "change": 2.73219
+            },
+            {
+              "clubId": "eng-accrington-stanley",
+              "name": "Accrington",
+              "change": 2.6952
+            },
+            {
+              "clubId": "eng-port-vale",
+              "name": "Port Vale",
+              "change": 2.47321
+            },
+            {
+              "clubId": "eng-rochdale",
+              "name": "Rochdale",
+              "change": 2.20371
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-walsall",
+              "name": "Walsall",
+              "change": -3.17408
+            },
+            {
+              "clubId": "eng-chesterfield",
+              "name": "Chesterfield",
+              "change": -2.79844
+            },
+            {
+              "clubId": "eng-crawley-town",
+              "name": "Crawley Town",
+              "change": -2.40962
+            },
+            {
+              "clubId": "eng-rotherham-united",
+              "name": "Rotherham",
+              "change": -1.93004
+            },
+            {
+              "clubId": "eng-bristol-rovers",
+              "name": "Bristol Rvs",
+              "change": -1.63248
+            }
+          ]
+        },
+        "placesGained": {
+          "increases": [
+            {
+              "clubId": "eng-shrewsbury-town",
+              "name": "Shrewsbury",
+              "change": 5
+            },
+            {
+              "clubId": "eng-accrington-stanley",
+              "name": "Accrington",
+              "change": 3
+            },
+            {
+              "clubId": "eng-gillingham",
+              "name": "Gillingham",
+              "change": 3
+            },
+            {
+              "clubId": "eng-rochdale",
+              "name": "Rochdale",
+              "change": 1
+            },
+            {
+              "clubId": "eng-salford-city",
+              "name": "Salford",
+              "change": 1
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-crawley-town",
+              "name": "Crawley Town",
+              "change": -3
+            },
+            {
+              "clubId": "eng-newport-county",
+              "name": "Newport County",
+              "change": -2
+            },
+            {
+              "clubId": "eng-fleetwood-town",
+              "name": "Fleetwood Town",
+              "change": -2
+            },
+            {
+              "clubId": "eng-exeter-city",
+              "name": "Exeter",
+              "change": -2
+            },
+            {
+              "clubId": "eng-bristol-rovers",
+              "name": "Bristol Rvs",
+              "change": -2
             }
           ]
         }
@@ -6314,67 +9929,87 @@
           "fromDate": "2026-12-18",
           "toDate": "2026-12-19",
           "from": "1a74e890384d906723f99a7bb8db213954e1015d242c977842b24edbeef911b4",
-          "to": "b4e1fbb1ebbf51a65b597bd7300aa4ffbc18a0ba2337cb92ed07d1367b6afbf7"
+          "to": "2ed8ff856579172265ac78f6d7c25b52b35ee98e2537bf9d0bac1422d1780830"
+        },
+        {
+          "division": "eng-league-one",
+          "fromDate": "2026-12-18",
+          "toDate": "2026-12-19",
+          "from": "e238a7efc47220228ddf0f36a1083902964c784d270a1af89adc014b7c7bfd11",
+          "to": "2acf8b4b4fee1df1f792fa31f4c8dcb58cda54a2cc9086b454e5baa6f5fe6cde"
+        },
+        {
+          "division": "eng-league-two",
+          "fromDate": "2026-12-17",
+          "toDate": "2026-12-19",
+          "from": "4232c5452d5f6792b2bcaaa035bf0a600a36cb8f5823fdb9afee93e9fed78907",
+          "to": "d644b6c526cf7eb12591d8f4b1ce139160bfb4f0f7c2ce1484ac7c26fde9e236"
         }
       ],
       "leaders": {
         "promotionPP": {
           "increases": [
             {
-              "clubId": "eng-west-ham-united",
-              "name": "West Ham",
-              "change": 8.198,
-              "division": "eng-championship"
-            },
-            {
-              "clubId": "eng-wolverhampton-wanderers",
-              "name": "Wolves",
-              "change": 1.026,
-              "division": "eng-championship"
+              "clubId": "eng-york-city",
+              "name": "York",
+              "change": 10.816,
+              "division": "eng-league-two"
             },
             {
               "clubId": "eng-middlesbrough",
               "name": "Middlesbrough",
-              "change": 0.925,
+              "change": 9.435,
               "division": "eng-championship"
             },
             {
-              "clubId": "eng-west-bromwich-albion",
-              "name": "West Brom",
-              "change": 0.879,
+              "clubId": "eng-west-ham-united",
+              "name": "West Ham",
+              "change": 8.89,
               "division": "eng-championship"
             },
             {
-              "clubId": "eng-stoke-city",
-              "name": "Stoke",
-              "change": 0.833,
-              "division": "eng-championship"
+              "clubId": "eng-port-vale",
+              "name": "Port Vale",
+              "change": 7.661,
+              "division": "eng-league-two"
+            },
+            {
+              "clubId": "eng-accrington-stanley",
+              "name": "Accrington",
+              "change": 5.915,
+              "division": "eng-league-two"
             }
           ],
           "decreases": [
             {
+              "clubId": "eng-walsall",
+              "name": "Walsall",
+              "change": -14.589,
+              "division": "eng-league-two"
+            },
+            {
+              "clubId": "eng-wolverhampton-wanderers",
+              "name": "Wolves",
+              "change": -13.797,
+              "division": "eng-championship"
+            },
+            {
+              "clubId": "eng-chesterfield",
+              "name": "Chesterfield",
+              "change": -12.854,
+              "division": "eng-league-two"
+            },
+            {
               "clubId": "eng-birmingham-city",
               "name": "Birmingham",
-              "change": -11.199,
+              "change": -10.41,
               "division": "eng-championship"
             },
             {
-              "clubId": "eng-swansea-city",
-              "name": "Swansea",
-              "change": -1.858,
-              "division": "eng-championship"
-            },
-            {
-              "clubId": "eng-bolton-wanderers",
-              "name": "Bolton",
-              "change": -0.163,
-              "division": "eng-championship"
-            },
-            {
-              "clubId": "eng-millwall",
-              "name": "Millwall",
-              "change": -0.012,
-              "division": "eng-championship"
+              "clubId": "eng-leyton-orient",
+              "name": "Leyton Orient",
+              "change": -5.866,
+              "division": "eng-league-one"
             }
           ]
         },
@@ -6383,195 +10018,195 @@
             {
               "clubId": "eng-bristol-city",
               "name": "Bristol City",
-              "change": 16.914,
+              "change": 17.121,
               "division": "eng-championship"
             },
             {
-              "clubId": "eng-derby-county",
-              "name": "Derby",
-              "change": 1.259,
-              "division": "eng-championship"
+              "clubId": "eng-crawley-town",
+              "name": "Crawley Town",
+              "change": 12.712,
+              "division": "eng-league-two"
             },
             {
-              "clubId": "eng-burnley",
-              "name": "Burnley",
-              "change": 1.178,
-              "division": "eng-championship"
+              "clubId": "eng-blackpool",
+              "name": "Blackpool",
+              "change": 10.557,
+              "division": "eng-league-one"
             },
             {
-              "clubId": "eng-lincoln-city",
-              "name": "Lincoln",
-              "change": 0.771,
-              "division": "eng-championship"
+              "clubId": "eng-rotherham-united",
+              "name": "Rotherham",
+              "change": 9.527,
+              "division": "eng-league-two"
             },
             {
-              "clubId": "eng-millwall",
-              "name": "Millwall",
-              "change": 0.451,
-              "division": "eng-championship"
+              "clubId": "eng-bristol-rovers",
+              "name": "Bristol Rvs",
+              "change": 6.588,
+              "division": "eng-league-two"
             }
           ],
           "decreases": [
             {
               "clubId": "eng-watford",
               "name": "Watford",
-              "change": -17.569,
+              "change": -17.679,
               "division": "eng-championship"
             },
             {
-              "clubId": "eng-preston-north-end",
-              "name": "Preston",
-              "change": -2.315,
-              "division": "eng-championship"
+              "clubId": "eng-shrewsbury-town",
+              "name": "Shrewsbury",
+              "change": -15.21,
+              "division": "eng-league-two"
             },
             {
-              "clubId": "eng-cardiff-city",
-              "name": "Cardiff",
-              "change": -0.671,
-              "division": "eng-championship"
+              "clubId": "eng-rochdale",
+              "name": "Rochdale",
+              "change": -7.933,
+              "division": "eng-league-two"
             },
             {
-              "clubId": "eng-charlton-athletic",
-              "name": "Charlton",
-              "change": -0.229,
-              "division": "eng-championship"
+              "clubId": "eng-burton-albion",
+              "name": "Burton",
+              "change": -7.368,
+              "division": "eng-league-one"
             },
             {
-              "clubId": "eng-sheffield-united",
-              "name": "Sheffield United",
-              "change": -0.002,
-              "division": "eng-championship"
+              "clubId": "eng-doncaster-rovers",
+              "name": "Doncaster",
+              "change": -7.348,
+              "division": "eng-league-one"
             }
           ]
         },
         "titlePP": {
           "increases": [
             {
-              "clubId": "eng-west-ham-united",
-              "name": "West Ham",
-              "change": 1.478,
-              "division": "eng-championship"
-            },
-            {
               "clubId": "eng-middlesbrough",
               "name": "Middlesbrough",
-              "change": 0.969,
+              "change": 13.046,
               "division": "eng-championship"
             },
             {
-              "clubId": "eng-wolverhampton-wanderers",
-              "name": "Wolves",
-              "change": 0.374,
-              "division": "eng-championship"
+              "clubId": "eng-barnet",
+              "name": "Barnet",
+              "change": 4.995,
+              "division": "eng-league-two"
             },
             {
-              "clubId": "eng-stoke-city",
-              "name": "Stoke",
-              "change": 0.339,
-              "division": "eng-championship"
+              "clubId": "eng-stockport-county",
+              "name": "Stockport",
+              "change": 4.207,
+              "division": "eng-league-one"
             },
             {
-              "clubId": "eng-west-bromwich-albion",
-              "name": "West Brom",
-              "change": 0.285,
-              "division": "eng-championship"
+              "clubId": "eng-salford-city",
+              "name": "Salford",
+              "change": 3.358,
+              "division": "eng-league-two"
+            },
+            {
+              "clubId": "eng-york-city",
+              "name": "York",
+              "change": 1.662,
+              "division": "eng-league-two"
             }
           ],
           "decreases": [
             {
+              "clubId": "eng-wolverhampton-wanderers",
+              "name": "Wolves",
+              "change": -13.081,
+              "division": "eng-championship"
+            },
+            {
+              "clubId": "eng-walsall",
+              "name": "Walsall",
+              "change": -6.034,
+              "division": "eng-league-two"
+            },
+            {
+              "clubId": "eng-chesterfield",
+              "name": "Chesterfield",
+              "change": -5.99,
+              "division": "eng-league-two"
+            },
+            {
               "clubId": "eng-birmingham-city",
               "name": "Birmingham",
-              "change": -3.303,
+              "change": -3.036,
               "division": "eng-championship"
             },
             {
-              "clubId": "eng-swansea-city",
-              "name": "Swansea",
-              "change": -0.344,
-              "division": "eng-championship"
-            },
-            {
-              "clubId": "eng-sheffield-united",
-              "name": "Sheffield United",
-              "change": -0.008,
-              "division": "eng-championship"
-            },
-            {
-              "clubId": "eng-bolton-wanderers",
-              "name": "Bolton",
-              "change": -0.004,
-              "division": "eng-championship"
-            },
-            {
-              "clubId": "eng-blackburn-rovers",
-              "name": "Blackburn",
-              "change": -0.002,
-              "division": "eng-championship"
+              "clubId": "eng-huddersfield-town",
+              "name": "Huddersfield",
+              "change": -2.757,
+              "division": "eng-league-one"
             }
           ]
         },
         "playoffsPP": {
           "increases": [
             {
-              "clubId": "eng-west-ham-united",
-              "name": "West Ham",
-              "change": 11.325,
-              "division": "eng-championship"
-            },
-            {
-              "clubId": "eng-cardiff-city",
-              "name": "Cardiff",
-              "change": 3.629,
-              "division": "eng-championship"
-            },
-            {
-              "clubId": "eng-queens-park-rangers",
-              "name": "QPR",
-              "change": 1.005,
-              "division": "eng-championship"
-            },
-            {
               "clubId": "eng-norwich-city",
               "name": "Norwich",
-              "change": 0.52,
-              "division": "eng-championship"
-            },
-            {
-              "clubId": "eng-blackburn-rovers",
-              "name": "Blackburn",
-              "change": 0.47,
-              "division": "eng-championship"
-            }
-          ],
-          "decreases": [
-            {
-              "clubId": "eng-swansea-city",
-              "name": "Swansea",
-              "change": -6.108,
-              "division": "eng-championship"
-            },
-            {
-              "clubId": "eng-birmingham-city",
-              "name": "Birmingham",
-              "change": -4.314,
-              "division": "eng-championship"
-            },
-            {
-              "clubId": "eng-bolton-wanderers",
-              "name": "Bolton",
-              "change": -3.187,
-              "division": "eng-championship"
-            },
-            {
-              "clubId": "eng-middlesbrough",
-              "name": "Middlesbrough",
-              "change": -1.374,
+              "change": 12.857,
               "division": "eng-championship"
             },
             {
               "clubId": "eng-wolverhampton-wanderers",
               "name": "Wolves",
-              "change": -1.146,
+              "change": 12.833,
+              "division": "eng-championship"
+            },
+            {
+              "clubId": "eng-bradford-city",
+              "name": "Bradford",
+              "change": 11.233,
+              "division": "eng-league-one"
+            },
+            {
+              "clubId": "eng-reading",
+              "name": "Reading",
+              "change": 10.566,
+              "division": "eng-league-one"
+            },
+            {
+              "clubId": "eng-west-ham-united",
+              "name": "West Ham",
+              "change": 9.87,
+              "division": "eng-championship"
+            }
+          ],
+          "decreases": [
+            {
+              "clubId": "eng-middlesbrough",
+              "name": "Middlesbrough",
+              "change": -11.263,
+              "division": "eng-championship"
+            },
+            {
+              "clubId": "eng-queens-park-rangers",
+              "name": "QPR",
+              "change": -10.901,
+              "division": "eng-championship"
+            },
+            {
+              "clubId": "eng-leyton-orient",
+              "name": "Leyton Orient",
+              "change": -10.709,
+              "division": "eng-league-one"
+            },
+            {
+              "clubId": "eng-milton-keynes-dons",
+              "name": "Milton Keynes Dons",
+              "change": -9.435,
+              "division": "eng-league-one"
+            },
+            {
+              "clubId": "eng-swansea-city",
+              "name": "Swansea",
+              "change": -7.483,
               "division": "eng-championship"
             }
           ]
@@ -6579,125 +10214,155 @@
         "automaticPP": {
           "increases": [
             {
-              "clubId": "eng-west-ham-united",
-              "name": "West Ham",
-              "change": 4.391,
-              "division": "eng-championship"
-            },
-            {
               "clubId": "eng-middlesbrough",
               "name": "Middlesbrough",
-              "change": 1.461,
+              "change": 11.983,
               "division": "eng-championship"
             },
             {
-              "clubId": "eng-wolverhampton-wanderers",
-              "name": "Wolves",
-              "change": 1.212,
-              "division": "eng-championship"
+              "clubId": "eng-york-city",
+              "name": "York",
+              "change": 8.187,
+              "division": "eng-league-two"
             },
             {
-              "clubId": "eng-stoke-city",
-              "name": "Stoke",
-              "change": 0.763,
-              "division": "eng-championship"
+              "clubId": "eng-stockport-county",
+              "name": "Stockport",
+              "change": 6.532,
+              "division": "eng-league-one"
             },
             {
-              "clubId": "eng-west-bromwich-albion",
-              "name": "West Brom",
-              "change": 0.695,
+              "clubId": "eng-port-vale",
+              "name": "Port Vale",
+              "change": 5.549,
+              "division": "eng-league-two"
+            },
+            {
+              "clubId": "eng-west-ham-united",
+              "name": "West Ham",
+              "change": 5.132,
               "division": "eng-championship"
             }
           ],
           "decreases": [
             {
+              "clubId": "eng-wolverhampton-wanderers",
+              "name": "Wolves",
+              "change": -15.225,
+              "division": "eng-championship"
+            },
+            {
+              "clubId": "eng-walsall",
+              "name": "Walsall",
+              "change": -14.373,
+              "division": "eng-league-two"
+            },
+            {
+              "clubId": "eng-chesterfield",
+              "name": "Chesterfield",
+              "change": -12.624,
+              "division": "eng-league-two"
+            },
+            {
               "clubId": "eng-birmingham-city",
               "name": "Birmingham",
-              "change": -7.94,
+              "change": -7.18,
               "division": "eng-championship"
             },
             {
-              "clubId": "eng-swansea-city",
-              "name": "Swansea",
-              "change": -1.102,
-              "division": "eng-championship"
-            },
-            {
-              "clubId": "eng-bolton-wanderers",
-              "name": "Bolton",
-              "change": -0.029,
-              "division": "eng-championship"
+              "clubId": "eng-luton-town",
+              "name": "Luton",
+              "change": -2.86,
+              "division": "eng-league-one"
             }
           ]
         },
         "projectedPoints": {
           "increases": [
             {
+              "clubId": "eng-shrewsbury-town",
+              "name": "Shrewsbury",
+              "change": 3.32795,
+              "division": "eng-league-two"
+            },
+            {
               "clubId": "eng-cardiff-city",
               "name": "Cardiff",
-              "change": 3.00439,
+              "change": 3.08405,
               "division": "eng-championship"
             },
             {
-              "clubId": "eng-west-ham-united",
-              "name": "West Ham",
-              "change": 2.66307,
-              "division": "eng-championship"
+              "clubId": "eng-york-city",
+              "name": "York",
+              "change": 2.73219,
+              "division": "eng-league-two"
             },
             {
               "clubId": "eng-watford",
               "name": "Watford",
-              "change": 2.6524,
+              "change": 2.71635,
               "division": "eng-championship"
             },
             {
-              "clubId": "eng-preston-north-end",
-              "name": "Preston",
-              "change": 0.47688,
-              "division": "eng-championship"
-            },
-            {
-              "clubId": "eng-charlton-athletic",
-              "name": "Charlton",
-              "change": 0.05332,
-              "division": "eng-championship"
+              "clubId": "eng-accrington-stanley",
+              "name": "Accrington",
+              "change": 2.6952,
+              "division": "eng-league-two"
             }
           ],
           "decreases": [
             {
+              "clubId": "eng-walsall",
+              "name": "Walsall",
+              "change": -3.17408,
+              "division": "eng-league-two"
+            },
+            {
               "clubId": "eng-birmingham-city",
               "name": "Birmingham",
-              "change": -2.98066,
+              "change": -2.92,
               "division": "eng-championship"
             },
             {
-              "clubId": "eng-bristol-city",
-              "name": "Bristol City",
-              "change": -2.28942,
+              "clubId": "eng-chesterfield",
+              "name": "Chesterfield",
+              "change": -2.79844,
+              "division": "eng-league-two"
+            },
+            {
+              "clubId": "eng-wolverhampton-wanderers",
+              "name": "Wolves",
+              "change": -2.74533,
               "division": "eng-championship"
             },
             {
-              "clubId": "eng-bolton-wanderers",
-              "name": "Bolton",
-              "change": -1.87992,
-              "division": "eng-championship"
-            },
-            {
-              "clubId": "eng-swansea-city",
-              "name": "Swansea",
-              "change": -1.2662,
-              "division": "eng-championship"
-            },
-            {
-              "clubId": "eng-millwall",
-              "name": "Millwall",
-              "change": -0.7263,
-              "division": "eng-championship"
+              "clubId": "eng-leyton-orient",
+              "name": "Leyton Orient",
+              "change": -2.59954,
+              "division": "eng-league-one"
             }
           ]
         },
         "placesGained": {
           "increases": [
+            {
+              "clubId": "eng-shrewsbury-town",
+              "name": "Shrewsbury",
+              "change": 5,
+              "division": "eng-league-two"
+            },
+            {
+              "clubId": "eng-accrington-stanley",
+              "name": "Accrington",
+              "change": 3,
+              "division": "eng-league-two"
+            },
+            {
+              "clubId": "eng-gillingham",
+              "name": "Gillingham",
+              "change": 3,
+              "division": "eng-league-two"
+            },
             {
               "clubId": "eng-watford",
               "name": "Watford",
@@ -6705,54 +10370,42 @@
               "division": "eng-championship"
             },
             {
-              "clubId": "eng-west-ham-united",
-              "name": "West Ham",
-              "change": 2,
-              "division": "eng-championship"
-            },
-            {
-              "clubId": "eng-blackburn-rovers",
-              "name": "Blackburn",
-              "change": 1,
-              "division": "eng-championship"
-            },
-            {
               "clubId": "eng-cardiff-city",
               "name": "Cardiff",
-              "change": 1,
+              "change": 2,
               "division": "eng-championship"
             }
           ],
           "decreases": [
             {
-              "clubId": "eng-bolton-wanderers",
-              "name": "Bolton",
+              "clubId": "eng-crawley-town",
+              "name": "Crawley Town",
+              "change": -3,
+              "division": "eng-league-two"
+            },
+            {
+              "clubId": "eng-wigan-athletic",
+              "name": "Wigan",
+              "change": -2,
+              "division": "eng-league-one"
+            },
+            {
+              "clubId": "eng-queens-park-rangers",
+              "name": "QPR",
               "change": -2,
               "division": "eng-championship"
             },
             {
-              "clubId": "eng-southampton",
-              "name": "Southampton",
-              "change": -1,
-              "division": "eng-championship"
+              "clubId": "eng-newport-county",
+              "name": "Newport County",
+              "change": -2,
+              "division": "eng-league-two"
             },
             {
-              "clubId": "eng-derby-county",
-              "name": "Derby",
-              "change": -1,
-              "division": "eng-championship"
-            },
-            {
-              "clubId": "eng-burnley",
-              "name": "Burnley",
-              "change": -1,
-              "division": "eng-championship"
-            },
-            {
-              "clubId": "eng-bristol-city",
-              "name": "Bristol City",
-              "change": -1,
-              "division": "eng-championship"
+              "clubId": "eng-fleetwood-town",
+              "name": "Fleetwood Town",
+              "change": -2,
+              "division": "eng-league-two"
             }
           ]
         }

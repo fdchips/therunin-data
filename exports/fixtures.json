@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "season": "2026-27",
-  "generatedAt": "2026-12-21T01:22:53.977Z",
+  "generatedAt": "2026-12-21T13:17:07.684Z",
   "divisions": [
     {
       "division": "eng-championship",
@@ -20,13 +20,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-birmingham-city/eng-blackburn-rovers",
           "homeId": "eng-birmingham-city",
           "awayId": "eng-blackburn-rovers"
@@ -38,13 +38,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-05-01",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-05-01",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-birmingham-city/eng-burnley",
           "homeId": "eng-birmingham-city",
           "awayId": "eng-burnley"
@@ -56,13 +56,13 @@
             {
               "source": "OpenFootball",
               "date": "2026-12-29",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2026-12-29",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-birmingham-city/eng-cardiff-city",
           "homeId": "eng-birmingham-city",
           "awayId": "eng-cardiff-city"
@@ -74,13 +74,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-17",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-17",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-birmingham-city/eng-charlton-athletic",
           "homeId": "eng-birmingham-city",
           "awayId": "eng-charlton-athletic"
@@ -92,13 +92,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-13",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-13",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-birmingham-city/eng-derby-county",
           "homeId": "eng-birmingham-city",
           "awayId": "eng-derby-county"
@@ -110,13 +110,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-23",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-23",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-birmingham-city/eng-lincoln-city",
           "homeId": "eng-birmingham-city",
           "awayId": "eng-lincoln-city"
@@ -128,13 +128,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-07",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-07",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-birmingham-city/eng-norwich-city",
           "homeId": "eng-birmingham-city",
           "awayId": "eng-norwich-city"
@@ -146,13 +146,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-01",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-01",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-birmingham-city/eng-portsmouth",
           "homeId": "eng-birmingham-city",
           "awayId": "eng-portsmouth"
@@ -164,13 +164,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-birmingham-city/eng-sheffield-united",
           "homeId": "eng-birmingham-city",
           "awayId": "eng-sheffield-united"
@@ -182,13 +182,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-birmingham-city/eng-stoke-city",
           "homeId": "eng-birmingham-city",
           "awayId": "eng-stoke-city"
@@ -200,13 +200,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-27",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-27",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-birmingham-city/eng-west-bromwich-albion",
           "homeId": "eng-birmingham-city",
           "awayId": "eng-west-bromwich-albion"
@@ -218,13 +218,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-17",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-17",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-birmingham-city/eng-wrexham",
           "homeId": "eng-birmingham-city",
           "awayId": "eng-wrexham"
@@ -236,13 +236,13 @@
             {
               "source": "OpenFootball",
               "date": "2026-12-26",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2026-12-26",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-blackburn-rovers/eng-birmingham-city",
           "homeId": "eng-blackburn-rovers",
           "awayId": "eng-birmingham-city"
@@ -254,13 +254,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-17",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-17",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-blackburn-rovers/eng-bolton-wanderers",
           "homeId": "eng-blackburn-rovers",
           "awayId": "eng-bolton-wanderers"
@@ -272,13 +272,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-16",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-16",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-blackburn-rovers/eng-bristol-city",
           "homeId": "eng-blackburn-rovers",
           "awayId": "eng-bristol-city"
@@ -290,13 +290,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-blackburn-rovers/eng-burnley",
           "homeId": "eng-blackburn-rovers",
           "awayId": "eng-burnley"
@@ -308,13 +308,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-21",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-21",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-blackburn-rovers/eng-lincoln-city",
           "homeId": "eng-blackburn-rovers",
           "awayId": "eng-lincoln-city"
@@ -326,13 +326,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-blackburn-rovers/eng-portsmouth",
           "homeId": "eng-blackburn-rovers",
           "awayId": "eng-portsmouth"
@@ -344,13 +344,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-10",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-10",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-blackburn-rovers/eng-preston-north-end",
           "homeId": "eng-blackburn-rovers",
           "awayId": "eng-preston-north-end"
@@ -362,13 +362,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-03",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-03",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-blackburn-rovers/eng-southampton",
           "homeId": "eng-blackburn-rovers",
           "awayId": "eng-southampton"
@@ -380,13 +380,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-23",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-23",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-blackburn-rovers/eng-swansea-city",
           "homeId": "eng-blackburn-rovers",
           "awayId": "eng-swansea-city"
@@ -398,13 +398,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-05-01",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-05-01",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-blackburn-rovers/eng-watford",
           "homeId": "eng-blackburn-rovers",
           "awayId": "eng-watford"
@@ -416,13 +416,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-16",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-16",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-blackburn-rovers/eng-west-bromwich-albion",
           "homeId": "eng-blackburn-rovers",
           "awayId": "eng-west-bromwich-albion"
@@ -434,13 +434,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-blackburn-rovers/eng-wolverhampton-wanderers",
           "homeId": "eng-blackburn-rovers",
           "awayId": "eng-wolverhampton-wanderers"
@@ -452,13 +452,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-13",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-13",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-bolton-wanderers/eng-birmingham-city",
           "homeId": "eng-bolton-wanderers",
           "awayId": "eng-birmingham-city"
@@ -470,13 +470,13 @@
             {
               "source": "OpenFootball",
               "date": "2026-12-26",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2026-12-26",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-bolton-wanderers/eng-burnley",
           "homeId": "eng-bolton-wanderers",
           "awayId": "eng-burnley"
@@ -488,13 +488,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-26",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-26",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-bolton-wanderers/eng-charlton-athletic",
           "homeId": "eng-bolton-wanderers",
           "awayId": "eng-charlton-athletic"
@@ -506,13 +506,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-30",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-30",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-bolton-wanderers/eng-derby-county",
           "homeId": "eng-bolton-wanderers",
           "awayId": "eng-derby-county"
@@ -524,13 +524,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-10",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-10",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-bolton-wanderers/eng-millwall",
           "homeId": "eng-bolton-wanderers",
           "awayId": "eng-millwall"
@@ -542,13 +542,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-bolton-wanderers/eng-norwich-city",
           "homeId": "eng-bolton-wanderers",
           "awayId": "eng-norwich-city"
@@ -560,13 +560,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-02",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-02",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-bolton-wanderers/eng-queens-park-rangers",
           "homeId": "eng-bolton-wanderers",
           "awayId": "eng-queens-park-rangers"
@@ -578,13 +578,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-bolton-wanderers/eng-sheffield-united",
           "homeId": "eng-bolton-wanderers",
           "awayId": "eng-sheffield-united"
@@ -596,13 +596,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-16",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-16",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-bolton-wanderers/eng-southampton",
           "homeId": "eng-bolton-wanderers",
           "awayId": "eng-southampton"
@@ -614,13 +614,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-24",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-24",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-bolton-wanderers/eng-swansea-city",
           "homeId": "eng-bolton-wanderers",
           "awayId": "eng-swansea-city"
@@ -632,13 +632,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-03",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-03",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-bolton-wanderers/eng-watford",
           "homeId": "eng-bolton-wanderers",
           "awayId": "eng-watford"
@@ -650,13 +650,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-17",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-17",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-bolton-wanderers/eng-wolverhampton-wanderers",
           "homeId": "eng-bolton-wanderers",
           "awayId": "eng-wolverhampton-wanderers"
@@ -668,13 +668,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-02",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-02",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-bristol-city/eng-birmingham-city",
           "homeId": "eng-bristol-city",
           "awayId": "eng-birmingham-city"
@@ -686,13 +686,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-23",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-23",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-bristol-city/eng-bolton-wanderers",
           "homeId": "eng-bristol-city",
           "awayId": "eng-bolton-wanderers"
@@ -704,13 +704,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-10",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-10",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-bristol-city/eng-burnley",
           "homeId": "eng-bristol-city",
           "awayId": "eng-burnley"
@@ -722,13 +722,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-27",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-27",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-bristol-city/eng-charlton-athletic",
           "homeId": "eng-bristol-city",
           "awayId": "eng-charlton-athletic"
@@ -740,13 +740,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-24",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-24",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-bristol-city/eng-derby-county",
           "homeId": "eng-bristol-city",
           "awayId": "eng-derby-county"
@@ -758,13 +758,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-bristol-city/eng-middlesbrough",
           "homeId": "eng-bristol-city",
           "awayId": "eng-middlesbrough"
@@ -776,13 +776,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-21",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-21",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-bristol-city/eng-preston-north-end",
           "homeId": "eng-bristol-city",
           "awayId": "eng-preston-north-end"
@@ -794,13 +794,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-bristol-city/eng-queens-park-rangers",
           "homeId": "eng-bristol-city",
           "awayId": "eng-queens-park-rangers"
@@ -812,13 +812,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-13",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-13",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-bristol-city/eng-southampton",
           "homeId": "eng-bristol-city",
           "awayId": "eng-southampton"
@@ -830,13 +830,13 @@
             {
               "source": "OpenFootball",
               "date": "2026-12-29",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2026-12-29",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-bristol-city/eng-stoke-city",
           "homeId": "eng-bristol-city",
           "awayId": "eng-stoke-city"
@@ -848,13 +848,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-13",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-13",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-bristol-city/eng-west-bromwich-albion",
           "homeId": "eng-bristol-city",
           "awayId": "eng-west-bromwich-albion"
@@ -866,13 +866,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-01",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-01",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-bristol-city/eng-west-ham-united",
           "homeId": "eng-bristol-city",
           "awayId": "eng-west-ham-united"
@@ -884,13 +884,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-burnley/eng-bolton-wanderers",
           "homeId": "eng-burnley",
           "awayId": "eng-bolton-wanderers"
@@ -902,13 +902,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-30",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-30",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-burnley/eng-cardiff-city",
           "homeId": "eng-burnley",
           "awayId": "eng-cardiff-city"
@@ -920,13 +920,13 @@
             {
               "source": "OpenFootball",
               "date": "2026-12-29",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2026-12-29",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-burnley/eng-lincoln-city",
           "homeId": "eng-burnley",
           "awayId": "eng-lincoln-city"
@@ -938,13 +938,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-13",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-13",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-burnley/eng-millwall",
           "homeId": "eng-burnley",
           "awayId": "eng-millwall"
@@ -956,13 +956,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-17",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-17",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-burnley/eng-norwich-city",
           "homeId": "eng-burnley",
           "awayId": "eng-norwich-city"
@@ -974,13 +974,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-26",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-26",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-burnley/eng-queens-park-rangers",
           "homeId": "eng-burnley",
           "awayId": "eng-queens-park-rangers"
@@ -992,13 +992,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-01",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-01",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-burnley/eng-sheffield-united",
           "homeId": "eng-burnley",
           "awayId": "eng-sheffield-united"
@@ -1010,13 +1010,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-24",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-24",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-burnley/eng-southampton",
           "homeId": "eng-burnley",
           "awayId": "eng-southampton"
@@ -1028,13 +1028,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-13",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-13",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-burnley/eng-swansea-city",
           "homeId": "eng-burnley",
           "awayId": "eng-swansea-city"
@@ -1046,13 +1046,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-27",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-27",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-burnley/eng-watford",
           "homeId": "eng-burnley",
           "awayId": "eng-watford"
@@ -1064,13 +1064,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-02",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-02",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-burnley/eng-west-bromwich-albion",
           "homeId": "eng-burnley",
           "awayId": "eng-west-bromwich-albion"
@@ -1082,13 +1082,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-burnley/eng-wrexham",
           "homeId": "eng-burnley",
           "awayId": "eng-wrexham"
@@ -1100,13 +1100,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-27",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-27",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-cardiff-city/eng-blackburn-rovers",
           "homeId": "eng-cardiff-city",
           "awayId": "eng-blackburn-rovers"
@@ -1118,13 +1118,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-13",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-13",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-cardiff-city/eng-bolton-wanderers",
           "homeId": "eng-cardiff-city",
           "awayId": "eng-bolton-wanderers"
@@ -1136,13 +1136,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-03",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-03",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-cardiff-city/eng-bristol-city",
           "homeId": "eng-cardiff-city",
           "awayId": "eng-bristol-city"
@@ -1154,13 +1154,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-02",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-02",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-cardiff-city/eng-derby-county",
           "homeId": "eng-cardiff-city",
           "awayId": "eng-derby-county"
@@ -1172,13 +1172,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-16",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-16",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-cardiff-city/eng-middlesbrough",
           "homeId": "eng-cardiff-city",
           "awayId": "eng-middlesbrough"
@@ -1190,13 +1190,13 @@
             {
               "source": "OpenFootball",
               "date": "2026-12-26",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2026-12-26",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-cardiff-city/eng-millwall",
           "homeId": "eng-cardiff-city",
           "awayId": "eng-millwall"
@@ -1208,13 +1208,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-cardiff-city/eng-norwich-city",
           "homeId": "eng-cardiff-city",
           "awayId": "eng-norwich-city"
@@ -1226,13 +1226,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-10",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-10",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-cardiff-city/eng-portsmouth",
           "homeId": "eng-cardiff-city",
           "awayId": "eng-portsmouth"
@@ -1244,13 +1244,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-21",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-21",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-cardiff-city/eng-queens-park-rangers",
           "homeId": "eng-cardiff-city",
           "awayId": "eng-queens-park-rangers"
@@ -1262,13 +1262,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-13",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-13",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-cardiff-city/eng-swansea-city",
           "homeId": "eng-cardiff-city",
           "awayId": "eng-swansea-city"
@@ -1280,13 +1280,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-24",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-24",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-cardiff-city/eng-west-bromwich-albion",
           "homeId": "eng-cardiff-city",
           "awayId": "eng-west-bromwich-albion"
@@ -1298,13 +1298,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-23",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-23",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-cardiff-city/eng-wolverhampton-wanderers",
           "homeId": "eng-cardiff-city",
           "awayId": "eng-wolverhampton-wanderers"
@@ -1316,13 +1316,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-13",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-13",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-charlton-athletic/eng-blackburn-rovers",
           "homeId": "eng-charlton-athletic",
           "awayId": "eng-blackburn-rovers"
@@ -1334,13 +1334,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-16",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-16",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-charlton-athletic/eng-burnley",
           "homeId": "eng-charlton-athletic",
           "awayId": "eng-burnley"
@@ -1352,13 +1352,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-charlton-athletic/eng-cardiff-city",
           "homeId": "eng-charlton-athletic",
           "awayId": "eng-cardiff-city"
@@ -1370,13 +1370,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-23",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-23",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-charlton-athletic/eng-middlesbrough",
           "homeId": "eng-charlton-athletic",
           "awayId": "eng-middlesbrough"
@@ -1388,13 +1388,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-03",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-03",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-charlton-athletic/eng-millwall",
           "homeId": "eng-charlton-athletic",
           "awayId": "eng-millwall"
@@ -1406,13 +1406,13 @@
             {
               "source": "OpenFootball",
               "date": "2026-12-26",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2026-12-26",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-charlton-athletic/eng-southampton",
           "homeId": "eng-charlton-athletic",
           "awayId": "eng-southampton"
@@ -1424,13 +1424,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-10",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-10",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-charlton-athletic/eng-stoke-city",
           "homeId": "eng-charlton-athletic",
           "awayId": "eng-stoke-city"
@@ -1442,13 +1442,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-16",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-16",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-charlton-athletic/eng-watford",
           "homeId": "eng-charlton-athletic",
           "awayId": "eng-watford"
@@ -1460,13 +1460,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-charlton-athletic/eng-west-bromwich-albion",
           "homeId": "eng-charlton-athletic",
           "awayId": "eng-west-bromwich-albion"
@@ -1478,13 +1478,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-02",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-02",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-charlton-athletic/eng-west-ham-united",
           "homeId": "eng-charlton-athletic",
           "awayId": "eng-west-ham-united"
@@ -1496,13 +1496,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-charlton-athletic/eng-wolverhampton-wanderers",
           "homeId": "eng-charlton-athletic",
           "awayId": "eng-wolverhampton-wanderers"
@@ -1514,13 +1514,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-24",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-24",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-charlton-athletic/eng-wrexham",
           "homeId": "eng-charlton-athletic",
           "awayId": "eng-wrexham"
@@ -1532,13 +1532,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-01",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-01",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-derby-county/eng-blackburn-rovers",
           "homeId": "eng-derby-county",
           "awayId": "eng-blackburn-rovers"
@@ -1550,13 +1550,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-derby-county/eng-burnley",
           "homeId": "eng-derby-county",
           "awayId": "eng-burnley"
@@ -1568,13 +1568,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-derby-county/eng-charlton-athletic",
           "homeId": "eng-derby-county",
           "awayId": "eng-charlton-athletic"
@@ -1586,13 +1586,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-16",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-16",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-derby-county/eng-middlesbrough",
           "homeId": "eng-derby-county",
           "awayId": "eng-middlesbrough"
@@ -1604,13 +1604,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-23",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-23",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-derby-county/eng-millwall",
           "homeId": "eng-derby-county",
           "awayId": "eng-millwall"
@@ -1622,13 +1622,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-derby-county/eng-portsmouth",
           "homeId": "eng-derby-county",
           "awayId": "eng-portsmouth"
@@ -1640,13 +1640,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-derby-county/eng-preston-north-end",
           "homeId": "eng-derby-county",
           "awayId": "eng-preston-north-end"
@@ -1658,13 +1658,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-16",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-16",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-derby-county/eng-queens-park-rangers",
           "homeId": "eng-derby-county",
           "awayId": "eng-queens-park-rangers"
@@ -1676,13 +1676,13 @@
             {
               "source": "OpenFootball",
               "date": "2026-12-29",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2026-12-29",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-derby-county/eng-sheffield-united",
           "homeId": "eng-derby-county",
           "awayId": "eng-sheffield-united"
@@ -1694,13 +1694,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-derby-county/eng-southampton",
           "homeId": "eng-derby-county",
           "awayId": "eng-southampton"
@@ -1712,13 +1712,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-10",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-10",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-derby-county/eng-west-ham-united",
           "homeId": "eng-derby-county",
           "awayId": "eng-west-ham-united"
@@ -1730,13 +1730,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-05-01",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-05-01",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-derby-county/eng-wolverhampton-wanderers",
           "homeId": "eng-derby-county",
           "awayId": "eng-wolverhampton-wanderers"
@@ -1748,13 +1748,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-17",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-17",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-lincoln-city/eng-bolton-wanderers",
           "homeId": "eng-lincoln-city",
           "awayId": "eng-bolton-wanderers"
@@ -1766,13 +1766,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-lincoln-city/eng-bristol-city",
           "homeId": "eng-lincoln-city",
           "awayId": "eng-bristol-city"
@@ -1784,13 +1784,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-16",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-16",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-lincoln-city/eng-cardiff-city",
           "homeId": "eng-lincoln-city",
           "awayId": "eng-cardiff-city"
@@ -1802,13 +1802,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-05-01",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-05-01",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-lincoln-city/eng-charlton-athletic",
           "homeId": "eng-lincoln-city",
           "awayId": "eng-charlton-athletic"
@@ -1820,13 +1820,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-03",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-03",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-lincoln-city/eng-derby-county",
           "homeId": "eng-lincoln-city",
           "awayId": "eng-derby-county"
@@ -1838,13 +1838,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-lincoln-city/eng-middlesbrough",
           "homeId": "eng-lincoln-city",
           "awayId": "eng-middlesbrough"
@@ -1856,13 +1856,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-16",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-16",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-lincoln-city/eng-millwall",
           "homeId": "eng-lincoln-city",
           "awayId": "eng-millwall"
@@ -1874,13 +1874,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-13",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-13",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-lincoln-city/eng-preston-north-end",
           "homeId": "eng-lincoln-city",
           "awayId": "eng-preston-north-end"
@@ -1892,13 +1892,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-30",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-30",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-lincoln-city/eng-queens-park-rangers",
           "homeId": "eng-lincoln-city",
           "awayId": "eng-queens-park-rangers"
@@ -1910,13 +1910,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-27",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-27",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-lincoln-city/eng-sheffield-united",
           "homeId": "eng-lincoln-city",
           "awayId": "eng-sheffield-united"
@@ -1928,13 +1928,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-26",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-26",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-lincoln-city/eng-watford",
           "homeId": "eng-lincoln-city",
           "awayId": "eng-watford"
@@ -1946,13 +1946,13 @@
             {
               "source": "OpenFootball",
               "date": "2026-12-26",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2026-12-26",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-lincoln-city/eng-west-bromwich-albion",
           "homeId": "eng-lincoln-city",
           "awayId": "eng-west-bromwich-albion"
@@ -1964,13 +1964,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-middlesbrough/eng-birmingham-city",
           "homeId": "eng-middlesbrough",
           "awayId": "eng-birmingham-city"
@@ -1982,13 +1982,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-02",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-02",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-middlesbrough/eng-blackburn-rovers",
           "homeId": "eng-middlesbrough",
           "awayId": "eng-blackburn-rovers"
@@ -2000,13 +2000,13 @@
             {
               "source": "OpenFootball",
               "date": "2026-12-29",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2026-12-29",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-middlesbrough/eng-bolton-wanderers",
           "homeId": "eng-middlesbrough",
           "awayId": "eng-bolton-wanderers"
@@ -2018,13 +2018,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-middlesbrough/eng-burnley",
           "homeId": "eng-middlesbrough",
           "awayId": "eng-burnley"
@@ -2036,13 +2036,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-01",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-01",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-middlesbrough/eng-preston-north-end",
           "homeId": "eng-middlesbrough",
           "awayId": "eng-preston-north-end"
@@ -2054,13 +2054,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-10",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-10",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-middlesbrough/eng-queens-park-rangers",
           "homeId": "eng-middlesbrough",
           "awayId": "eng-queens-park-rangers"
@@ -2072,13 +2072,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-middlesbrough/eng-sheffield-united",
           "homeId": "eng-middlesbrough",
           "awayId": "eng-sheffield-united"
@@ -2090,13 +2090,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-13",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-13",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-middlesbrough/eng-southampton",
           "homeId": "eng-middlesbrough",
           "awayId": "eng-southampton"
@@ -2108,13 +2108,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-17",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-17",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-middlesbrough/eng-stoke-city",
           "homeId": "eng-middlesbrough",
           "awayId": "eng-stoke-city"
@@ -2126,13 +2126,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-30",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-30",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-middlesbrough/eng-watford",
           "homeId": "eng-middlesbrough",
           "awayId": "eng-watford"
@@ -2144,13 +2144,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-24",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-24",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-middlesbrough/eng-west-ham-united",
           "homeId": "eng-middlesbrough",
           "awayId": "eng-west-ham-united"
@@ -2162,13 +2162,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-27",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-27",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-middlesbrough/eng-wrexham",
           "homeId": "eng-middlesbrough",
           "awayId": "eng-wrexham"
@@ -2180,13 +2180,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-26",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-26",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-millwall/eng-birmingham-city",
           "homeId": "eng-millwall",
           "awayId": "eng-birmingham-city"
@@ -2198,13 +2198,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-13",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-13",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-millwall/eng-blackburn-rovers",
           "homeId": "eng-millwall",
           "awayId": "eng-blackburn-rovers"
@@ -2216,13 +2216,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-millwall/eng-bristol-city",
           "homeId": "eng-millwall",
           "awayId": "eng-bristol-city"
@@ -2234,13 +2234,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-millwall/eng-cardiff-city",
           "homeId": "eng-millwall",
           "awayId": "eng-cardiff-city"
@@ -2252,13 +2252,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-millwall/eng-middlesbrough",
           "homeId": "eng-millwall",
           "awayId": "eng-middlesbrough"
@@ -2270,13 +2270,13 @@
             {
               "source": "OpenFootball",
               "date": "2026-12-29",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2026-12-29",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-millwall/eng-portsmouth",
           "homeId": "eng-millwall",
           "awayId": "eng-portsmouth"
@@ -2288,13 +2288,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-27",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-27",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-millwall/eng-preston-north-end",
           "homeId": "eng-millwall",
           "awayId": "eng-preston-north-end"
@@ -2306,13 +2306,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-17",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-17",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-millwall/eng-southampton",
           "homeId": "eng-millwall",
           "awayId": "eng-southampton"
@@ -2324,13 +2324,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-05-01",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-05-01",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-millwall/eng-stoke-city",
           "homeId": "eng-millwall",
           "awayId": "eng-stoke-city"
@@ -2342,13 +2342,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-17",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-17",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-millwall/eng-watford",
           "homeId": "eng-millwall",
           "awayId": "eng-watford"
@@ -2360,13 +2360,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-30",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-30",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-millwall/eng-west-bromwich-albion",
           "homeId": "eng-millwall",
           "awayId": "eng-west-bromwich-albion"
@@ -2378,13 +2378,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-01",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-01",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-millwall/eng-wolverhampton-wanderers",
           "homeId": "eng-millwall",
           "awayId": "eng-wolverhampton-wanderers"
@@ -2396,13 +2396,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-24",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-24",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-norwich-city/eng-blackburn-rovers",
           "homeId": "eng-norwich-city",
           "awayId": "eng-blackburn-rovers"
@@ -2414,13 +2414,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-30",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-30",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-norwich-city/eng-bristol-city",
           "homeId": "eng-norwich-city",
           "awayId": "eng-bristol-city"
@@ -2432,13 +2432,13 @@
             {
               "source": "OpenFootball",
               "date": "2026-12-29",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2026-12-29",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-norwich-city/eng-charlton-athletic",
           "homeId": "eng-norwich-city",
           "awayId": "eng-charlton-athletic"
@@ -2450,13 +2450,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-26",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-26",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-norwich-city/eng-derby-county",
           "homeId": "eng-norwich-city",
           "awayId": "eng-derby-county"
@@ -2468,13 +2468,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-01",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-01",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-norwich-city/eng-lincoln-city",
           "homeId": "eng-norwich-city",
           "awayId": "eng-lincoln-city"
@@ -2486,13 +2486,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-13",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-13",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-norwich-city/eng-middlesbrough",
           "homeId": "eng-norwich-city",
           "awayId": "eng-middlesbrough"
@@ -2504,13 +2504,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-02",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-02",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-norwich-city/eng-millwall",
           "homeId": "eng-norwich-city",
           "awayId": "eng-millwall"
@@ -2522,13 +2522,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-13",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-13",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-norwich-city/eng-preston-north-end",
           "homeId": "eng-norwich-city",
           "awayId": "eng-preston-north-end"
@@ -2540,13 +2540,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-10",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-10",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-norwich-city/eng-sheffield-united",
           "homeId": "eng-norwich-city",
           "awayId": "eng-sheffield-united"
@@ -2558,13 +2558,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-norwich-city/eng-stoke-city",
           "homeId": "eng-norwich-city",
           "awayId": "eng-stoke-city"
@@ -2576,13 +2576,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-27",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-27",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-norwich-city/eng-swansea-city",
           "homeId": "eng-norwich-city",
           "awayId": "eng-swansea-city"
@@ -2594,13 +2594,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-norwich-city/eng-west-ham-united",
           "homeId": "eng-norwich-city",
           "awayId": "eng-west-ham-united"
@@ -2612,13 +2612,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-portsmouth/eng-bolton-wanderers",
           "homeId": "eng-portsmouth",
           "awayId": "eng-bolton-wanderers"
@@ -2630,13 +2630,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-17",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-17",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-portsmouth/eng-bristol-city",
           "homeId": "eng-portsmouth",
           "awayId": "eng-bristol-city"
@@ -2648,13 +2648,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-23",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-23",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-portsmouth/eng-burnley",
           "homeId": "eng-portsmouth",
           "awayId": "eng-burnley"
@@ -2666,13 +2666,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-13",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-13",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-portsmouth/eng-charlton-athletic",
           "homeId": "eng-portsmouth",
           "awayId": "eng-charlton-athletic"
@@ -2684,13 +2684,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-03",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-03",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-portsmouth/eng-lincoln-city",
           "homeId": "eng-portsmouth",
           "awayId": "eng-lincoln-city"
@@ -2702,13 +2702,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-03",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-03",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-portsmouth/eng-middlesbrough",
           "homeId": "eng-portsmouth",
           "awayId": "eng-middlesbrough"
@@ -2720,13 +2720,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-16",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-16",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-portsmouth/eng-norwich-city",
           "homeId": "eng-portsmouth",
           "awayId": "eng-norwich-city"
@@ -2738,13 +2738,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-24",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-24",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-portsmouth/eng-preston-north-end",
           "homeId": "eng-portsmouth",
           "awayId": "eng-preston-north-end"
@@ -2756,13 +2756,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-27",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-27",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-portsmouth/eng-southampton",
           "homeId": "eng-portsmouth",
           "awayId": "eng-southampton"
@@ -2774,13 +2774,13 @@
             {
               "source": "OpenFootball",
               "date": "2026-12-26",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2026-12-26",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-portsmouth/eng-watford",
           "homeId": "eng-portsmouth",
           "awayId": "eng-watford"
@@ -2792,13 +2792,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-portsmouth/eng-wolverhampton-wanderers",
           "homeId": "eng-portsmouth",
           "awayId": "eng-wolverhampton-wanderers"
@@ -2810,13 +2810,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-13",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-13",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-portsmouth/eng-wrexham",
           "homeId": "eng-portsmouth",
           "awayId": "eng-wrexham"
@@ -2828,13 +2828,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-16",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-16",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-preston-north-end/eng-birmingham-city",
           "homeId": "eng-preston-north-end",
           "awayId": "eng-birmingham-city"
@@ -2846,13 +2846,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-preston-north-end/eng-bolton-wanderers",
           "homeId": "eng-preston-north-end",
           "awayId": "eng-bolton-wanderers"
@@ -2864,13 +2864,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-16",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-16",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-preston-north-end/eng-burnley",
           "homeId": "eng-preston-north-end",
           "awayId": "eng-burnley"
@@ -2882,13 +2882,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-05-01",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-05-01",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-preston-north-end/eng-cardiff-city",
           "homeId": "eng-preston-north-end",
           "awayId": "eng-cardiff-city"
@@ -2900,13 +2900,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-17",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-17",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-preston-north-end/eng-charlton-athletic",
           "homeId": "eng-preston-north-end",
           "awayId": "eng-charlton-athletic"
@@ -2918,13 +2918,13 @@
             {
               "source": "OpenFootball",
               "date": "2026-12-26",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2026-12-26",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-preston-north-end/eng-derby-county",
           "homeId": "eng-preston-north-end",
           "awayId": "eng-derby-county"
@@ -2936,13 +2936,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-preston-north-end/eng-queens-park-rangers",
           "homeId": "eng-preston-north-end",
           "awayId": "eng-queens-park-rangers"
@@ -2954,13 +2954,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-23",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-23",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-preston-north-end/eng-stoke-city",
           "homeId": "eng-preston-north-end",
           "awayId": "eng-stoke-city"
@@ -2972,13 +2972,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-03",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-03",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-preston-north-end/eng-swansea-city",
           "homeId": "eng-preston-north-end",
           "awayId": "eng-swansea-city"
@@ -2990,13 +2990,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-07",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-07",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-preston-north-end/eng-watford",
           "homeId": "eng-preston-north-end",
           "awayId": "eng-watford"
@@ -3008,13 +3008,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-preston-north-end/eng-west-ham-united",
           "homeId": "eng-preston-north-end",
           "awayId": "eng-west-ham-united"
@@ -3026,13 +3026,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-16",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-16",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-preston-north-end/eng-wrexham",
           "homeId": "eng-preston-north-end",
           "awayId": "eng-wrexham"
@@ -3044,13 +3044,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-16",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-16",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-queens-park-rangers/eng-birmingham-city",
           "homeId": "eng-queens-park-rangers",
           "awayId": "eng-birmingham-city"
@@ -3062,13 +3062,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-17",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-17",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-queens-park-rangers/eng-blackburn-rovers",
           "homeId": "eng-queens-park-rangers",
           "awayId": "eng-blackburn-rovers"
@@ -3080,13 +3080,13 @@
             {
               "source": "OpenFootball",
               "date": "2026-12-26",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2026-12-26",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-queens-park-rangers/eng-bristol-city",
           "homeId": "eng-queens-park-rangers",
           "awayId": "eng-bristol-city"
@@ -3098,13 +3098,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-queens-park-rangers/eng-charlton-athletic",
           "homeId": "eng-queens-park-rangers",
           "awayId": "eng-charlton-athletic"
@@ -3116,13 +3116,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-queens-park-rangers/eng-millwall",
           "homeId": "eng-queens-park-rangers",
           "awayId": "eng-millwall"
@@ -3134,13 +3134,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-05-01",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-05-01",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-queens-park-rangers/eng-norwich-city",
           "homeId": "eng-queens-park-rangers",
           "awayId": "eng-norwich-city"
@@ -3152,13 +3152,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-queens-park-rangers/eng-portsmouth",
           "homeId": "eng-queens-park-rangers",
           "awayId": "eng-portsmouth"
@@ -3170,13 +3170,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-23",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-23",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-queens-park-rangers/eng-southampton",
           "homeId": "eng-queens-park-rangers",
           "awayId": "eng-southampton"
@@ -3188,13 +3188,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-16",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-16",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-queens-park-rangers/eng-stoke-city",
           "homeId": "eng-queens-park-rangers",
           "awayId": "eng-stoke-city"
@@ -3206,13 +3206,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-13",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-13",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-queens-park-rangers/eng-west-bromwich-albion",
           "homeId": "eng-queens-park-rangers",
           "awayId": "eng-west-bromwich-albion"
@@ -3224,13 +3224,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-27",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-27",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-queens-park-rangers/eng-west-ham-united",
           "homeId": "eng-queens-park-rangers",
           "awayId": "eng-west-ham-united"
@@ -3242,13 +3242,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-03",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-03",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-queens-park-rangers/eng-wrexham",
           "homeId": "eng-queens-park-rangers",
           "awayId": "eng-wrexham"
@@ -3260,13 +3260,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-07",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-07",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-sheffield-united/eng-blackburn-rovers",
           "homeId": "eng-sheffield-united",
           "awayId": "eng-blackburn-rovers"
@@ -3278,13 +3278,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-16",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-16",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-sheffield-united/eng-bristol-city",
           "homeId": "eng-sheffield-united",
           "awayId": "eng-bristol-city"
@@ -3296,13 +3296,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-17",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-17",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-sheffield-united/eng-cardiff-city",
           "homeId": "eng-sheffield-united",
           "awayId": "eng-cardiff-city"
@@ -3314,13 +3314,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-30",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-30",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-sheffield-united/eng-charlton-athletic",
           "homeId": "eng-sheffield-united",
           "awayId": "eng-charlton-athletic"
@@ -3332,13 +3332,13 @@
             {
               "source": "OpenFootball",
               "date": "2026-12-26",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2026-12-26",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-sheffield-united/eng-middlesbrough",
           "homeId": "eng-sheffield-united",
           "awayId": "eng-middlesbrough"
@@ -3350,13 +3350,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-24",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-24",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-sheffield-united/eng-millwall",
           "homeId": "eng-sheffield-united",
           "awayId": "eng-millwall"
@@ -3368,13 +3368,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-16",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-16",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-sheffield-united/eng-portsmouth",
           "homeId": "eng-sheffield-united",
           "awayId": "eng-portsmouth"
@@ -3386,13 +3386,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-26",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-26",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-sheffield-united/eng-preston-north-end",
           "homeId": "eng-sheffield-united",
           "awayId": "eng-preston-north-end"
@@ -3404,13 +3404,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-13",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-13",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-sheffield-united/eng-queens-park-rangers",
           "homeId": "eng-sheffield-united",
           "awayId": "eng-queens-park-rangers"
@@ -3422,13 +3422,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-sheffield-united/eng-stoke-city",
           "homeId": "eng-sheffield-united",
           "awayId": "eng-stoke-city"
@@ -3440,13 +3440,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-03",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-03",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-sheffield-united/eng-swansea-city",
           "homeId": "eng-sheffield-united",
           "awayId": "eng-swansea-city"
@@ -3458,13 +3458,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-03",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-03",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-sheffield-united/eng-west-bromwich-albion",
           "homeId": "eng-sheffield-united",
           "awayId": "eng-west-bromwich-albion"
@@ -3476,13 +3476,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-southampton/eng-birmingham-city",
           "homeId": "eng-southampton",
           "awayId": "eng-birmingham-city"
@@ -3494,13 +3494,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-01",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-01",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-southampton/eng-cardiff-city",
           "homeId": "eng-southampton",
           "awayId": "eng-cardiff-city"
@@ -3512,13 +3512,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-southampton/eng-charlton-athletic",
           "homeId": "eng-southampton",
           "awayId": "eng-charlton-athletic"
@@ -3530,13 +3530,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-10",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-10",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-southampton/eng-lincoln-city",
           "homeId": "eng-southampton",
           "awayId": "eng-lincoln-city"
@@ -3548,13 +3548,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-17",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-17",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-southampton/eng-norwich-city",
           "homeId": "eng-southampton",
           "awayId": "eng-norwich-city"
@@ -3566,13 +3566,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-30",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-30",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-southampton/eng-preston-north-end",
           "homeId": "eng-southampton",
           "awayId": "eng-preston-north-end"
@@ -3584,13 +3584,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-05-01",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-05-01",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-southampton/eng-sheffield-united",
           "homeId": "eng-southampton",
           "awayId": "eng-sheffield-united"
@@ -3602,13 +3602,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-southampton/eng-watford",
           "homeId": "eng-southampton",
           "awayId": "eng-watford"
@@ -3620,13 +3620,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-26",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-26",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-southampton/eng-west-bromwich-albion",
           "homeId": "eng-southampton",
           "awayId": "eng-west-bromwich-albion"
@@ -3638,13 +3638,13 @@
             {
               "source": "OpenFootball",
               "date": "2026-12-29",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2026-12-29",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-southampton/eng-west-ham-united",
           "homeId": "eng-southampton",
           "awayId": "eng-west-ham-united"
@@ -3656,13 +3656,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-16",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-16",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-southampton/eng-wolverhampton-wanderers",
           "homeId": "eng-southampton",
           "awayId": "eng-wolverhampton-wanderers"
@@ -3674,13 +3674,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-southampton/eng-wrexham",
           "homeId": "eng-southampton",
           "awayId": "eng-wrexham"
@@ -3692,13 +3692,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-26",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-26",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-stoke-city/eng-blackburn-rovers",
           "homeId": "eng-stoke-city",
           "awayId": "eng-blackburn-rovers"
@@ -3710,13 +3710,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-27",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-27",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-stoke-city/eng-bolton-wanderers",
           "homeId": "eng-stoke-city",
           "awayId": "eng-bolton-wanderers"
@@ -3728,13 +3728,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-03",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-03",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-stoke-city/eng-burnley",
           "homeId": "eng-stoke-city",
           "awayId": "eng-burnley"
@@ -3746,13 +3746,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-stoke-city/eng-cardiff-city",
           "homeId": "eng-stoke-city",
           "awayId": "eng-cardiff-city"
@@ -3764,13 +3764,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-16",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-16",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-stoke-city/eng-derby-county",
           "homeId": "eng-stoke-city",
           "awayId": "eng-derby-county"
@@ -3782,13 +3782,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-24",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-24",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-stoke-city/eng-lincoln-city",
           "homeId": "eng-stoke-city",
           "awayId": "eng-lincoln-city"
@@ -3800,13 +3800,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-30",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-30",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-stoke-city/eng-portsmouth",
           "homeId": "eng-stoke-city",
           "awayId": "eng-portsmouth"
@@ -3818,13 +3818,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-03",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-03",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-stoke-city/eng-southampton",
           "homeId": "eng-stoke-city",
           "awayId": "eng-southampton"
@@ -3836,13 +3836,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-13",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-13",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-stoke-city/eng-watford",
           "homeId": "eng-stoke-city",
           "awayId": "eng-watford"
@@ -3854,13 +3854,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-13",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-13",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-stoke-city/eng-west-ham-united",
           "homeId": "eng-stoke-city",
           "awayId": "eng-west-ham-united"
@@ -3872,13 +3872,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-17",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-17",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-stoke-city/eng-wolverhampton-wanderers",
           "homeId": "eng-stoke-city",
           "awayId": "eng-wolverhampton-wanderers"
@@ -3890,13 +3890,13 @@
             {
               "source": "OpenFootball",
               "date": "2026-12-26",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2026-12-26",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-stoke-city/eng-wrexham",
           "homeId": "eng-stoke-city",
           "awayId": "eng-wrexham"
@@ -3908,13 +3908,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-30",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-30",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-swansea-city/eng-birmingham-city",
           "homeId": "eng-swansea-city",
           "awayId": "eng-birmingham-city"
@@ -3926,13 +3926,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-16",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-16",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-swansea-city/eng-bristol-city",
           "homeId": "eng-swansea-city",
           "awayId": "eng-bristol-city"
@@ -3944,13 +3944,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-01",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-01",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-swansea-city/eng-charlton-athletic",
           "homeId": "eng-swansea-city",
           "awayId": "eng-charlton-athletic"
@@ -3962,13 +3962,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-17",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-17",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-swansea-city/eng-derby-county",
           "homeId": "eng-swansea-city",
           "awayId": "eng-derby-county"
@@ -3980,13 +3980,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-swansea-city/eng-lincoln-city",
           "homeId": "eng-swansea-city",
           "awayId": "eng-lincoln-city"
@@ -3998,13 +3998,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-05-01",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-05-01",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-swansea-city/eng-middlesbrough",
           "homeId": "eng-swansea-city",
           "awayId": "eng-middlesbrough"
@@ -4016,13 +4016,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-17",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-17",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-swansea-city/eng-millwall",
           "homeId": "eng-swansea-city",
           "awayId": "eng-millwall"
@@ -4034,13 +4034,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-27",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-27",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-swansea-city/eng-portsmouth",
           "homeId": "eng-swansea-city",
           "awayId": "eng-portsmouth"
@@ -4052,13 +4052,13 @@
             {
               "source": "OpenFootball",
               "date": "2026-12-29",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2026-12-29",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-swansea-city/eng-queens-park-rangers",
           "homeId": "eng-swansea-city",
           "awayId": "eng-queens-park-rangers"
@@ -4070,13 +4070,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-swansea-city/eng-southampton",
           "homeId": "eng-swansea-city",
           "awayId": "eng-southampton"
@@ -4088,13 +4088,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-swansea-city/eng-stoke-city",
           "homeId": "eng-swansea-city",
           "awayId": "eng-stoke-city"
@@ -4106,13 +4106,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-swansea-city/eng-wolverhampton-wanderers",
           "homeId": "eng-swansea-city",
           "awayId": "eng-wolverhampton-wanderers"
@@ -4124,13 +4124,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-24",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-24",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-watford/eng-birmingham-city",
           "homeId": "eng-watford",
           "awayId": "eng-birmingham-city"
@@ -4142,13 +4142,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-watford/eng-bristol-city",
           "homeId": "eng-watford",
           "awayId": "eng-bristol-city"
@@ -4160,13 +4160,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-16",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-16",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-watford/eng-cardiff-city",
           "homeId": "eng-watford",
           "awayId": "eng-cardiff-city"
@@ -4178,13 +4178,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-13",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-13",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-watford/eng-derby-county",
           "homeId": "eng-watford",
           "awayId": "eng-derby-county"
@@ -4196,13 +4196,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-23",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-23",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-watford/eng-norwich-city",
           "homeId": "eng-watford",
           "awayId": "eng-norwich-city"
@@ -4214,13 +4214,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-watford/eng-portsmouth",
           "homeId": "eng-watford",
           "awayId": "eng-portsmouth"
@@ -4232,13 +4232,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-01",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-01",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-watford/eng-queens-park-rangers",
           "homeId": "eng-watford",
           "awayId": "eng-queens-park-rangers"
@@ -4250,13 +4250,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-watford/eng-sheffield-united",
           "homeId": "eng-watford",
           "awayId": "eng-sheffield-united"
@@ -4268,13 +4268,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-21",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-21",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-watford/eng-swansea-city",
           "homeId": "eng-watford",
           "awayId": "eng-swansea-city"
@@ -4286,13 +4286,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-10",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-10",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-watford/eng-west-bromwich-albion",
           "homeId": "eng-watford",
           "awayId": "eng-west-bromwich-albion"
@@ -4304,13 +4304,13 @@
             {
               "source": "OpenFootball",
               "date": "2026-12-29",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2026-12-29",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-watford/eng-wolverhampton-wanderers",
           "homeId": "eng-watford",
           "awayId": "eng-wolverhampton-wanderers"
@@ -4322,13 +4322,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-02",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-02",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-watford/eng-wrexham",
           "homeId": "eng-watford",
           "awayId": "eng-wrexham"
@@ -4340,13 +4340,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-05-01",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-05-01",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-west-bromwich-albion/eng-bolton-wanderers",
           "homeId": "eng-west-bromwich-albion",
           "awayId": "eng-bolton-wanderers"
@@ -4358,13 +4358,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-07",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-07",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-west-bromwich-albion/eng-derby-county",
           "homeId": "eng-west-bromwich-albion",
           "awayId": "eng-derby-county"
@@ -4376,13 +4376,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-west-bromwich-albion/eng-lincoln-city",
           "homeId": "eng-west-bromwich-albion",
           "awayId": "eng-lincoln-city"
@@ -4394,13 +4394,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-17",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-17",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-west-bromwich-albion/eng-middlesbrough",
           "homeId": "eng-west-bromwich-albion",
           "awayId": "eng-middlesbrough"
@@ -4412,13 +4412,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-west-bromwich-albion/eng-norwich-city",
           "homeId": "eng-west-bromwich-albion",
           "awayId": "eng-norwich-city"
@@ -4430,13 +4430,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-16",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-16",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-west-bromwich-albion/eng-portsmouth",
           "homeId": "eng-west-bromwich-albion",
           "awayId": "eng-portsmouth"
@@ -4448,13 +4448,13 @@
             {
               "source": "OpenFootball",
               "date": "2026-12-29",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2026-12-29",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-west-bromwich-albion/eng-preston-north-end",
           "homeId": "eng-west-bromwich-albion",
           "awayId": "eng-preston-north-end"
@@ -4466,13 +4466,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-01",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-01",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-west-bromwich-albion/eng-stoke-city",
           "homeId": "eng-west-bromwich-albion",
           "awayId": "eng-stoke-city"
@@ -4484,13 +4484,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-west-bromwich-albion/eng-swansea-city",
           "homeId": "eng-west-bromwich-albion",
           "awayId": "eng-swansea-city"
@@ -4502,13 +4502,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-23",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-23",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-west-bromwich-albion/eng-west-ham-united",
           "homeId": "eng-west-bromwich-albion",
           "awayId": "eng-west-ham-united"
@@ -4520,13 +4520,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-west-bromwich-albion/eng-wolverhampton-wanderers",
           "homeId": "eng-west-bromwich-albion",
           "awayId": "eng-wolverhampton-wanderers"
@@ -4538,13 +4538,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-16",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-16",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-west-bromwich-albion/eng-wrexham",
           "homeId": "eng-west-bromwich-albion",
           "awayId": "eng-wrexham"
@@ -4556,13 +4556,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-03",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-03",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-west-ham-united/eng-birmingham-city",
           "homeId": "eng-west-ham-united",
           "awayId": "eng-birmingham-city"
@@ -4574,13 +4574,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-30",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-30",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-west-ham-united/eng-blackburn-rovers",
           "homeId": "eng-west-ham-united",
           "awayId": "eng-blackburn-rovers"
@@ -4592,13 +4592,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-west-ham-united/eng-bolton-wanderers",
           "homeId": "eng-west-ham-united",
           "awayId": "eng-bolton-wanderers"
@@ -4610,13 +4610,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-west-ham-united/eng-burnley",
           "homeId": "eng-west-ham-united",
           "awayId": "eng-burnley"
@@ -4628,13 +4628,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-27",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-27",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-west-ham-united/eng-cardiff-city",
           "homeId": "eng-west-ham-united",
           "awayId": "eng-cardiff-city"
@@ -4646,13 +4646,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-16",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-16",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-west-ham-united/eng-lincoln-city",
           "homeId": "eng-west-ham-united",
           "awayId": "eng-lincoln-city"
@@ -4664,13 +4664,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-west-ham-united/eng-millwall",
           "homeId": "eng-west-ham-united",
           "awayId": "eng-millwall"
@@ -4682,13 +4682,13 @@
             {
               "source": "OpenFootball",
               "date": "2026-12-26",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2026-12-26",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-west-ham-united/eng-norwich-city",
           "homeId": "eng-west-ham-united",
           "awayId": "eng-norwich-city"
@@ -4700,13 +4700,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-05-01",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-05-01",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-west-ham-united/eng-portsmouth",
           "homeId": "eng-west-ham-united",
           "awayId": "eng-portsmouth"
@@ -4718,13 +4718,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-17",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-17",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-west-ham-united/eng-sheffield-united",
           "homeId": "eng-west-ham-united",
           "awayId": "eng-sheffield-united"
@@ -4736,13 +4736,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-16",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-16",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-west-ham-united/eng-swansea-city",
           "homeId": "eng-west-ham-united",
           "awayId": "eng-swansea-city"
@@ -4754,13 +4754,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-17",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-17",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-west-ham-united/eng-watford",
           "homeId": "eng-west-ham-united",
           "awayId": "eng-watford"
@@ -4772,13 +4772,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-10",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-10",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-wolverhampton-wanderers/eng-birmingham-city",
           "homeId": "eng-wolverhampton-wanderers",
           "awayId": "eng-birmingham-city"
@@ -4790,13 +4790,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-27",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-27",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-wolverhampton-wanderers/eng-bristol-city",
           "homeId": "eng-wolverhampton-wanderers",
           "awayId": "eng-bristol-city"
@@ -4808,13 +4808,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-16",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-16",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-wolverhampton-wanderers/eng-burnley",
           "homeId": "eng-wolverhampton-wanderers",
           "awayId": "eng-burnley"
@@ -4826,13 +4826,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-13",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-13",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-wolverhampton-wanderers/eng-lincoln-city",
           "homeId": "eng-wolverhampton-wanderers",
           "awayId": "eng-lincoln-city"
@@ -4844,13 +4844,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-27",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-27",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-wolverhampton-wanderers/eng-middlesbrough",
           "homeId": "eng-wolverhampton-wanderers",
           "awayId": "eng-middlesbrough"
@@ -4862,13 +4862,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-03",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-03",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-wolverhampton-wanderers/eng-norwich-city",
           "homeId": "eng-wolverhampton-wanderers",
           "awayId": "eng-norwich-city"
@@ -4880,13 +4880,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-03",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-03",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-wolverhampton-wanderers/eng-preston-north-end",
           "homeId": "eng-wolverhampton-wanderers",
           "awayId": "eng-preston-north-end"
@@ -4898,13 +4898,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-24",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-24",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-wolverhampton-wanderers/eng-queens-park-rangers",
           "homeId": "eng-wolverhampton-wanderers",
           "awayId": "eng-queens-park-rangers"
@@ -4916,13 +4916,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-13",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-13",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-wolverhampton-wanderers/eng-sheffield-united",
           "homeId": "eng-wolverhampton-wanderers",
           "awayId": "eng-sheffield-united"
@@ -4934,13 +4934,13 @@
             {
               "source": "OpenFootball",
               "date": "2026-12-26",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2026-12-26",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-wolverhampton-wanderers/eng-swansea-city",
           "homeId": "eng-wolverhampton-wanderers",
           "awayId": "eng-swansea-city"
@@ -4952,13 +4952,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-wolverhampton-wanderers/eng-west-ham-united",
           "homeId": "eng-wolverhampton-wanderers",
           "awayId": "eng-west-ham-united"
@@ -4970,13 +4970,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-30",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-30",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-wolverhampton-wanderers/eng-wrexham",
           "homeId": "eng-wolverhampton-wanderers",
           "awayId": "eng-wrexham"
@@ -4988,13 +4988,13 @@
             {
               "source": "OpenFootball",
               "date": "2026-12-29",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2026-12-29",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-wrexham/eng-blackburn-rovers",
           "homeId": "eng-wrexham",
           "awayId": "eng-blackburn-rovers"
@@ -5006,13 +5006,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-01",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-01",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-wrexham/eng-bolton-wanderers",
           "homeId": "eng-wrexham",
           "awayId": "eng-bolton-wanderers"
@@ -5024,13 +5024,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-05-01",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-05-01",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-wrexham/eng-bristol-city",
           "homeId": "eng-wrexham",
           "awayId": "eng-bristol-city"
@@ -5042,13 +5042,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-wrexham/eng-cardiff-city",
           "homeId": "eng-wrexham",
           "awayId": "eng-cardiff-city"
@@ -5060,13 +5060,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-27",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-27",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-wrexham/eng-derby-county",
           "homeId": "eng-wrexham",
           "awayId": "eng-derby-county"
@@ -5078,13 +5078,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-06",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-06",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-wrexham/eng-lincoln-city",
           "homeId": "eng-wrexham",
           "awayId": "eng-lincoln-city"
@@ -5096,13 +5096,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-wrexham/eng-millwall",
           "homeId": "eng-wrexham",
           "awayId": "eng-millwall"
@@ -5114,13 +5114,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-16",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-16",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-wrexham/eng-norwich-city",
           "homeId": "eng-wrexham",
           "awayId": "eng-norwich-city"
@@ -5132,13 +5132,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-01-23",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-01-23",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-wrexham/eng-sheffield-united",
           "homeId": "eng-wrexham",
           "awayId": "eng-sheffield-united"
@@ -5150,13 +5150,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-03-20",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-03-20",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-wrexham/eng-stoke-city",
           "homeId": "eng-wrexham",
           "awayId": "eng-stoke-city"
@@ -5168,13 +5168,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-04-10",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-04-10",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-wrexham/eng-swansea-city",
           "homeId": "eng-wrexham",
           "awayId": "eng-swansea-city"
@@ -5186,13 +5186,13 @@
             {
               "source": "OpenFootball",
               "date": "2027-02-13",
-              "checked": "2026-12-21T01:22:44.286Z",
+              "checked": "2026-12-21T13:17:01.795Z",
               "postponed": false
             }
           ],
           "date": "2027-02-13",
           "status": "scheduled",
-          "checked": "2026-12-21T01:22:44.286Z",
+          "checked": "2026-12-21T13:17:01.795Z",
           "fixtureId": "2026-27/eng-championship/eng-wrexham/eng-west-ham-united",
           "homeId": "eng-wrexham",
           "awayId": "eng-west-ham-united"

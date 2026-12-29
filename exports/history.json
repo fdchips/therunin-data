@@ -14383,6 +14383,3046 @@
     {
       "schema": 1,
       "kind": "recorded",
+      "resultsVersion": "fbf30656100744da6aa466d7587f821ab40ca6e1f5b13ec5795ac102de797d71",
+      "deductionVersion": "b4685db8b277f1386a5d5a950be273cfee290ba9a083163266e907312537b910",
+      "dataVersion": "4b96f84a59045b386de04de3c6575a9c85af2942db3b59cbedb878a9b45b4b9d",
+      "series": "54bf4eeca7637e5c5e33a8928af977d3eaa4103b157814d5fc20fc7b4ce5133b",
+      "id": "37ffa64990567df8d48fd839d8ce9cf1839e5f65ac344f1eb4c75c7fcc7a3513",
+      "recordedAt": "2026-12-29T22:17:10.332Z",
+      "season": "2026-27",
+      "division": "eng-championship",
+      "league": "Championship",
+      "modelVersion": "v1.3",
+      "modelHash": "b718b0abf7b7ba2c7acb52c0bccf5a65527a65f5a475ccf70c6fc4b910a8878e",
+      "simulations": 100000,
+      "rng": "mulberry32-v1",
+      "seed": 1380535857,
+      "scenario": null,
+      "previousId": "c3ccab5adfe6e43081f660ffbf1df638e30cf54d5cea8ee21716f47cc522a282",
+      "trigger": [
+        "results"
+      ],
+      "asOf": "2026-12-29",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/2026–27_EFL_Championship?oldid=1393928293",
+        "revision": 1393928293,
+        "checked": "2026-12-29T22:16:51.769Z"
+      },
+      "inputs": {
+        "games": [
+          [
+            "Birmingham",
+            "Bolton",
+            2,
+            4
+          ],
+          [
+            "Birmingham",
+            "Bristol City",
+            2,
+            2
+          ],
+          [
+            "Birmingham",
+            "Cardiff",
+            3,
+            4
+          ],
+          [
+            "Birmingham",
+            "Middlesbrough",
+            2,
+            2
+          ],
+          [
+            "Birmingham",
+            "Millwall",
+            3,
+            0
+          ],
+          [
+            "Birmingham",
+            "Preston",
+            4,
+            0
+          ],
+          [
+            "Birmingham",
+            "QPR",
+            3,
+            0
+          ],
+          [
+            "Birmingham",
+            "Southampton",
+            1,
+            1
+          ],
+          [
+            "Birmingham",
+            "Swansea",
+            2,
+            1
+          ],
+          [
+            "Birmingham",
+            "Watford",
+            3,
+            3
+          ],
+          [
+            "Birmingham",
+            "West Ham",
+            0,
+            2
+          ],
+          [
+            "Birmingham",
+            "Wolves",
+            2,
+            2
+          ],
+          [
+            "Blackburn",
+            "Birmingham",
+            0,
+            2
+          ],
+          [
+            "Blackburn",
+            "Cardiff",
+            2,
+            1
+          ],
+          [
+            "Blackburn",
+            "Charlton",
+            1,
+            0
+          ],
+          [
+            "Blackburn",
+            "Derby",
+            0,
+            1
+          ],
+          [
+            "Blackburn",
+            "Middlesbrough",
+            2,
+            1
+          ],
+          [
+            "Blackburn",
+            "Millwall",
+            3,
+            1
+          ],
+          [
+            "Blackburn",
+            "Norwich",
+            2,
+            2
+          ],
+          [
+            "Blackburn",
+            "QPR",
+            1,
+            2
+          ],
+          [
+            "Blackburn",
+            "Sheffield United",
+            1,
+            2
+          ],
+          [
+            "Blackburn",
+            "Stoke",
+            1,
+            2
+          ],
+          [
+            "Blackburn",
+            "West Ham",
+            2,
+            1
+          ],
+          [
+            "Blackburn",
+            "Wrexham",
+            2,
+            0
+          ],
+          [
+            "Bolton",
+            "Blackburn",
+            3,
+            1
+          ],
+          [
+            "Bolton",
+            "Bristol City",
+            2,
+            3
+          ],
+          [
+            "Bolton",
+            "Burnley",
+            2,
+            1
+          ],
+          [
+            "Bolton",
+            "Cardiff",
+            1,
+            0
+          ],
+          [
+            "Bolton",
+            "Lincoln",
+            0,
+            1
+          ],
+          [
+            "Bolton",
+            "Middlesbrough",
+            1,
+            5
+          ],
+          [
+            "Bolton",
+            "Portsmouth",
+            1,
+            1
+          ],
+          [
+            "Bolton",
+            "Preston",
+            2,
+            1
+          ],
+          [
+            "Bolton",
+            "Stoke",
+            1,
+            2
+          ],
+          [
+            "Bolton",
+            "West Brom",
+            1,
+            3
+          ],
+          [
+            "Bolton",
+            "West Ham",
+            2,
+            3
+          ],
+          [
+            "Bolton",
+            "Wrexham",
+            1,
+            0
+          ],
+          [
+            "Bristol City",
+            "Blackburn",
+            0,
+            1
+          ],
+          [
+            "Bristol City",
+            "Cardiff",
+            1,
+            4
+          ],
+          [
+            "Bristol City",
+            "Lincoln",
+            0,
+            1
+          ],
+          [
+            "Bristol City",
+            "Millwall",
+            0,
+            2
+          ],
+          [
+            "Bristol City",
+            "Norwich",
+            0,
+            5
+          ],
+          [
+            "Bristol City",
+            "Portsmouth",
+            2,
+            1
+          ],
+          [
+            "Bristol City",
+            "Sheffield United",
+            0,
+            1
+          ],
+          [
+            "Bristol City",
+            "Stoke",
+            0,
+            3
+          ],
+          [
+            "Bristol City",
+            "Swansea",
+            2,
+            4
+          ],
+          [
+            "Bristol City",
+            "Watford",
+            1,
+            0
+          ],
+          [
+            "Bristol City",
+            "Wolves",
+            1,
+            2
+          ],
+          [
+            "Bristol City",
+            "Wrexham",
+            1,
+            1
+          ],
+          [
+            "Burnley",
+            "Birmingham",
+            0,
+            2
+          ],
+          [
+            "Burnley",
+            "Blackburn",
+            2,
+            2
+          ],
+          [
+            "Burnley",
+            "Bristol City",
+            1,
+            2
+          ],
+          [
+            "Burnley",
+            "Charlton",
+            2,
+            2
+          ],
+          [
+            "Burnley",
+            "Derby",
+            1,
+            1
+          ],
+          [
+            "Burnley",
+            "Lincoln",
+            1,
+            0
+          ],
+          [
+            "Burnley",
+            "Middlesbrough",
+            1,
+            1
+          ],
+          [
+            "Burnley",
+            "Portsmouth",
+            0,
+            0
+          ],
+          [
+            "Burnley",
+            "Preston",
+            1,
+            1
+          ],
+          [
+            "Burnley",
+            "Stoke",
+            3,
+            3
+          ],
+          [
+            "Burnley",
+            "West Ham",
+            2,
+            2
+          ],
+          [
+            "Burnley",
+            "Wolves",
+            1,
+            2
+          ],
+          [
+            "Cardiff",
+            "Birmingham",
+            1,
+            0
+          ],
+          [
+            "Cardiff",
+            "Burnley",
+            5,
+            4
+          ],
+          [
+            "Cardiff",
+            "Charlton",
+            3,
+            1
+          ],
+          [
+            "Cardiff",
+            "Lincoln",
+            3,
+            2
+          ],
+          [
+            "Cardiff",
+            "Millwall",
+            0,
+            1
+          ],
+          [
+            "Cardiff",
+            "Preston",
+            0,
+            4
+          ],
+          [
+            "Cardiff",
+            "Sheffield United",
+            2,
+            2
+          ],
+          [
+            "Cardiff",
+            "Southampton",
+            4,
+            1
+          ],
+          [
+            "Cardiff",
+            "Stoke",
+            1,
+            1
+          ],
+          [
+            "Cardiff",
+            "Watford",
+            5,
+            1
+          ],
+          [
+            "Cardiff",
+            "West Ham",
+            3,
+            3
+          ],
+          [
+            "Cardiff",
+            "Wrexham",
+            1,
+            1
+          ],
+          [
+            "Charlton",
+            "Birmingham",
+            2,
+            1
+          ],
+          [
+            "Charlton",
+            "Bolton",
+            0,
+            1
+          ],
+          [
+            "Charlton",
+            "Bristol City",
+            1,
+            1
+          ],
+          [
+            "Charlton",
+            "Derby",
+            2,
+            1
+          ],
+          [
+            "Charlton",
+            "Lincoln",
+            4,
+            0
+          ],
+          [
+            "Charlton",
+            "Norwich",
+            1,
+            3
+          ],
+          [
+            "Charlton",
+            "Portsmouth",
+            0,
+            0
+          ],
+          [
+            "Charlton",
+            "Preston",
+            1,
+            0
+          ],
+          [
+            "Charlton",
+            "QPR",
+            0,
+            0
+          ],
+          [
+            "Charlton",
+            "Sheffield United",
+            2,
+            1
+          ],
+          [
+            "Charlton",
+            "Southampton",
+            2,
+            1
+          ],
+          [
+            "Charlton",
+            "Swansea",
+            1,
+            1
+          ],
+          [
+            "Derby",
+            "Birmingham",
+            1,
+            2
+          ],
+          [
+            "Derby",
+            "Bolton",
+            3,
+            1
+          ],
+          [
+            "Derby",
+            "Bristol City",
+            3,
+            0
+          ],
+          [
+            "Derby",
+            "Cardiff",
+            2,
+            2
+          ],
+          [
+            "Derby",
+            "Lincoln",
+            1,
+            1
+          ],
+          [
+            "Derby",
+            "Norwich",
+            0,
+            4
+          ],
+          [
+            "Derby",
+            "Sheffield United",
+            2,
+            2
+          ],
+          [
+            "Derby",
+            "Stoke",
+            0,
+            1
+          ],
+          [
+            "Derby",
+            "Swansea",
+            0,
+            3
+          ],
+          [
+            "Derby",
+            "Watford",
+            0,
+            0
+          ],
+          [
+            "Derby",
+            "West Brom",
+            0,
+            1
+          ],
+          [
+            "Derby",
+            "Wrexham",
+            1,
+            1
+          ],
+          [
+            "Lincoln",
+            "Birmingham",
+            1,
+            3
+          ],
+          [
+            "Lincoln",
+            "Blackburn",
+            0,
+            0
+          ],
+          [
+            "Lincoln",
+            "Burnley",
+            4,
+            1
+          ],
+          [
+            "Lincoln",
+            "Norwich",
+            2,
+            2
+          ],
+          [
+            "Lincoln",
+            "Portsmouth",
+            1,
+            3
+          ],
+          [
+            "Lincoln",
+            "Southampton",
+            1,
+            1
+          ],
+          [
+            "Lincoln",
+            "Stoke",
+            2,
+            0
+          ],
+          [
+            "Lincoln",
+            "Swansea",
+            1,
+            2
+          ],
+          [
+            "Lincoln",
+            "West Brom",
+            0,
+            0
+          ],
+          [
+            "Lincoln",
+            "West Ham",
+            0,
+            6
+          ],
+          [
+            "Lincoln",
+            "Wolves",
+            0,
+            0
+          ],
+          [
+            "Lincoln",
+            "Wrexham",
+            0,
+            1
+          ],
+          [
+            "Middlesbrough",
+            "Bolton",
+            3,
+            2
+          ],
+          [
+            "Middlesbrough",
+            "Bristol City",
+            2,
+            0
+          ],
+          [
+            "Middlesbrough",
+            "Cardiff",
+            2,
+            2
+          ],
+          [
+            "Middlesbrough",
+            "Charlton",
+            3,
+            0
+          ],
+          [
+            "Middlesbrough",
+            "Derby",
+            1,
+            1
+          ],
+          [
+            "Middlesbrough",
+            "Lincoln",
+            2,
+            1
+          ],
+          [
+            "Middlesbrough",
+            "Millwall",
+            2,
+            2
+          ],
+          [
+            "Middlesbrough",
+            "Norwich",
+            4,
+            3
+          ],
+          [
+            "Middlesbrough",
+            "Portsmouth",
+            1,
+            0
+          ],
+          [
+            "Middlesbrough",
+            "Swansea",
+            2,
+            1
+          ],
+          [
+            "Middlesbrough",
+            "West Brom",
+            3,
+            1
+          ],
+          [
+            "Middlesbrough",
+            "Wolves",
+            1,
+            0
+          ],
+          [
+            "Millwall",
+            "Bolton",
+            4,
+            0
+          ],
+          [
+            "Millwall",
+            "Burnley",
+            0,
+            1
+          ],
+          [
+            "Millwall",
+            "Charlton",
+            1,
+            1
+          ],
+          [
+            "Millwall",
+            "Derby",
+            4,
+            1
+          ],
+          [
+            "Millwall",
+            "Lincoln",
+            2,
+            2
+          ],
+          [
+            "Millwall",
+            "Norwich",
+            3,
+            0
+          ],
+          [
+            "Millwall",
+            "Portsmouth",
+            4,
+            2
+          ],
+          [
+            "Millwall",
+            "QPR",
+            0,
+            1
+          ],
+          [
+            "Millwall",
+            "Sheffield United",
+            2,
+            2
+          ],
+          [
+            "Millwall",
+            "Swansea",
+            0,
+            1
+          ],
+          [
+            "Millwall",
+            "West Ham",
+            2,
+            2
+          ],
+          [
+            "Millwall",
+            "Wrexham",
+            0,
+            3
+          ],
+          [
+            "Norwich",
+            "Birmingham",
+            2,
+            1
+          ],
+          [
+            "Norwich",
+            "Bolton",
+            3,
+            4
+          ],
+          [
+            "Norwich",
+            "Burnley",
+            4,
+            1
+          ],
+          [
+            "Norwich",
+            "Cardiff",
+            2,
+            1
+          ],
+          [
+            "Norwich",
+            "Charlton",
+            1,
+            0
+          ],
+          [
+            "Norwich",
+            "Portsmouth",
+            0,
+            1
+          ],
+          [
+            "Norwich",
+            "QPR",
+            1,
+            1
+          ],
+          [
+            "Norwich",
+            "Southampton",
+            0,
+            1
+          ],
+          [
+            "Norwich",
+            "Watford",
+            3,
+            2
+          ],
+          [
+            "Norwich",
+            "West Brom",
+            1,
+            2
+          ],
+          [
+            "Norwich",
+            "Wolves",
+            3,
+            1
+          ],
+          [
+            "Norwich",
+            "Wrexham",
+            1,
+            1
+          ],
+          [
+            "Portsmouth",
+            "Birmingham",
+            0,
+            1
+          ],
+          [
+            "Portsmouth",
+            "Blackburn",
+            2,
+            2
+          ],
+          [
+            "Portsmouth",
+            "Cardiff",
+            2,
+            0
+          ],
+          [
+            "Portsmouth",
+            "Derby",
+            0,
+            2
+          ],
+          [
+            "Portsmouth",
+            "Millwall",
+            2,
+            1
+          ],
+          [
+            "Portsmouth",
+            "QPR",
+            1,
+            3
+          ],
+          [
+            "Portsmouth",
+            "Sheffield United",
+            3,
+            2
+          ],
+          [
+            "Portsmouth",
+            "Stoke",
+            1,
+            2
+          ],
+          [
+            "Portsmouth",
+            "Swansea",
+            3,
+            1
+          ],
+          [
+            "Portsmouth",
+            "Watford",
+            4,
+            4
+          ],
+          [
+            "Portsmouth",
+            "West Brom",
+            0,
+            2
+          ],
+          [
+            "Portsmouth",
+            "West Ham",
+            1,
+            0
+          ],
+          [
+            "Preston",
+            "Blackburn",
+            2,
+            1
+          ],
+          [
+            "Preston",
+            "Bristol City",
+            1,
+            3
+          ],
+          [
+            "Preston",
+            "Derby",
+            1,
+            1
+          ],
+          [
+            "Preston",
+            "Lincoln",
+            0,
+            1
+          ],
+          [
+            "Preston",
+            "Middlesbrough",
+            1,
+            3
+          ],
+          [
+            "Preston",
+            "Millwall",
+            0,
+            1
+          ],
+          [
+            "Preston",
+            "Norwich",
+            1,
+            1
+          ],
+          [
+            "Preston",
+            "Portsmouth",
+            0,
+            1
+          ],
+          [
+            "Preston",
+            "Sheffield United",
+            2,
+            3
+          ],
+          [
+            "Preston",
+            "Southampton",
+            1,
+            0
+          ],
+          [
+            "Preston",
+            "West Brom",
+            1,
+            1
+          ],
+          [
+            "Preston",
+            "Wolves",
+            1,
+            3
+          ],
+          [
+            "QPR",
+            "Bolton",
+            0,
+            0
+          ],
+          [
+            "QPR",
+            "Bristol City",
+            1,
+            1
+          ],
+          [
+            "QPR",
+            "Burnley",
+            1,
+            1
+          ],
+          [
+            "QPR",
+            "Cardiff",
+            2,
+            1
+          ],
+          [
+            "QPR",
+            "Derby",
+            4,
+            1
+          ],
+          [
+            "QPR",
+            "Lincoln",
+            2,
+            1
+          ],
+          [
+            "QPR",
+            "Middlesbrough",
+            0,
+            1
+          ],
+          [
+            "QPR",
+            "Preston",
+            2,
+            2
+          ],
+          [
+            "QPR",
+            "Sheffield United",
+            1,
+            1
+          ],
+          [
+            "QPR",
+            "Swansea",
+            5,
+            0
+          ],
+          [
+            "QPR",
+            "Watford",
+            3,
+            2
+          ],
+          [
+            "QPR",
+            "Wolves",
+            0,
+            1
+          ],
+          [
+            "Sheffield United",
+            "Birmingham",
+            0,
+            0
+          ],
+          [
+            "Sheffield United",
+            "Bolton",
+            3,
+            2
+          ],
+          [
+            "Sheffield United",
+            "Burnley",
+            3,
+            0
+          ],
+          [
+            "Sheffield United",
+            "Derby",
+            1,
+            1
+          ],
+          [
+            "Sheffield United",
+            "Lincoln",
+            3,
+            0
+          ],
+          [
+            "Sheffield United",
+            "Middlesbrough",
+            1,
+            0
+          ],
+          [
+            "Sheffield United",
+            "Norwich",
+            1,
+            3
+          ],
+          [
+            "Sheffield United",
+            "Southampton",
+            1,
+            1
+          ],
+          [
+            "Sheffield United",
+            "Watford",
+            4,
+            0
+          ],
+          [
+            "Sheffield United",
+            "West Ham",
+            1,
+            1
+          ],
+          [
+            "Sheffield United",
+            "Wolves",
+            0,
+            1
+          ],
+          [
+            "Sheffield United",
+            "Wrexham",
+            1,
+            0
+          ],
+          [
+            "Southampton",
+            "Blackburn",
+            3,
+            2
+          ],
+          [
+            "Southampton",
+            "Bolton",
+            0,
+            0
+          ],
+          [
+            "Southampton",
+            "Bristol City",
+            4,
+            1
+          ],
+          [
+            "Southampton",
+            "Burnley",
+            1,
+            1
+          ],
+          [
+            "Southampton",
+            "Derby",
+            2,
+            0
+          ],
+          [
+            "Southampton",
+            "Middlesbrough",
+            2,
+            0
+          ],
+          [
+            "Southampton",
+            "Millwall",
+            5,
+            1
+          ],
+          [
+            "Southampton",
+            "Portsmouth",
+            1,
+            0
+          ],
+          [
+            "Southampton",
+            "QPR",
+            4,
+            1
+          ],
+          [
+            "Southampton",
+            "Stoke",
+            3,
+            1
+          ],
+          [
+            "Southampton",
+            "Swansea",
+            3,
+            1
+          ],
+          [
+            "Southampton",
+            "West Ham",
+            0,
+            3
+          ],
+          [
+            "Stoke",
+            "Birmingham",
+            1,
+            0
+          ],
+          [
+            "Stoke",
+            "Bristol City",
+            0,
+            0
+          ],
+          [
+            "Stoke",
+            "Charlton",
+            4,
+            0
+          ],
+          [
+            "Stoke",
+            "Middlesbrough",
+            2,
+            3
+          ],
+          [
+            "Stoke",
+            "Millwall",
+            2,
+            1
+          ],
+          [
+            "Stoke",
+            "Norwich",
+            1,
+            0
+          ],
+          [
+            "Stoke",
+            "Preston",
+            2,
+            0
+          ],
+          [
+            "Stoke",
+            "QPR",
+            1,
+            0
+          ],
+          [
+            "Stoke",
+            "Sheffield United",
+            2,
+            1
+          ],
+          [
+            "Stoke",
+            "Swansea",
+            1,
+            2
+          ],
+          [
+            "Stoke",
+            "West Brom",
+            1,
+            0
+          ],
+          [
+            "Stoke",
+            "Wrexham",
+            1,
+            2
+          ],
+          [
+            "Swansea",
+            "Blackburn",
+            4,
+            0
+          ],
+          [
+            "Swansea",
+            "Bolton",
+            1,
+            2
+          ],
+          [
+            "Swansea",
+            "Burnley",
+            3,
+            1
+          ],
+          [
+            "Swansea",
+            "Cardiff",
+            3,
+            0
+          ],
+          [
+            "Swansea",
+            "Norwich",
+            2,
+            1
+          ],
+          [
+            "Swansea",
+            "Preston",
+            1,
+            1
+          ],
+          [
+            "Swansea",
+            "QPR",
+            2,
+            2
+          ],
+          [
+            "Swansea",
+            "Sheffield United",
+            0,
+            0
+          ],
+          [
+            "Swansea",
+            "Watford",
+            2,
+            0
+          ],
+          [
+            "Swansea",
+            "West Brom",
+            2,
+            2
+          ],
+          [
+            "Swansea",
+            "West Ham",
+            0,
+            1
+          ],
+          [
+            "Swansea",
+            "Wrexham",
+            0,
+            0
+          ],
+          [
+            "Watford",
+            "Blackburn",
+            0,
+            1
+          ],
+          [
+            "Watford",
+            "Bolton",
+            3,
+            2
+          ],
+          [
+            "Watford",
+            "Burnley",
+            0,
+            4
+          ],
+          [
+            "Watford",
+            "Charlton",
+            2,
+            0
+          ],
+          [
+            "Watford",
+            "Lincoln",
+            1,
+            0
+          ],
+          [
+            "Watford",
+            "Middlesbrough",
+            0,
+            0
+          ],
+          [
+            "Watford",
+            "Millwall",
+            1,
+            2
+          ],
+          [
+            "Watford",
+            "Preston",
+            2,
+            1
+          ],
+          [
+            "Watford",
+            "Southampton",
+            2,
+            1
+          ],
+          [
+            "Watford",
+            "Stoke",
+            1,
+            2
+          ],
+          [
+            "Watford",
+            "West Ham",
+            1,
+            1
+          ],
+          [
+            "Watford",
+            "Wolves",
+            0,
+            0
+          ],
+          [
+            "West Brom",
+            "Birmingham",
+            0,
+            1
+          ],
+          [
+            "West Brom",
+            "Blackburn",
+            3,
+            2
+          ],
+          [
+            "West Brom",
+            "Bristol City",
+            1,
+            0
+          ],
+          [
+            "West Brom",
+            "Burnley",
+            3,
+            1
+          ],
+          [
+            "West Brom",
+            "Cardiff",
+            1,
+            1
+          ],
+          [
+            "West Brom",
+            "Charlton",
+            1,
+            1
+          ],
+          [
+            "West Brom",
+            "Millwall",
+            3,
+            0
+          ],
+          [
+            "West Brom",
+            "Preston",
+            0,
+            6
+          ],
+          [
+            "West Brom",
+            "QPR",
+            1,
+            1
+          ],
+          [
+            "West Brom",
+            "Sheffield United",
+            2,
+            0
+          ],
+          [
+            "West Brom",
+            "Southampton",
+            1,
+            1
+          ],
+          [
+            "West Brom",
+            "Watford",
+            1,
+            0
+          ],
+          [
+            "West Ham",
+            "Bristol City",
+            2,
+            0
+          ],
+          [
+            "West Ham",
+            "Charlton",
+            1,
+            2
+          ],
+          [
+            "West Ham",
+            "Derby",
+            3,
+            0
+          ],
+          [
+            "West Ham",
+            "Middlesbrough",
+            0,
+            2
+          ],
+          [
+            "West Ham",
+            "Norwich",
+            1,
+            1
+          ],
+          [
+            "West Ham",
+            "Preston",
+            1,
+            1
+          ],
+          [
+            "West Ham",
+            "QPR",
+            1,
+            1
+          ],
+          [
+            "West Ham",
+            "Southampton",
+            2,
+            3
+          ],
+          [
+            "West Ham",
+            "Stoke",
+            1,
+            0
+          ],
+          [
+            "West Ham",
+            "West Brom",
+            1,
+            3
+          ],
+          [
+            "West Ham",
+            "Wolves",
+            4,
+            2
+          ],
+          [
+            "West Ham",
+            "Wrexham",
+            6,
+            0
+          ],
+          [
+            "Wolves",
+            "Blackburn",
+            2,
+            2
+          ],
+          [
+            "Wolves",
+            "Bolton",
+            1,
+            3
+          ],
+          [
+            "Wolves",
+            "Cardiff",
+            3,
+            0
+          ],
+          [
+            "Wolves",
+            "Charlton",
+            2,
+            1
+          ],
+          [
+            "Wolves",
+            "Derby",
+            3,
+            0
+          ],
+          [
+            "Wolves",
+            "Millwall",
+            1,
+            1
+          ],
+          [
+            "Wolves",
+            "Portsmouth",
+            1,
+            1
+          ],
+          [
+            "Wolves",
+            "Southampton",
+            4,
+            1
+          ],
+          [
+            "Wolves",
+            "Stoke",
+            4,
+            1
+          ],
+          [
+            "Wolves",
+            "Swansea",
+            2,
+            2
+          ],
+          [
+            "Wolves",
+            "Watford",
+            1,
+            0
+          ],
+          [
+            "Wolves",
+            "West Brom",
+            1,
+            0
+          ],
+          [
+            "Wrexham",
+            "Birmingham",
+            1,
+            2
+          ],
+          [
+            "Wrexham",
+            "Blackburn",
+            0,
+            1
+          ],
+          [
+            "Wrexham",
+            "Burnley",
+            1,
+            1
+          ],
+          [
+            "Wrexham",
+            "Charlton",
+            2,
+            0
+          ],
+          [
+            "Wrexham",
+            "Middlesbrough",
+            2,
+            0
+          ],
+          [
+            "Wrexham",
+            "Portsmouth",
+            1,
+            0
+          ],
+          [
+            "Wrexham",
+            "Preston",
+            4,
+            1
+          ],
+          [
+            "Wrexham",
+            "QPR",
+            2,
+            1
+          ],
+          [
+            "Wrexham",
+            "Southampton",
+            2,
+            1
+          ],
+          [
+            "Wrexham",
+            "Watford",
+            1,
+            1
+          ],
+          [
+            "Wrexham",
+            "West Brom",
+            1,
+            2
+          ],
+          [
+            "Wrexham",
+            "Wolves",
+            1,
+            1
+          ]
+        ],
+        "table": [
+          [
+            "Middlesbrough",
+            24,
+            14,
+            6,
+            4,
+            44,
+            27,
+            48
+          ],
+          [
+            "Stoke",
+            24,
+            14,
+            3,
+            7,
+            36,
+            27,
+            45
+          ],
+          [
+            "Wolves",
+            24,
+            12,
+            8,
+            4,
+            40,
+            26,
+            44
+          ],
+          [
+            "West Brom",
+            24,
+            12,
+            7,
+            5,
+            34,
+            26,
+            43
+          ],
+          [
+            "Birmingham",
+            24,
+            11,
+            6,
+            7,
+            42,
+            30,
+            39
+          ],
+          [
+            "West Ham",
+            24,
+            10,
+            8,
+            6,
+            48,
+            29,
+            38
+          ],
+          [
+            "Swansea",
+            24,
+            10,
+            7,
+            7,
+            39,
+            32,
+            37
+          ],
+          [
+            "Norwich",
+            24,
+            10,
+            6,
+            8,
+            46,
+            34,
+            36
+          ],
+          [
+            "Sheffield United",
+            24,
+            9,
+            9,
+            6,
+            36,
+            28,
+            36
+          ],
+          [
+            "Southampton",
+            24,
+            11,
+            6,
+            7,
+            41,
+            32,
+            35
+          ],
+          [
+            "Wrexham",
+            24,
+            9,
+            8,
+            7,
+            28,
+            26,
+            35
+          ],
+          [
+            "QPR",
+            24,
+            8,
+            10,
+            6,
+            34,
+            29,
+            34
+          ],
+          [
+            "Bolton",
+            24,
+            10,
+            3,
+            11,
+            38,
+            44,
+            33
+          ],
+          [
+            "Blackburn",
+            24,
+            9,
+            5,
+            10,
+            32,
+            36,
+            32
+          ],
+          [
+            "Cardiff",
+            24,
+            8,
+            7,
+            9,
+            44,
+            45,
+            31
+          ],
+          [
+            "Millwall",
+            24,
+            8,
+            6,
+            10,
+            35,
+            38,
+            30
+          ],
+          [
+            "Portsmouth",
+            24,
+            8,
+            6,
+            10,
+            29,
+            32,
+            30
+          ],
+          [
+            "Charlton",
+            24,
+            7,
+            7,
+            10,
+            24,
+            33,
+            28
+          ],
+          [
+            "Watford",
+            24,
+            5,
+            7,
+            12,
+            26,
+            42,
+            22
+          ],
+          [
+            "Lincoln",
+            24,
+            5,
+            7,
+            12,
+            22,
+            38,
+            22
+          ],
+          [
+            "Derby",
+            24,
+            4,
+            9,
+            11,
+            23,
+            40,
+            21
+          ],
+          [
+            "Burnley",
+            24,
+            3,
+            11,
+            10,
+            32,
+            45,
+            20
+          ],
+          [
+            "Bristol City",
+            24,
+            5,
+            5,
+            14,
+            21,
+            45,
+            20
+          ],
+          [
+            "Preston",
+            24,
+            4,
+            7,
+            13,
+            29,
+            39,
+            19
+          ]
+        ],
+        "notes": {
+          "Southampton": 4
+        }
+      },
+      "clubs": [
+        {
+          "clubId": "eng-middlesbrough",
+          "name": "Middlesbrough",
+          "fullName": "Middlesbrough",
+          "played": 24,
+          "position": 1,
+          "points": 48,
+          "goalDifference": 17,
+          "projectedPoints": 86.11589,
+          "projectedPosition": 1,
+          "meanPosition": 2.06516,
+          "titlePct": 53.365,
+          "automaticPct": 74.076,
+          "playoffsPct": 25.22,
+          "promotionPct": 80.916,
+          "relegationPct": 0,
+          "positionPct": [
+            53.365,
+            20.711,
+            10.918,
+            6.343,
+            3.732,
+            2.237,
+            1.299,
+            0.691,
+            0.372,
+            0.192,
+            0.079,
+            0.038,
+            0.016,
+            0.006,
+            0.001,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "clubId": "eng-wolverhampton-wanderers",
+          "name": "Wolves",
+          "fullName": "Wolverhampton Wanderers",
+          "played": 24,
+          "position": 3,
+          "points": 44,
+          "goalDifference": 14,
+          "projectedPoints": 80.5757,
+          "projectedPosition": 2,
+          "meanPosition": 3.78394,
+          "titlePct": 16.452,
+          "automaticPct": 38.053,
+          "playoffsPct": 56.388,
+          "promotionPct": 50.89,
+          "relegationPct": 0,
+          "positionPct": [
+            16.452,
+            21.601,
+            17.196,
+            13.443,
+            9.9,
+            7.138,
+            5.144,
+            3.567,
+            2.339,
+            1.488,
+            0.861,
+            0.479,
+            0.233,
+            0.093,
+            0.042,
+            0.016,
+            0.005,
+            0.002,
+            0,
+            0.001,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "clubId": "eng-stoke-city",
+          "name": "Stoke",
+          "fullName": "Stoke City",
+          "played": 24,
+          "position": 2,
+          "points": 45,
+          "goalDifference": 9,
+          "projectedPoints": 79.16209,
+          "projectedPosition": 3,
+          "meanPosition": 4.47459,
+          "titlePct": 10.39,
+          "automaticPct": 26.802,
+          "playoffsPct": 64.22,
+          "promotionPct": 38.255,
+          "relegationPct": 0,
+          "positionPct": [
+            10.39,
+            16.412,
+            16.403,
+            14.561,
+            11.834,
+            9.403,
+            6.959,
+            5.06,
+            3.559,
+            2.356,
+            1.518,
+            0.86,
+            0.363,
+            0.201,
+            0.08,
+            0.03,
+            0.009,
+            0.002,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "clubId": "eng-west-ham-united",
+          "name": "West Ham",
+          "fullName": "West Ham United",
+          "played": 24,
+          "position": 6,
+          "points": 38,
+          "goalDifference": 19,
+          "projectedPoints": 77.23326,
+          "projectedPosition": 4,
+          "meanPosition": 4.993,
+          "titlePct": 7.377,
+          "automaticPct": 20.64,
+          "playoffsPct": 67.12,
+          "promotionPct": 37.131,
+          "relegationPct": 0,
+          "positionPct": [
+            7.377,
+            13.263,
+            14.864,
+            14.371,
+            12.745,
+            10.656,
+            8.167,
+            6.317,
+            4.461,
+            3.038,
+            2.06,
+            1.265,
+            0.724,
+            0.378,
+            0.188,
+            0.086,
+            0.034,
+            0.006,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "clubId": "eng-west-bromwich-albion",
+          "name": "West Brom",
+          "fullName": "West Bromwich Albion",
+          "played": 24,
+          "position": 4,
+          "points": 43,
+          "goalDifference": 8,
+          "projectedPoints": 76.89958,
+          "projectedPosition": 5,
+          "meanPosition": 5.50097,
+          "titlePct": 5.659,
+          "automaticPct": 16.448,
+          "playoffsPct": 66.905,
+          "promotionPct": 27.141,
+          "relegationPct": 0,
+          "positionPct": [
+            5.659,
+            10.789,
+            12.916,
+            13.241,
+            12.654,
+            11.223,
+            9.497,
+            7.374,
+            5.817,
+            4.147,
+            2.79,
+            1.775,
+            1.078,
+            0.591,
+            0.285,
+            0.112,
+            0.037,
+            0.013,
+            0.002,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "clubId": "eng-birmingham-city",
+          "name": "Birmingham",
+          "fullName": "Birmingham City",
+          "played": 24,
+          "position": 5,
+          "points": 39,
+          "goalDifference": 12,
+          "projectedPoints": 74.81137,
+          "projectedPosition": 6,
+          "meanPosition": 6.29698,
+          "titlePct": 3.459,
+          "automaticPct": 10.814,
+          "playoffsPct": 65.429,
+          "promotionPct": 22.103,
+          "relegationPct": 0,
+          "positionPct": [
+            3.459,
+            7.355,
+            9.892,
+            11.507,
+            12.132,
+            11.8,
+            10.72,
+            9.378,
+            7.439,
+            5.718,
+            4.044,
+            2.868,
+            1.778,
+            1.036,
+            0.5,
+            0.242,
+            0.104,
+            0.022,
+            0.004,
+            0.002,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "clubId": "eng-norwich-city",
+          "name": "Norwich",
+          "fullName": "Norwich City",
+          "played": 24,
+          "position": 8,
+          "points": 36,
+          "goalDifference": 12,
+          "projectedPoints": 71.59606,
+          "projectedPosition": 7,
+          "meanPosition": 7.91201,
+          "titlePct": 1.158,
+          "automaticPct": 4.424,
+          "playoffsPct": 53.77,
+          "promotionPct": 12.387,
+          "relegationPct": 0,
+          "positionPct": [
+            1.158,
+            3.266,
+            5.282,
+            7.039,
+            9.009,
+            10.265,
+            11.224,
+            10.951,
+            10.273,
+            8.912,
+            7.207,
+            5.628,
+            4.096,
+            2.595,
+            1.62,
+            0.862,
+            0.445,
+            0.126,
+            0.036,
+            0.005,
+            0.001,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "clubId": "eng-swansea-city",
+          "name": "Swansea",
+          "fullName": "Swansea City",
+          "played": 24,
+          "position": 7,
+          "points": 37,
+          "goalDifference": 7,
+          "projectedPoints": 70.63349,
+          "projectedPosition": 8,
+          "meanPosition": 8.61314,
+          "titlePct": 0.779,
+          "automaticPct": 3.006,
+          "playoffsPct": 46.336,
+          "promotionPct": 8.578,
+          "relegationPct": 0.001,
+          "positionPct": [
+            0.779,
+            2.227,
+            3.838,
+            5.528,
+            7.29,
+            8.771,
+            10.092,
+            10.817,
+            10.799,
+            10.241,
+            9.084,
+            7.045,
+            5.127,
+            3.7,
+            2.343,
+            1.308,
+            0.677,
+            0.263,
+            0.057,
+            0.011,
+            0.002,
+            0.001,
+            0,
+            0
+          ]
+        },
+        {
+          "clubId": "eng-southampton",
+          "name": "Southampton",
+          "fullName": "Southampton",
+          "played": 24,
+          "position": 10,
+          "points": 35,
+          "goalDifference": 9,
+          "projectedPoints": 69.91599,
+          "projectedPosition": 9,
+          "meanPosition": 8.89942,
+          "titlePct": 0.609,
+          "automaticPct": 2.384,
+          "playoffsPct": 43.959,
+          "promotionPct": 8.009,
+          "relegationPct": 0,
+          "positionPct": [
+            0.609,
+            1.775,
+            3.258,
+            4.863,
+            6.734,
+            8.49,
+            9.762,
+            10.852,
+            10.91,
+            10.436,
+            9.249,
+            7.603,
+            5.675,
+            4.056,
+            2.807,
+            1.615,
+            0.877,
+            0.315,
+            0.093,
+            0.019,
+            0.002,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "clubId": "eng-sheffield-united",
+          "name": "Sheffield United",
+          "fullName": "Sheffield United",
+          "played": 24,
+          "position": 9,
+          "points": 36,
+          "goalDifference": 8,
+          "projectedPoints": 69.74571,
+          "projectedPosition": 10,
+          "meanPosition": 9.05147,
+          "titlePct": 0.503,
+          "automaticPct": 2.084,
+          "playoffsPct": 42.06,
+          "promotionPct": 7.608,
+          "relegationPct": 0.001,
+          "positionPct": [
+            0.503,
+            1.581,
+            2.999,
+            4.669,
+            6.226,
+            8.169,
+            9.385,
+            10.612,
+            11.1,
+            10.783,
+            9.675,
+            7.953,
+            6.144,
+            4.289,
+            2.868,
+            1.758,
+            0.862,
+            0.326,
+            0.074,
+            0.016,
+            0.007,
+            0.001,
+            0,
+            0
+          ]
+        },
+        {
+          "clubId": "eng-queens-park-rangers",
+          "name": "QPR",
+          "fullName": "Queens Park Rangers",
+          "played": 24,
+          "position": 12,
+          "points": 34,
+          "goalDifference": 5,
+          "projectedPoints": 66.79392,
+          "projectedPosition": 11,
+          "meanPosition": 10.72614,
+          "titlePct": 0.143,
+          "automaticPct": 0.677,
+          "playoffsPct": 25.359,
+          "promotionPct": 3.355,
+          "relegationPct": 0.006,
+          "positionPct": [
+            0.143,
+            0.534,
+            1.184,
+            1.999,
+            3.3,
+            4.76,
+            6.31,
+            7.806,
+            9.536,
+            10.629,
+            11.332,
+            10.961,
+            9.609,
+            7.831,
+            5.942,
+            4.092,
+            2.48,
+            1.103,
+            0.309,
+            0.106,
+            0.028,
+            0.005,
+            0.001,
+            0
+          ]
+        },
+        {
+          "clubId": "eng-wrexham",
+          "name": "Wrexham",
+          "fullName": "Wrexham",
+          "played": 24,
+          "position": 11,
+          "points": 35,
+          "goalDifference": 2,
+          "projectedPoints": 66.05413,
+          "projectedPosition": 12,
+          "meanPosition": 11.2491,
+          "titlePct": 0.083,
+          "automaticPct": 0.413,
+          "playoffsPct": 20.406,
+          "promotionPct": 2.226,
+          "relegationPct": 0.01,
+          "positionPct": [
+            0.083,
+            0.33,
+            0.833,
+            1.463,
+            2.453,
+            3.636,
+            5.26,
+            6.761,
+            8.624,
+            10.173,
+            11.475,
+            11.746,
+            10.81,
+            9.281,
+            7.017,
+            5.048,
+            3.075,
+            1.378,
+            0.393,
+            0.123,
+            0.028,
+            0.008,
+            0.001,
+            0.001
+          ]
+        },
+        {
+          "clubId": "eng-cardiff-city",
+          "name": "Cardiff",
+          "fullName": "Cardiff City",
+          "played": 24,
+          "position": 15,
+          "points": 31,
+          "goalDifference": -1,
+          "projectedPoints": 61.50748,
+          "projectedPosition": 13,
+          "meanPosition": 13.63153,
+          "titlePct": 0.008,
+          "automaticPct": 0.069,
+          "playoffsPct": 6.8,
+          "promotionPct": 0.485,
+          "relegationPct": 0.174,
+          "positionPct": [
+            0.008,
+            0.061,
+            0.159,
+            0.354,
+            0.616,
+            1.092,
+            1.816,
+            2.763,
+            4.105,
+            5.575,
+            7.354,
+            9.611,
+            11.421,
+            12.294,
+            12.411,
+            11.315,
+            9.186,
+            5.853,
+            2.467,
+            0.976,
+            0.389,
+            0.122,
+            0.043,
+            0.009
+          ]
+        },
+        {
+          "clubId": "eng-bolton-wanderers",
+          "name": "Bolton",
+          "fullName": "Bolton Wanderers",
+          "played": 24,
+          "position": 13,
+          "points": 33,
+          "goalDifference": -6,
+          "projectedPoints": 61.26221,
+          "projectedPosition": 14,
+          "meanPosition": 13.94554,
+          "titlePct": 0.01,
+          "automaticPct": 0.055,
+          "playoffsPct": 5.772,
+          "promotionPct": 0.32,
+          "relegationPct": 0.227,
+          "positionPct": [
+            0.01,
+            0.045,
+            0.116,
+            0.27,
+            0.523,
+            0.922,
+            1.604,
+            2.337,
+            3.474,
+            5.008,
+            6.746,
+            8.675,
+            10.81,
+            12.335,
+            12.891,
+            12.346,
+            10.383,
+            6.705,
+            2.972,
+            1.174,
+            0.427,
+            0.163,
+            0.056,
+            0.008
+          ]
+        },
+        {
+          "clubId": "eng-blackburn-rovers",
+          "name": "Blackburn",
+          "fullName": "Blackburn Rovers",
+          "played": 24,
+          "position": 14,
+          "points": 32,
+          "goalDifference": -4,
+          "projectedPoints": 60.5595,
+          "projectedPosition": 15,
+          "meanPosition": 14.24536,
+          "titlePct": 0.004,
+          "automaticPct": 0.033,
+          "playoffsPct": 4.434,
+          "promotionPct": 0.271,
+          "relegationPct": 0.279,
+          "positionPct": [
+            0.004,
+            0.029,
+            0.053,
+            0.171,
+            0.392,
+            0.628,
+            1.185,
+            2.005,
+            2.958,
+            4.428,
+            6.083,
+            8.344,
+            10.472,
+            12.356,
+            13.371,
+            13.302,
+            11.427,
+            7.5,
+            3.161,
+            1.332,
+            0.52,
+            0.203,
+            0.06,
+            0.016
+          ]
+        },
+        {
+          "clubId": "eng-millwall",
+          "name": "Millwall",
+          "fullName": "Millwall",
+          "played": 24,
+          "position": 16,
+          "points": 30,
+          "goalDifference": -3,
+          "projectedPoints": 59.00505,
+          "projectedPosition": 16,
+          "meanPosition": 14.91329,
+          "titlePct": 0,
+          "automaticPct": 0.01,
+          "playoffsPct": 2.996,
+          "promotionPct": 0.146,
+          "relegationPct": 0.53,
+          "positionPct": [
+            0,
+            0.01,
+            0.057,
+            0.098,
+            0.249,
+            0.429,
+            0.826,
+            1.337,
+            1.974,
+            3.291,
+            4.76,
+            6.555,
+            9.021,
+            11.23,
+            13.241,
+            14.622,
+            14.083,
+            9.797,
+            4.707,
+            2.183,
+            1,
+            0.372,
+            0.133,
+            0.025
+          ]
+        },
+        {
+          "clubId": "eng-portsmouth",
+          "name": "Portsmouth",
+          "fullName": "Portsmouth",
+          "played": 24,
+          "position": 17,
+          "points": 30,
+          "goalDifference": -3,
+          "projectedPoints": 58.72299,
+          "projectedPosition": 17,
+          "meanPosition": 15.05609,
+          "titlePct": 0.001,
+          "automaticPct": 0.011,
+          "playoffsPct": 2.502,
+          "promotionPct": 0.163,
+          "relegationPct": 0.573,
+          "positionPct": [
+            0.001,
+            0.01,
+            0.031,
+            0.073,
+            0.198,
+            0.34,
+            0.659,
+            1.201,
+            1.914,
+            2.883,
+            4.42,
+            6.309,
+            8.677,
+            11.118,
+            13.481,
+            14.981,
+            14.427,
+            10.488,
+            4.986,
+            2.214,
+            1.016,
+            0.398,
+            0.145,
+            0.03
+          ]
+        },
+        {
+          "clubId": "eng-charlton-athletic",
+          "name": "Charlton",
+          "fullName": "Charlton Athletic",
+          "played": 24,
+          "position": 18,
+          "points": 28,
+          "goalDifference": -9,
+          "projectedPoints": 53.93265,
+          "projectedPosition": 18,
+          "meanPosition": 17.3044,
+          "titlePct": 0,
+          "automaticPct": 0.001,
+          "playoffsPct": 0.31,
+          "promotionPct": 0.016,
+          "relegationPct": 3.77,
+          "positionPct": [
+            0,
+            0.001,
+            0.001,
+            0.007,
+            0.013,
+            0.041,
+            0.089,
+            0.159,
+            0.334,
+            0.655,
+            1.148,
+            1.987,
+            3.267,
+            5.169,
+            7.632,
+            11.254,
+            16.269,
+            21.551,
+            13.939,
+            8.153,
+            4.561,
+            2.424,
+            1.013,
+            0.333
+          ]
+        },
+        {
+          "clubId": "eng-watford",
+          "name": "Watford",
+          "fullName": "Watford",
+          "played": 24,
+          "position": 19,
+          "points": 22,
+          "goalDifference": -16,
+          "projectedPoints": 45.23964,
+          "projectedPosition": 19,
+          "meanPosition": 20.73457,
+          "titlePct": 0,
+          "automaticPct": 0,
+          "playoffsPct": 0.002,
+          "promotionPct": 0,
+          "relegationPct": 39.143,
+          "positionPct": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0.001,
+            0.001,
+            0.006,
+            0.012,
+            0.032,
+            0.063,
+            0.16,
+            0.351,
+            0.748,
+            1.617,
+            3.547,
+            7.546,
+            14.003,
+            16.091,
+            16.679,
+            15.896,
+            13.829,
+            9.418
+          ]
+        },
+        {
+          "clubId": "eng-preston-north-end",
+          "name": "Preston",
+          "fullName": "Preston North End",
+          "played": 24,
+          "position": 24,
+          "points": 19,
+          "goalDifference": -10,
+          "projectedPoints": 44.92179,
+          "projectedPosition": 20,
+          "meanPosition": 20.66924,
+          "titlePct": 0,
+          "automaticPct": 0,
+          "playoffsPct": 0.008,
+          "promotionPct": 0,
+          "relegationPct": 38.123,
+          "positionPct": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0.001,
+            0.007,
+            0.001,
+            0.013,
+            0.03,
+            0.092,
+            0.202,
+            0.422,
+            0.888,
+            1.763,
+            3.793,
+            7.888,
+            14.277,
+            16.451,
+            16.049,
+            15.079,
+            13.345,
+            9.699
+          ]
+        },
+        {
+          "clubId": "eng-burnley",
+          "name": "Burnley",
+          "fullName": "Burnley",
+          "played": 24,
+          "position": 22,
+          "points": 20,
+          "goalDifference": -13,
+          "projectedPoints": 44.47974,
+          "projectedPosition": 21,
+          "meanPosition": 20.89391,
+          "titlePct": 0,
+          "automaticPct": 0,
+          "playoffsPct": 0.002,
+          "promotionPct": 0,
+          "relegationPct": 42.363,
+          "positionPct": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0.002,
+            0,
+            0.015,
+            0.029,
+            0.073,
+            0.154,
+            0.297,
+            0.672,
+            1.489,
+            3.178,
+            6.895,
+            12.823,
+            15.586,
+            16.424,
+            16.155,
+            14.833,
+            11.375
+          ]
+        },
+        {
+          "clubId": "eng-lincoln-city",
+          "name": "Lincoln",
+          "fullName": "Lincoln City",
+          "played": 24,
+          "position": 20,
+          "points": 22,
+          "goalDifference": -16,
+          "projectedPoints": 44.47919,
+          "projectedPosition": 22,
+          "meanPosition": 21.01218,
+          "titlePct": 0,
+          "automaticPct": 0,
+          "playoffsPct": 0.002,
+          "promotionPct": 0,
+          "relegationPct": 44.05,
+          "positionPct": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0.002,
+            0.002,
+            0.007,
+            0.016,
+            0.039,
+            0.097,
+            0.196,
+            0.552,
+            1.144,
+            2.665,
+            6.138,
+            12.076,
+            15.716,
+            17.3,
+            17.242,
+            15.688,
+            11.12
+          ]
+        },
+        {
+          "clubId": "eng-derby-county",
+          "name": "Derby",
+          "fullName": "Derby County",
+          "played": 24,
+          "position": 21,
+          "points": 21,
+          "goalDifference": -17,
+          "projectedPoints": 43.38868,
+          "projectedPosition": 23,
+          "meanPosition": 21.37858,
+          "titlePct": 0,
+          "automaticPct": 0,
+          "playoffsPct": 0,
+          "promotionPct": 0,
+          "relegationPct": 52.094,
+          "positionPct": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0.003,
+            0,
+            0.007,
+            0.031,
+            0.059,
+            0.157,
+            0.364,
+            0.832,
+            2.015,
+            4.711,
+            10.114,
+            13.593,
+            16.02,
+            17.62,
+            18.87,
+            15.604
+          ]
+        },
+        {
+          "clubId": "eng-bristol-city",
+          "name": "Bristol City",
+          "fullName": "Bristol City",
+          "played": 24,
+          "position": 23,
+          "points": 20,
+          "goalDifference": -24,
+          "projectedPoints": 39.57445,
+          "projectedPosition": 24,
+          "meanPosition": 22.64939,
+          "titlePct": 0,
+          "automaticPct": 0,
+          "playoffsPct": 0,
+          "promotionPct": 0,
+          "relegationPct": 78.656,
+          "positionPct": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0.001,
+            0,
+            0.007,
+            0.018,
+            0.056,
+            0.166,
+            0.422,
+            1.372,
+            3.507,
+            6.248,
+            9.547,
+            14.311,
+            21.983,
+            42.362
+          ]
+        }
+      ]
+    },
+    {
+      "schema": 1,
+      "kind": "recorded",
       "resultsVersion": "17aa913447502ca7308e8c4fd2ad5bddf063097fe96b04b24e14b0faa47ccb19",
       "deductionVersion": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
       "dataVersion": "06d343930a4e923db489582f6baa12384f542b79606ed4f202a6f047e96e5a90",
@@ -27802,6 +30842,2852 @@
             9.092,
             20.653,
             63.037
+          ]
+        }
+      ]
+    },
+    {
+      "schema": 1,
+      "kind": "recorded",
+      "resultsVersion": "924847fd6dbb0b760f1d5a647d6dc8eda2df8e141d0fcd7fc928b93b2538d3e9",
+      "deductionVersion": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "dataVersion": "772e9ec9e693727ae28a385e26794669b1edc60f6a676417ad38a5562fbe5f6a",
+      "series": "8ffb692f6e3274ebf3ad2348d7c7341f3a72b39786af027a8191bcceaf84a440",
+      "id": "42a191b6b3d8634bc54627fd748662989b1609f40dfc80bf40445b4820caa641",
+      "recordedAt": "2026-12-29T22:17:14.032Z",
+      "season": "2026-27",
+      "division": "eng-league-one",
+      "league": "League One",
+      "modelVersion": "v1.3",
+      "modelHash": "b718b0abf7b7ba2c7acb52c0bccf5a65527a65f5a475ccf70c6fc4b910a8878e",
+      "simulations": 100000,
+      "rng": "mulberry32-v1",
+      "seed": 1380535857,
+      "scenario": null,
+      "previousId": "84a42a0b948c870639a4fd6d33a351811cc53d6d20b495b56460ae23c1628b79",
+      "trigger": [
+        "results"
+      ],
+      "asOf": "2026-12-29",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/2026–27_EFL_League_One?oldid=1393927508",
+        "revision": 1393927508,
+        "checked": "2026-12-29T22:16:52.437Z"
+      },
+      "inputs": {
+        "games": [
+          [
+            "AFC Wimbledon",
+            "Barnsley",
+            2,
+            0
+          ],
+          [
+            "AFC Wimbledon",
+            "Blackpool",
+            1,
+            0
+          ],
+          [
+            "AFC Wimbledon",
+            "Doncaster",
+            1,
+            0
+          ],
+          [
+            "AFC Wimbledon",
+            "Luton",
+            1,
+            3
+          ],
+          [
+            "AFC Wimbledon",
+            "Mansfield",
+            0,
+            3
+          ],
+          [
+            "AFC Wimbledon",
+            "Milton Keynes Dons",
+            0,
+            0
+          ],
+          [
+            "AFC Wimbledon",
+            "Oxford",
+            0,
+            1
+          ],
+          [
+            "AFC Wimbledon",
+            "Reading",
+            0,
+            0
+          ],
+          [
+            "AFC Wimbledon",
+            "Wigan",
+            1,
+            0
+          ],
+          [
+            "AFC Wimbledon",
+            "Wycombe",
+            1,
+            1
+          ],
+          [
+            "Barnsley",
+            "Blackpool",
+            2,
+            1
+          ],
+          [
+            "Barnsley",
+            "Bromley",
+            0,
+            1
+          ],
+          [
+            "Barnsley",
+            "Burton",
+            4,
+            1
+          ],
+          [
+            "Barnsley",
+            "Cambridge",
+            1,
+            2
+          ],
+          [
+            "Barnsley",
+            "Huddersfield",
+            3,
+            4
+          ],
+          [
+            "Barnsley",
+            "Leicester",
+            1,
+            1
+          ],
+          [
+            "Barnsley",
+            "Milton Keynes Dons",
+            1,
+            1
+          ],
+          [
+            "Barnsley",
+            "Oxford",
+            1,
+            1
+          ],
+          [
+            "Barnsley",
+            "Sheffield Weds",
+            1,
+            2
+          ],
+          [
+            "Barnsley",
+            "Stevenage",
+            1,
+            5
+          ],
+          [
+            "Barnsley",
+            "Wycombe",
+            2,
+            2
+          ],
+          [
+            "Blackpool",
+            "Bradford",
+            0,
+            3
+          ],
+          [
+            "Blackpool",
+            "Bromley",
+            2,
+            2
+          ],
+          [
+            "Blackpool",
+            "Burton",
+            0,
+            1
+          ],
+          [
+            "Blackpool",
+            "Leicester",
+            1,
+            1
+          ],
+          [
+            "Blackpool",
+            "Luton",
+            0,
+            2
+          ],
+          [
+            "Blackpool",
+            "Mansfield",
+            1,
+            4
+          ],
+          [
+            "Blackpool",
+            "Milton Keynes Dons",
+            2,
+            0
+          ],
+          [
+            "Blackpool",
+            "Peterboro",
+            4,
+            0
+          ],
+          [
+            "Blackpool",
+            "Plymouth",
+            2,
+            4
+          ],
+          [
+            "Blackpool",
+            "Wigan",
+            1,
+            2
+          ],
+          [
+            "Blackpool",
+            "Wycombe",
+            1,
+            1
+          ],
+          [
+            "Bradford",
+            "AFC Wimbledon",
+            2,
+            1
+          ],
+          [
+            "Bradford",
+            "Barnsley",
+            3,
+            0
+          ],
+          [
+            "Bradford",
+            "Cambridge",
+            1,
+            2
+          ],
+          [
+            "Bradford",
+            "Doncaster",
+            2,
+            2
+          ],
+          [
+            "Bradford",
+            "Huddersfield",
+            0,
+            3
+          ],
+          [
+            "Bradford",
+            "Leyton Orient",
+            0,
+            0
+          ],
+          [
+            "Bradford",
+            "Mansfield",
+            1,
+            0
+          ],
+          [
+            "Bradford",
+            "Milton Keynes Dons",
+            1,
+            1
+          ],
+          [
+            "Bradford",
+            "Peterboro",
+            2,
+            0
+          ],
+          [
+            "Bradford",
+            "Stevenage",
+            2,
+            0
+          ],
+          [
+            "Bradford",
+            "Stockport",
+            0,
+            2
+          ],
+          [
+            "Bromley",
+            "AFC Wimbledon",
+            0,
+            2
+          ],
+          [
+            "Bromley",
+            "Bradford",
+            0,
+            1
+          ],
+          [
+            "Bromley",
+            "Burton",
+            0,
+            3
+          ],
+          [
+            "Bromley",
+            "Cambridge",
+            1,
+            1
+          ],
+          [
+            "Bromley",
+            "Huddersfield",
+            2,
+            1
+          ],
+          [
+            "Bromley",
+            "Leicester",
+            0,
+            4
+          ],
+          [
+            "Bromley",
+            "Leyton Orient",
+            0,
+            5
+          ],
+          [
+            "Bromley",
+            "Oxford",
+            2,
+            1
+          ],
+          [
+            "Bromley",
+            "Peterboro",
+            1,
+            1
+          ],
+          [
+            "Bromley",
+            "Wycombe",
+            1,
+            1
+          ],
+          [
+            "Burton",
+            "AFC Wimbledon",
+            4,
+            1
+          ],
+          [
+            "Burton",
+            "Bradford",
+            0,
+            0
+          ],
+          [
+            "Burton",
+            "Cambridge",
+            2,
+            2
+          ],
+          [
+            "Burton",
+            "Huddersfield",
+            1,
+            3
+          ],
+          [
+            "Burton",
+            "Leyton Orient",
+            2,
+            1
+          ],
+          [
+            "Burton",
+            "Luton",
+            1,
+            2
+          ],
+          [
+            "Burton",
+            "Mansfield",
+            2,
+            2
+          ],
+          [
+            "Burton",
+            "Reading",
+            2,
+            5
+          ],
+          [
+            "Burton",
+            "Sheffield Weds",
+            1,
+            1
+          ],
+          [
+            "Burton",
+            "Stevenage",
+            1,
+            1
+          ],
+          [
+            "Burton",
+            "Wigan",
+            1,
+            1
+          ],
+          [
+            "Cambridge",
+            "AFC Wimbledon",
+            1,
+            1
+          ],
+          [
+            "Cambridge",
+            "Blackpool",
+            1,
+            0
+          ],
+          [
+            "Cambridge",
+            "Doncaster",
+            1,
+            0
+          ],
+          [
+            "Cambridge",
+            "Huddersfield",
+            1,
+            2
+          ],
+          [
+            "Cambridge",
+            "Leicester",
+            3,
+            0
+          ],
+          [
+            "Cambridge",
+            "Plymouth",
+            2,
+            3
+          ],
+          [
+            "Cambridge",
+            "Reading",
+            2,
+            1
+          ],
+          [
+            "Cambridge",
+            "Stevenage",
+            1,
+            0
+          ],
+          [
+            "Cambridge",
+            "Stockport",
+            0,
+            3
+          ],
+          [
+            "Cambridge",
+            "Wigan",
+            3,
+            2
+          ],
+          [
+            "Cambridge",
+            "Wycombe",
+            2,
+            2
+          ],
+          [
+            "Doncaster",
+            "Barnsley",
+            0,
+            0
+          ],
+          [
+            "Doncaster",
+            "Bromley",
+            1,
+            1
+          ],
+          [
+            "Doncaster",
+            "Burton",
+            1,
+            0
+          ],
+          [
+            "Doncaster",
+            "Huddersfield",
+            2,
+            3
+          ],
+          [
+            "Doncaster",
+            "Notts County",
+            1,
+            1
+          ],
+          [
+            "Doncaster",
+            "Oxford",
+            1,
+            0
+          ],
+          [
+            "Doncaster",
+            "Plymouth",
+            2,
+            3
+          ],
+          [
+            "Doncaster",
+            "Sheffield Weds",
+            2,
+            0
+          ],
+          [
+            "Doncaster",
+            "Stockport",
+            0,
+            2
+          ],
+          [
+            "Doncaster",
+            "Wigan",
+            2,
+            0
+          ],
+          [
+            "Huddersfield",
+            "AFC Wimbledon",
+            3,
+            0
+          ],
+          [
+            "Huddersfield",
+            "Blackpool",
+            1,
+            1
+          ],
+          [
+            "Huddersfield",
+            "Leicester",
+            0,
+            1
+          ],
+          [
+            "Huddersfield",
+            "Leyton Orient",
+            1,
+            0
+          ],
+          [
+            "Huddersfield",
+            "Luton",
+            1,
+            1
+          ],
+          [
+            "Huddersfield",
+            "Notts County",
+            1,
+            1
+          ],
+          [
+            "Huddersfield",
+            "Oxford",
+            3,
+            1
+          ],
+          [
+            "Huddersfield",
+            "Peterboro",
+            4,
+            1
+          ],
+          [
+            "Huddersfield",
+            "Sheffield Weds",
+            2,
+            2
+          ],
+          [
+            "Huddersfield",
+            "Stevenage",
+            1,
+            0
+          ],
+          [
+            "Huddersfield",
+            "Wigan",
+            2,
+            1
+          ],
+          [
+            "Leicester",
+            "AFC Wimbledon",
+            4,
+            1
+          ],
+          [
+            "Leicester",
+            "Burton",
+            1,
+            2
+          ],
+          [
+            "Leicester",
+            "Doncaster",
+            2,
+            1
+          ],
+          [
+            "Leicester",
+            "Mansfield",
+            1,
+            0
+          ],
+          [
+            "Leicester",
+            "Oxford",
+            0,
+            4
+          ],
+          [
+            "Leicester",
+            "Peterboro",
+            1,
+            3
+          ],
+          [
+            "Leicester",
+            "Plymouth",
+            2,
+            0
+          ],
+          [
+            "Leicester",
+            "Sheffield Weds",
+            2,
+            0
+          ],
+          [
+            "Leicester",
+            "Stevenage",
+            2,
+            2
+          ],
+          [
+            "Leicester",
+            "Wigan",
+            3,
+            0
+          ],
+          [
+            "Leyton Orient",
+            "AFC Wimbledon",
+            4,
+            1
+          ],
+          [
+            "Leyton Orient",
+            "Barnsley",
+            1,
+            3
+          ],
+          [
+            "Leyton Orient",
+            "Blackpool",
+            2,
+            0
+          ],
+          [
+            "Leyton Orient",
+            "Cambridge",
+            3,
+            0
+          ],
+          [
+            "Leyton Orient",
+            "Leicester",
+            1,
+            1
+          ],
+          [
+            "Leyton Orient",
+            "Notts County",
+            0,
+            1
+          ],
+          [
+            "Leyton Orient",
+            "Peterboro",
+            2,
+            1
+          ],
+          [
+            "Leyton Orient",
+            "Plymouth",
+            0,
+            2
+          ],
+          [
+            "Leyton Orient",
+            "Sheffield Weds",
+            1,
+            2
+          ],
+          [
+            "Leyton Orient",
+            "Stevenage",
+            1,
+            0
+          ],
+          [
+            "Leyton Orient",
+            "Wycombe",
+            2,
+            3
+          ],
+          [
+            "Luton",
+            "Barnsley",
+            2,
+            1
+          ],
+          [
+            "Luton",
+            "Bradford",
+            0,
+            1
+          ],
+          [
+            "Luton",
+            "Bromley",
+            5,
+            0
+          ],
+          [
+            "Luton",
+            "Doncaster",
+            3,
+            1
+          ],
+          [
+            "Luton",
+            "Leicester",
+            2,
+            1
+          ],
+          [
+            "Luton",
+            "Leyton Orient",
+            1,
+            1
+          ],
+          [
+            "Luton",
+            "Notts County",
+            2,
+            2
+          ],
+          [
+            "Luton",
+            "Oxford",
+            2,
+            2
+          ],
+          [
+            "Luton",
+            "Stockport",
+            2,
+            0
+          ],
+          [
+            "Luton",
+            "Wigan",
+            1,
+            3
+          ],
+          [
+            "Mansfield",
+            "Barnsley",
+            1,
+            3
+          ],
+          [
+            "Mansfield",
+            "Bromley",
+            2,
+            1
+          ],
+          [
+            "Mansfield",
+            "Doncaster",
+            2,
+            1
+          ],
+          [
+            "Mansfield",
+            "Huddersfield",
+            0,
+            0
+          ],
+          [
+            "Mansfield",
+            "Leyton Orient",
+            1,
+            1
+          ],
+          [
+            "Mansfield",
+            "Luton",
+            5,
+            2
+          ],
+          [
+            "Mansfield",
+            "Milton Keynes Dons",
+            1,
+            1
+          ],
+          [
+            "Mansfield",
+            "Notts County",
+            0,
+            2
+          ],
+          [
+            "Mansfield",
+            "Oxford",
+            1,
+            1
+          ],
+          [
+            "Mansfield",
+            "Stockport",
+            0,
+            2
+          ],
+          [
+            "Mansfield",
+            "Wycombe",
+            0,
+            1
+          ],
+          [
+            "Milton Keynes Dons",
+            "Bromley",
+            4,
+            1
+          ],
+          [
+            "Milton Keynes Dons",
+            "Burton",
+            6,
+            2
+          ],
+          [
+            "Milton Keynes Dons",
+            "Cambridge",
+            4,
+            1
+          ],
+          [
+            "Milton Keynes Dons",
+            "Doncaster",
+            6,
+            1
+          ],
+          [
+            "Milton Keynes Dons",
+            "Huddersfield",
+            1,
+            1
+          ],
+          [
+            "Milton Keynes Dons",
+            "Leicester",
+            0,
+            0
+          ],
+          [
+            "Milton Keynes Dons",
+            "Leyton Orient",
+            3,
+            1
+          ],
+          [
+            "Milton Keynes Dons",
+            "Luton",
+            2,
+            1
+          ],
+          [
+            "Milton Keynes Dons",
+            "Notts County",
+            0,
+            0
+          ],
+          [
+            "Milton Keynes Dons",
+            "Peterboro",
+            1,
+            1
+          ],
+          [
+            "Milton Keynes Dons",
+            "Reading",
+            1,
+            5
+          ],
+          [
+            "Notts County",
+            "AFC Wimbledon",
+            1,
+            1
+          ],
+          [
+            "Notts County",
+            "Bradford",
+            0,
+            1
+          ],
+          [
+            "Notts County",
+            "Burton",
+            2,
+            1
+          ],
+          [
+            "Notts County",
+            "Cambridge",
+            2,
+            0
+          ],
+          [
+            "Notts County",
+            "Leicester",
+            1,
+            1
+          ],
+          [
+            "Notts County",
+            "Oxford",
+            1,
+            2
+          ],
+          [
+            "Notts County",
+            "Plymouth",
+            1,
+            0
+          ],
+          [
+            "Notts County",
+            "Sheffield Weds",
+            2,
+            0
+          ],
+          [
+            "Notts County",
+            "Stevenage",
+            0,
+            1
+          ],
+          [
+            "Notts County",
+            "Stockport",
+            1,
+            1
+          ],
+          [
+            "Oxford",
+            "Blackpool",
+            3,
+            1
+          ],
+          [
+            "Oxford",
+            "Bradford",
+            0,
+            0
+          ],
+          [
+            "Oxford",
+            "Burton",
+            3,
+            0
+          ],
+          [
+            "Oxford",
+            "Cambridge",
+            1,
+            1
+          ],
+          [
+            "Oxford",
+            "Milton Keynes Dons",
+            2,
+            2
+          ],
+          [
+            "Oxford",
+            "Plymouth",
+            0,
+            2
+          ],
+          [
+            "Oxford",
+            "Reading",
+            2,
+            0
+          ],
+          [
+            "Oxford",
+            "Sheffield Weds",
+            2,
+            1
+          ],
+          [
+            "Oxford",
+            "Stockport",
+            1,
+            0
+          ],
+          [
+            "Oxford",
+            "Wigan",
+            2,
+            1
+          ],
+          [
+            "Oxford",
+            "Wycombe",
+            4,
+            3
+          ],
+          [
+            "Peterboro",
+            "Barnsley",
+            0,
+            0
+          ],
+          [
+            "Peterboro",
+            "Burton",
+            2,
+            2
+          ],
+          [
+            "Peterboro",
+            "Cambridge",
+            1,
+            2
+          ],
+          [
+            "Peterboro",
+            "Doncaster",
+            0,
+            2
+          ],
+          [
+            "Peterboro",
+            "Luton",
+            0,
+            2
+          ],
+          [
+            "Peterboro",
+            "Mansfield",
+            2,
+            1
+          ],
+          [
+            "Peterboro",
+            "Notts County",
+            1,
+            4
+          ],
+          [
+            "Peterboro",
+            "Oxford",
+            1,
+            1
+          ],
+          [
+            "Peterboro",
+            "Sheffield Weds",
+            1,
+            2
+          ],
+          [
+            "Peterboro",
+            "Stevenage",
+            0,
+            0
+          ],
+          [
+            "Peterboro",
+            "Wycombe",
+            2,
+            1
+          ],
+          [
+            "Plymouth",
+            "AFC Wimbledon",
+            2,
+            1
+          ],
+          [
+            "Plymouth",
+            "Barnsley",
+            3,
+            0
+          ],
+          [
+            "Plymouth",
+            "Bradford",
+            2,
+            0
+          ],
+          [
+            "Plymouth",
+            "Bromley",
+            2,
+            2
+          ],
+          [
+            "Plymouth",
+            "Burton",
+            0,
+            1
+          ],
+          [
+            "Plymouth",
+            "Huddersfield",
+            0,
+            2
+          ],
+          [
+            "Plymouth",
+            "Mansfield",
+            2,
+            2
+          ],
+          [
+            "Plymouth",
+            "Milton Keynes Dons",
+            1,
+            2
+          ],
+          [
+            "Plymouth",
+            "Peterboro",
+            0,
+            2
+          ],
+          [
+            "Plymouth",
+            "Reading",
+            0,
+            0
+          ],
+          [
+            "Plymouth",
+            "Stockport",
+            1,
+            3
+          ],
+          [
+            "Reading",
+            "Barnsley",
+            2,
+            1
+          ],
+          [
+            "Reading",
+            "Blackpool",
+            3,
+            1
+          ],
+          [
+            "Reading",
+            "Bradford",
+            1,
+            1
+          ],
+          [
+            "Reading",
+            "Bromley",
+            0,
+            1
+          ],
+          [
+            "Reading",
+            "Doncaster",
+            1,
+            2
+          ],
+          [
+            "Reading",
+            "Leicester",
+            2,
+            1
+          ],
+          [
+            "Reading",
+            "Leyton Orient",
+            1,
+            0
+          ],
+          [
+            "Reading",
+            "Luton",
+            3,
+            4
+          ],
+          [
+            "Reading",
+            "Mansfield",
+            5,
+            0
+          ],
+          [
+            "Reading",
+            "Notts County",
+            2,
+            0
+          ],
+          [
+            "Reading",
+            "Peterboro",
+            1,
+            2
+          ],
+          [
+            "Sheffield Weds",
+            "AFC Wimbledon",
+            5,
+            0
+          ],
+          [
+            "Sheffield Weds",
+            "Blackpool",
+            1,
+            1
+          ],
+          [
+            "Sheffield Weds",
+            "Bradford",
+            0,
+            1
+          ],
+          [
+            "Sheffield Weds",
+            "Bromley",
+            7,
+            2
+          ],
+          [
+            "Sheffield Weds",
+            "Cambridge",
+            1,
+            1
+          ],
+          [
+            "Sheffield Weds",
+            "Luton",
+            1,
+            1
+          ],
+          [
+            "Sheffield Weds",
+            "Mansfield",
+            5,
+            0
+          ],
+          [
+            "Sheffield Weds",
+            "Plymouth",
+            3,
+            0
+          ],
+          [
+            "Sheffield Weds",
+            "Reading",
+            1,
+            4
+          ],
+          [
+            "Sheffield Weds",
+            "Stockport",
+            0,
+            0
+          ],
+          [
+            "Sheffield Weds",
+            "Wigan",
+            0,
+            0
+          ],
+          [
+            "Stevenage",
+            "Blackpool",
+            0,
+            0
+          ],
+          [
+            "Stevenage",
+            "Doncaster",
+            2,
+            2
+          ],
+          [
+            "Stevenage",
+            "Luton",
+            2,
+            1
+          ],
+          [
+            "Stevenage",
+            "Milton Keynes Dons",
+            0,
+            1
+          ],
+          [
+            "Stevenage",
+            "Oxford",
+            1,
+            2
+          ],
+          [
+            "Stevenage",
+            "Plymouth",
+            3,
+            0
+          ],
+          [
+            "Stevenage",
+            "Reading",
+            0,
+            3
+          ],
+          [
+            "Stevenage",
+            "Sheffield Weds",
+            0,
+            0
+          ],
+          [
+            "Stevenage",
+            "Stockport",
+            1,
+            1
+          ],
+          [
+            "Stevenage",
+            "Wigan",
+            1,
+            0
+          ],
+          [
+            "Stockport",
+            "AFC Wimbledon",
+            2,
+            1
+          ],
+          [
+            "Stockport",
+            "Barnsley",
+            3,
+            1
+          ],
+          [
+            "Stockport",
+            "Blackpool",
+            1,
+            2
+          ],
+          [
+            "Stockport",
+            "Bromley",
+            1,
+            0
+          ],
+          [
+            "Stockport",
+            "Huddersfield",
+            1,
+            1
+          ],
+          [
+            "Stockport",
+            "Leicester",
+            3,
+            4
+          ],
+          [
+            "Stockport",
+            "Leyton Orient",
+            1,
+            2
+          ],
+          [
+            "Stockport",
+            "Milton Keynes Dons",
+            2,
+            0
+          ],
+          [
+            "Stockport",
+            "Peterboro",
+            1,
+            0
+          ],
+          [
+            "Stockport",
+            "Reading",
+            3,
+            1
+          ],
+          [
+            "Stockport",
+            "Wycombe",
+            5,
+            1
+          ],
+          [
+            "Wigan",
+            "Barnsley",
+            2,
+            1
+          ],
+          [
+            "Wigan",
+            "Bromley",
+            3,
+            2
+          ],
+          [
+            "Wigan",
+            "Leyton Orient",
+            0,
+            2
+          ],
+          [
+            "Wigan",
+            "Mansfield",
+            0,
+            0
+          ],
+          [
+            "Wigan",
+            "Milton Keynes Dons",
+            3,
+            1
+          ],
+          [
+            "Wigan",
+            "Notts County",
+            1,
+            1
+          ],
+          [
+            "Wigan",
+            "Peterboro",
+            1,
+            1
+          ],
+          [
+            "Wigan",
+            "Plymouth",
+            1,
+            1
+          ],
+          [
+            "Wigan",
+            "Reading",
+            1,
+            0
+          ],
+          [
+            "Wigan",
+            "Stockport",
+            0,
+            4
+          ],
+          [
+            "Wigan",
+            "Wycombe",
+            0,
+            1
+          ],
+          [
+            "Wycombe",
+            "Bradford",
+            2,
+            2
+          ],
+          [
+            "Wycombe",
+            "Burton",
+            2,
+            0
+          ],
+          [
+            "Wycombe",
+            "Doncaster",
+            0,
+            1
+          ],
+          [
+            "Wycombe",
+            "Luton",
+            1,
+            4
+          ],
+          [
+            "Wycombe",
+            "Milton Keynes Dons",
+            3,
+            3
+          ],
+          [
+            "Wycombe",
+            "Notts County",
+            2,
+            0
+          ],
+          [
+            "Wycombe",
+            "Plymouth",
+            1,
+            1
+          ],
+          [
+            "Wycombe",
+            "Reading",
+            2,
+            2
+          ],
+          [
+            "Wycombe",
+            "Sheffield Weds",
+            1,
+            2
+          ],
+          [
+            "Wycombe",
+            "Stevenage",
+            4,
+            0
+          ]
+        ],
+        "table": [
+          [
+            "Stockport",
+            22,
+            13,
+            4,
+            5,
+            41,
+            19,
+            43
+          ],
+          [
+            "Huddersfield",
+            21,
+            12,
+            7,
+            2,
+            39,
+            20,
+            43
+          ],
+          [
+            "Oxford",
+            22,
+            11,
+            7,
+            4,
+            36,
+            24,
+            40
+          ],
+          [
+            "Luton",
+            21,
+            11,
+            5,
+            5,
+            43,
+            29,
+            38
+          ],
+          [
+            "Bradford",
+            21,
+            10,
+            7,
+            4,
+            24,
+            16,
+            37
+          ],
+          [
+            "Reading",
+            22,
+            10,
+            4,
+            8,
+            42,
+            27,
+            34
+          ],
+          [
+            "Milton Keynes Dons",
+            22,
+            8,
+            10,
+            4,
+            40,
+            30,
+            34
+          ],
+          [
+            "Leicester",
+            21,
+            9,
+            6,
+            6,
+            33,
+            27,
+            33
+          ],
+          [
+            "Cambridge",
+            21,
+            9,
+            6,
+            6,
+            29,
+            31,
+            33
+          ],
+          [
+            "Sheffield Weds",
+            22,
+            8,
+            8,
+            6,
+            36,
+            25,
+            32
+          ],
+          [
+            "Notts County",
+            20,
+            7,
+            8,
+            5,
+            23,
+            18,
+            29
+          ],
+          [
+            "Plymouth",
+            22,
+            8,
+            5,
+            9,
+            29,
+            32,
+            29
+          ],
+          [
+            "Leyton Orient",
+            21,
+            8,
+            4,
+            9,
+            30,
+            24,
+            28
+          ],
+          [
+            "Wycombe",
+            21,
+            6,
+            9,
+            6,
+            35,
+            35,
+            27
+          ],
+          [
+            "Doncaster",
+            21,
+            7,
+            5,
+            9,
+            25,
+            30,
+            26
+          ],
+          [
+            "Burton",
+            22,
+            6,
+            7,
+            9,
+            30,
+            40,
+            25
+          ],
+          [
+            "Wigan",
+            22,
+            6,
+            6,
+            10,
+            22,
+            31,
+            24
+          ],
+          [
+            "Stevenage",
+            20,
+            5,
+            7,
+            8,
+            19,
+            23,
+            22
+          ],
+          [
+            "Mansfield",
+            21,
+            5,
+            7,
+            9,
+            25,
+            34,
+            22
+          ],
+          [
+            "Peterboro",
+            22,
+            5,
+            7,
+            10,
+            22,
+            35,
+            22
+          ],
+          [
+            "AFC Wimbledon",
+            21,
+            5,
+            5,
+            11,
+            17,
+            36,
+            20
+          ],
+          [
+            "Barnsley",
+            22,
+            4,
+            6,
+            12,
+            27,
+            40,
+            18
+          ],
+          [
+            "Bromley",
+            21,
+            4,
+            6,
+            11,
+            20,
+            47,
+            18
+          ],
+          [
+            "Blackpool",
+            21,
+            3,
+            6,
+            12,
+            21,
+            35,
+            15
+          ]
+        ],
+        "notes": {}
+      },
+      "clubs": [
+        {
+          "clubId": "eng-stockport-county",
+          "name": "Stockport",
+          "fullName": "Stockport County",
+          "played": 22,
+          "position": 1,
+          "points": 43,
+          "goalDifference": 22,
+          "projectedPoints": 88.30802,
+          "projectedPosition": 1,
+          "meanPosition": 2.0894,
+          "titlePct": 43.298,
+          "automaticPct": 72.964,
+          "playoffsPct": 25.525,
+          "promotionPct": 82.375,
+          "relegationPct": 0,
+          "positionPct": [
+            43.298,
+            29.666,
+            14.056,
+            6.551,
+            3.331,
+            1.587,
+            0.81,
+            0.391,
+            0.189,
+            0.083,
+            0.027,
+            0.009,
+            0.001,
+            0.001,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "clubId": "eng-huddersfield-town",
+          "name": "Huddersfield",
+          "fullName": "Huddersfield Town",
+          "played": 21,
+          "position": 2,
+          "points": 43,
+          "goalDifference": 19,
+          "projectedPoints": 88.1935,
+          "projectedPosition": 2,
+          "meanPosition": 2.192,
+          "titlePct": 40.248,
+          "automaticPct": 70.596,
+          "playoffsPct": 27.425,
+          "promotionPct": 79.954,
+          "relegationPct": 0,
+          "positionPct": [
+            40.248,
+            30.348,
+            14.651,
+            7.136,
+            3.615,
+            2.023,
+            1,
+            0.563,
+            0.233,
+            0.101,
+            0.057,
+            0.017,
+            0.008,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "clubId": "eng-luton-town",
+          "name": "Luton",
+          "fullName": "Luton Town",
+          "played": 21,
+          "position": 4,
+          "points": 38,
+          "goalDifference": 14,
+          "projectedPoints": 80.69302,
+          "projectedPosition": 3,
+          "meanPosition": 4.30329,
+          "titlePct": 7.592,
+          "automaticPct": 22.704,
+          "playoffsPct": 60.704,
+          "promotionPct": 38.388,
+          "relegationPct": 0,
+          "positionPct": [
+            7.592,
+            15.112,
+            21.175,
+            17.544,
+            12.726,
+            9.259,
+            6.216,
+            4.148,
+            2.688,
+            1.677,
+            0.973,
+            0.511,
+            0.243,
+            0.082,
+            0.041,
+            0.009,
+            0.003,
+            0.001,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "clubId": "eng-oxford-united",
+          "name": "Oxford",
+          "fullName": "Oxford United",
+          "played": 22,
+          "position": 3,
+          "points": 40,
+          "goalDifference": 12,
+          "projectedPoints": 79.38852,
+          "projectedPosition": 4,
+          "meanPosition": 4.836,
+          "titlePct": 4.689,
+          "automaticPct": 15.622,
+          "playoffsPct": 61.897,
+          "promotionPct": 31.251,
+          "relegationPct": 0,
+          "positionPct": [
+            4.689,
+            10.933,
+            17.966,
+            18.078,
+            14.751,
+            11.102,
+            8.072,
+            5.604,
+            3.71,
+            2.394,
+            1.432,
+            0.743,
+            0.314,
+            0.151,
+            0.045,
+            0.01,
+            0.005,
+            0.001,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "clubId": "eng-bradford-city",
+          "name": "Bradford",
+          "fullName": "Bradford City",
+          "played": 21,
+          "position": 5,
+          "points": 37,
+          "goalDifference": 8,
+          "projectedPoints": 76.1808,
+          "projectedPosition": 5,
+          "meanPosition": 6.19877,
+          "titlePct": 1.663,
+          "automaticPct": 6.664,
+          "playoffsPct": 51.779,
+          "promotionPct": 18.899,
+          "relegationPct": 0,
+          "positionPct": [
+            1.663,
+            5.001,
+            9.918,
+            13.659,
+            14.668,
+            13.534,
+            11.749,
+            9.506,
+            7.322,
+            5.254,
+            3.579,
+            2.139,
+            1.12,
+            0.547,
+            0.213,
+            0.089,
+            0.03,
+            0.007,
+            0.001,
+            0.001,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "clubId": "eng-reading",
+          "name": "Reading",
+          "fullName": "Reading",
+          "played": 22,
+          "position": 6,
+          "points": 34,
+          "goalDifference": 15,
+          "projectedPoints": 74.64034,
+          "projectedPosition": 6,
+          "meanPosition": 6.5972,
+          "titlePct": 1.336,
+          "automaticPct": 5.28,
+          "playoffsPct": 47.549,
+          "promotionPct": 18.042,
+          "relegationPct": 0,
+          "positionPct": [
+            1.336,
+            3.944,
+            8.318,
+            11.81,
+            13.665,
+            13.756,
+            12.265,
+            10.401,
+            8.234,
+            6.209,
+            4.191,
+            2.751,
+            1.653,
+            0.812,
+            0.402,
+            0.159,
+            0.066,
+            0.019,
+            0.006,
+            0.003,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "clubId": "eng-milton-keynes-dons",
+          "name": "Milton Keynes Dons",
+          "fullName": "Milton Keynes Dons",
+          "played": 22,
+          "position": 7,
+          "points": 34,
+          "goalDifference": 10,
+          "projectedPoints": 72.08763,
+          "projectedPosition": 7,
+          "meanPosition": 7.86315,
+          "titlePct": 0.398,
+          "automaticPct": 2.155,
+          "playoffsPct": 32.816,
+          "promotionPct": 9.113,
+          "relegationPct": 0.002,
+          "positionPct": [
+            0.398,
+            1.757,
+            4.348,
+            7.342,
+            9.73,
+            11.396,
+            12.482,
+            12.004,
+            11.308,
+            9.555,
+            7.4,
+            5.296,
+            3.418,
+            1.862,
+            0.93,
+            0.456,
+            0.221,
+            0.072,
+            0.018,
+            0.005,
+            0.002,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "clubId": "eng-sheffield-wednesday",
+          "name": "Sheffield Weds",
+          "fullName": "Sheffield Wednesday",
+          "played": 22,
+          "position": 10,
+          "points": 32,
+          "goalDifference": 11,
+          "projectedPoints": 70.92489,
+          "projectedPosition": 8,
+          "meanPosition": 8.34963,
+          "titlePct": 0.295,
+          "automaticPct": 1.408,
+          "playoffsPct": 27.701,
+          "promotionPct": 7.781,
+          "relegationPct": 0.004,
+          "positionPct": [
+            0.295,
+            1.113,
+            3.286,
+            5.752,
+            8.356,
+            10.307,
+            11.777,
+            12.277,
+            11.826,
+            10.827,
+            8.556,
+            6.336,
+            4.227,
+            2.49,
+            1.37,
+            0.682,
+            0.327,
+            0.136,
+            0.038,
+            0.018,
+            0.003,
+            0.001,
+            0,
+            0
+          ]
+        },
+        {
+          "clubId": "eng-leicester-city",
+          "name": "Leicester",
+          "fullName": "Leicester City",
+          "played": 21,
+          "position": 8,
+          "points": 33,
+          "goalDifference": 6,
+          "projectedPoints": 70.86398,
+          "projectedPosition": 9,
+          "meanPosition": 8.5635,
+          "titlePct": 0.273,
+          "automaticPct": 1.481,
+          "playoffsPct": 25.688,
+          "promotionPct": 6.252,
+          "relegationPct": 0.006,
+          "positionPct": [
+            0.273,
+            1.208,
+            3.052,
+            5.324,
+            7.673,
+            9.639,
+            11.234,
+            11.814,
+            11.808,
+            10.765,
+            9.242,
+            7.134,
+            4.744,
+            2.9,
+            1.661,
+            0.883,
+            0.387,
+            0.175,
+            0.062,
+            0.016,
+            0.006,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "clubId": "eng-notts-county",
+          "name": "Notts County",
+          "fullName": "Notts County",
+          "played": 20,
+          "position": 11,
+          "points": 29,
+          "goalDifference": 5,
+          "projectedPoints": 69.04228,
+          "projectedPosition": 10,
+          "meanPosition": 9.39786,
+          "titlePct": 0.137,
+          "automaticPct": 0.681,
+          "playoffsPct": 18.231,
+          "promotionPct": 4.3,
+          "relegationPct": 0.022,
+          "positionPct": [
+            0.137,
+            0.544,
+            1.793,
+            3.559,
+            5.393,
+            7.486,
+            9.162,
+            11.056,
+            12.095,
+            12.109,
+            11.192,
+            9.273,
+            6.643,
+            4.289,
+            2.588,
+            1.488,
+            0.664,
+            0.311,
+            0.157,
+            0.039,
+            0.016,
+            0.006,
+            0,
+            0
+          ]
+        },
+        {
+          "clubId": "eng-cambridge-united",
+          "name": "Cambridge",
+          "fullName": "Cambridge United",
+          "played": 21,
+          "position": 9,
+          "points": 33,
+          "goalDifference": -2,
+          "projectedPoints": 66.06783,
+          "projectedPosition": 11,
+          "meanPosition": 11.06677,
+          "titlePct": 0.044,
+          "automaticPct": 0.219,
+          "playoffsPct": 8.13,
+          "promotionPct": 1.264,
+          "relegationPct": 0.11,
+          "positionPct": [
+            0.044,
+            0.175,
+            0.633,
+            1.364,
+            2.466,
+            3.667,
+            5.305,
+            7.446,
+            9.364,
+            11.268,
+            12.562,
+            12.556,
+            10.949,
+            8.493,
+            5.88,
+            3.704,
+            2.184,
+            1.084,
+            0.529,
+            0.217,
+            0.081,
+            0.02,
+            0.008,
+            0.001
+          ]
+        },
+        {
+          "clubId": "eng-leyton-orient",
+          "name": "Leyton Orient",
+          "fullName": "Leyton Orient",
+          "played": 21,
+          "position": 13,
+          "points": 28,
+          "goalDifference": 6,
+          "projectedPoints": 65.64787,
+          "projectedPosition": 12,
+          "meanPosition": 10.97393,
+          "titlePct": 0.022,
+          "automaticPct": 0.191,
+          "playoffsPct": 8.494,
+          "promotionPct": 1.798,
+          "relegationPct": 0.128,
+          "positionPct": [
+            0.022,
+            0.169,
+            0.637,
+            1.418,
+            2.471,
+            3.968,
+            5.754,
+            7.651,
+            9.556,
+            11.432,
+            12.77,
+            12.392,
+            10.537,
+            8.064,
+            5.551,
+            3.564,
+            2.038,
+            1.134,
+            0.528,
+            0.216,
+            0.099,
+            0.02,
+            0.008,
+            0.001
+          ]
+        },
+        {
+          "clubId": "eng-wycombe-wanderers",
+          "name": "Wycombe",
+          "fullName": "Wycombe Wanderers",
+          "played": 21,
+          "position": 14,
+          "points": 27,
+          "goalDifference": 0,
+          "projectedPoints": 61.1962,
+          "projectedPosition": 13,
+          "meanPosition": 13.25437,
+          "titlePct": 0.003,
+          "automaticPct": 0.025,
+          "playoffsPct": 2.064,
+          "promotionPct": 0.307,
+          "relegationPct": 0.841,
+          "positionPct": [
+            0.003,
+            0.022,
+            0.094,
+            0.267,
+            0.582,
+            1.121,
+            1.851,
+            3.03,
+            4.532,
+            6.572,
+            9.046,
+            11.57,
+            13.573,
+            13.345,
+            11.369,
+            8.678,
+            6.114,
+            3.88,
+            2.342,
+            1.168,
+            0.548,
+            0.204,
+            0.077,
+            0.012
+          ]
+        },
+        {
+          "clubId": "eng-plymouth-argyle",
+          "name": "Plymouth",
+          "fullName": "Plymouth Argyle",
+          "played": 22,
+          "position": 12,
+          "points": 29,
+          "goalDifference": -3,
+          "projectedPoints": 60.13216,
+          "projectedPosition": 14,
+          "meanPosition": 13.8616,
+          "titlePct": 0.001,
+          "automaticPct": 0.008,
+          "playoffsPct": 1.229,
+          "promotionPct": 0.197,
+          "relegationPct": 1.19,
+          "positionPct": [
+            0.001,
+            0.007,
+            0.05,
+            0.127,
+            0.37,
+            0.682,
+            1.25,
+            2.098,
+            3.35,
+            5.064,
+            7.561,
+            10.37,
+            13.042,
+            13.987,
+            12.928,
+            10.461,
+            7.482,
+            5.113,
+            3.109,
+            1.758,
+            0.802,
+            0.286,
+            0.091,
+            0.011
+          ]
+        },
+        {
+          "clubId": "eng-doncaster-rovers",
+          "name": "Doncaster",
+          "fullName": "Doncaster Rovers",
+          "played": 21,
+          "position": 15,
+          "points": 26,
+          "goalDifference": -5,
+          "projectedPoints": 57.70085,
+          "projectedPosition": 15,
+          "meanPosition": 15.02765,
+          "titlePct": 0.001,
+          "automaticPct": 0.002,
+          "playoffsPct": 0.481,
+          "promotionPct": 0.053,
+          "relegationPct": 3.197,
+          "positionPct": [
+            0.001,
+            0.001,
+            0.014,
+            0.045,
+            0.138,
+            0.284,
+            0.625,
+            1.055,
+            1.897,
+            3.036,
+            4.802,
+            7.175,
+            10.114,
+            12.652,
+            13.784,
+            13.154,
+            10.832,
+            8.121,
+            5.522,
+            3.551,
+            1.899,
+            0.918,
+            0.313,
+            0.067
+          ]
+        },
+        {
+          "clubId": "eng-stevenage",
+          "name": "Stevenage",
+          "fullName": "Stevenage",
+          "played": 20,
+          "position": 18,
+          "points": 22,
+          "goalDifference": -4,
+          "projectedPoints": 55.78109,
+          "projectedPosition": 16,
+          "meanPosition": 15.82612,
+          "titlePct": 0,
+          "automaticPct": 0,
+          "playoffsPct": 0.223,
+          "promotionPct": 0.023,
+          "relegationPct": 5.779,
+          "positionPct": [
+            0,
+            0,
+            0.007,
+            0.018,
+            0.053,
+            0.145,
+            0.308,
+            0.597,
+            1.13,
+            2.021,
+            3.271,
+            5.489,
+            7.887,
+            10.921,
+            13.108,
+            13.687,
+            12.378,
+            10.261,
+            7.842,
+            5.098,
+            3.129,
+            1.76,
+            0.685,
+            0.205
+          ]
+        },
+        {
+          "clubId": "eng-burton-albion",
+          "name": "Burton",
+          "fullName": "Burton Albion",
+          "played": 22,
+          "position": 16,
+          "points": 25,
+          "goalDifference": -10,
+          "projectedPoints": 52.66762,
+          "projectedPosition": 17,
+          "meanPosition": 17.44064,
+          "titlePct": 0,
+          "automaticPct": 0,
+          "playoffsPct": 0.025,
+          "promotionPct": 0.002,
+          "relegationPct": 13.769,
+          "positionPct": [
+            0,
+            0,
+            0,
+            0.003,
+            0.002,
+            0.02,
+            0.055,
+            0.173,
+            0.294,
+            0.639,
+            1.26,
+            2.276,
+            3.928,
+            6.173,
+            8.911,
+            11.649,
+            13.578,
+            14.008,
+            12.981,
+            10.281,
+            6.993,
+            4.152,
+            1.992,
+            0.632
+          ]
+        },
+        {
+          "clubId": "eng-wigan-athletic",
+          "name": "Wigan",
+          "fullName": "Wigan Athletic",
+          "played": 22,
+          "position": 17,
+          "points": 24,
+          "goalDifference": -9,
+          "projectedPoints": 51.54045,
+          "projectedPosition": 18,
+          "meanPosition": 17.89181,
+          "titlePct": 0,
+          "automaticPct": 0,
+          "playoffsPct": 0.014,
+          "promotionPct": 0,
+          "relegationPct": 17.214,
+          "positionPct": [
+            0,
+            0,
+            0.002,
+            0.001,
+            0.004,
+            0.007,
+            0.046,
+            0.091,
+            0.199,
+            0.408,
+            0.867,
+            1.565,
+            2.908,
+            5.017,
+            7.49,
+            10.502,
+            13.131,
+            14.498,
+            14.135,
+            11.915,
+            8.511,
+            5.304,
+            2.604,
+            0.795
+          ]
+        },
+        {
+          "clubId": "eng-mansfield-town",
+          "name": "Mansfield",
+          "fullName": "Mansfield Town",
+          "played": 21,
+          "position": 19,
+          "points": 22,
+          "goalDifference": -9,
+          "projectedPoints": 51.25141,
+          "projectedPosition": 19,
+          "meanPosition": 17.99956,
+          "titlePct": 0,
+          "automaticPct": 0,
+          "playoffsPct": 0.023,
+          "promotionPct": 0.001,
+          "relegationPct": 19.298,
+          "positionPct": [
+            0,
+            0,
+            0,
+            0.002,
+            0.006,
+            0.015,
+            0.033,
+            0.078,
+            0.212,
+            0.457,
+            0.897,
+            1.647,
+            3.095,
+            4.834,
+            7.229,
+            9.834,
+            12.505,
+            13.802,
+            13.937,
+            12.119,
+            9.094,
+            5.851,
+            3.198,
+            1.155
+          ]
+        },
+        {
+          "clubId": "eng-peterborough-united",
+          "name": "Peterboro",
+          "fullName": "Peterborough United",
+          "played": 22,
+          "position": 20,
+          "points": 22,
+          "goalDifference": -13,
+          "projectedPoints": 48.17632,
+          "projectedPosition": 20,
+          "meanPosition": 19.3996,
+          "titlePct": 0,
+          "automaticPct": 0,
+          "playoffsPct": 0.002,
+          "promotionPct": 0,
+          "relegationPct": 36.32,
+          "positionPct": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0.002,
+            0.005,
+            0.015,
+            0.046,
+            0.098,
+            0.227,
+            0.514,
+            0.999,
+            2.074,
+            3.665,
+            5.712,
+            8.586,
+            11.628,
+            14.144,
+            15.965,
+            14.587,
+            11.339,
+            7.199,
+            3.195
+          ]
+        },
+        {
+          "clubId": "eng-barnsley",
+          "name": "Barnsley",
+          "fullName": "Barnsley",
+          "played": 22,
+          "position": 22,
+          "points": 18,
+          "goalDifference": -13,
+          "projectedPoints": 44.24443,
+          "projectedPosition": 21,
+          "meanPosition": 20.84649,
+          "titlePct": 0,
+          "automaticPct": 0,
+          "playoffsPct": 0,
+          "promotionPct": 0,
+          "relegationPct": 61.777,
+          "positionPct": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0.001,
+            0.001,
+            0.006,
+            0.02,
+            0.05,
+            0.122,
+            0.324,
+            0.633,
+            1.326,
+            2.383,
+            4.115,
+            6.511,
+            9.328,
+            13.403,
+            17.095,
+            18.223,
+            16.088,
+            10.371
+          ]
+        },
+        {
+          "clubId": "eng-afc-wimbledon",
+          "name": "AFC Wimbledon",
+          "fullName": "AFC Wimbledon",
+          "played": 21,
+          "position": 21,
+          "points": 20,
+          "goalDifference": -19,
+          "projectedPoints": 43.54751,
+          "projectedPosition": 22,
+          "meanPosition": 21.2557,
+          "titlePct": 0,
+          "automaticPct": 0,
+          "playoffsPct": 0,
+          "promotionPct": 0,
+          "relegationPct": 69.283,
+          "positionPct": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0.001,
+            0.009,
+            0.03,
+            0.081,
+            0.176,
+            0.406,
+            0.904,
+            1.645,
+            3.034,
+            4.962,
+            7.832,
+            11.637,
+            16.413,
+            19.979,
+            19.72,
+            13.171
+          ]
+        },
+        {
+          "clubId": "eng-blackpool",
+          "name": "Blackpool",
+          "fullName": "Blackpool",
+          "played": 21,
+          "position": 24,
+          "points": 15,
+          "goalDifference": -14,
+          "projectedPoints": 40.96868,
+          "projectedPosition": 23,
+          "meanPosition": 21.92135,
+          "titlePct": 0,
+          "automaticPct": 0,
+          "playoffsPct": 0,
+          "promotionPct": 0,
+          "relegationPct": 79.49,
+          "positionPct": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0.001,
+            0,
+            0.002,
+            0.005,
+            0.029,
+            0.086,
+            0.231,
+            0.496,
+            0.969,
+            1.778,
+            3.205,
+            5.262,
+            8.446,
+            13.039,
+            18.477,
+            24.095,
+            23.879
+          ]
+        },
+        {
+          "clubId": "eng-bromley",
+          "name": "Bromley",
+          "fullName": "Bromley",
+          "played": 21,
+          "position": 23,
+          "points": 18,
+          "goalDifference": -27,
+          "projectedPoints": 38.37659,
+          "projectedPosition": 24,
+          "meanPosition": 22.84361,
+          "titlePct": 0,
+          "automaticPct": 0,
+          "playoffsPct": 0,
+          "promotionPct": 0,
+          "relegationPct": 91.57,
+          "positionPct": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0.003,
+            0.005,
+            0.011,
+            0.036,
+            0.109,
+            0.282,
+            0.542,
+            1.071,
+            2.227,
+            4.144,
+            7.683,
+            13.46,
+            23.922,
+            46.505
           ]
         }
       ]
@@ -41420,6 +47306,2888 @@
             13.786,
             17.558,
             25.509
+          ]
+        }
+      ]
+    },
+    {
+      "schema": 1,
+      "kind": "recorded",
+      "resultsVersion": "21634d8f3586db8e42e72ac53730ccde2101e7c2c7ff8519380f7c34355ae63b",
+      "deductionVersion": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "dataVersion": "08e2293f3b89c69fcbc55ab4ac6e5c6c521659129f501471d54c1c6da6a198a4",
+      "series": "8f478179ef79fa9fe09b9c77d71d0742aa900d90b49a867324509ef2d225188e",
+      "id": "76033078be253f7c3a8ff17cec7f1438ffa22589c838e71eaa414f18e85d7a1e",
+      "recordedAt": "2026-12-29T22:17:17.607Z",
+      "season": "2026-27",
+      "division": "eng-league-two",
+      "league": "League Two",
+      "modelVersion": "v1.3",
+      "modelHash": "b718b0abf7b7ba2c7acb52c0bccf5a65527a65f5a475ccf70c6fc4b910a8878e",
+      "simulations": 100000,
+      "rng": "mulberry32-v1",
+      "seed": 1380535857,
+      "scenario": null,
+      "previousId": "b32bb4b6681e80236eadd52859774a8cfca62ed3518137601b9fc1ef2a43107c",
+      "trigger": [
+        "results"
+      ],
+      "asOf": "2026-12-29",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/2026–27_EFL_League_Two?oldid=1393925548",
+        "revision": 1393925548,
+        "checked": "2026-12-29T22:17:01.170Z"
+      },
+      "inputs": {
+        "games": [
+          [
+            "Accrington",
+            "Cheltenham",
+            2,
+            0
+          ],
+          [
+            "Accrington",
+            "Chesterfield",
+            3,
+            1
+          ],
+          [
+            "Accrington",
+            "Colchester",
+            2,
+            2
+          ],
+          [
+            "Accrington",
+            "Crawley Town",
+            3,
+            2
+          ],
+          [
+            "Accrington",
+            "Crewe",
+            0,
+            2
+          ],
+          [
+            "Accrington",
+            "Gillingham",
+            3,
+            1
+          ],
+          [
+            "Accrington",
+            "Grimsby",
+            2,
+            2
+          ],
+          [
+            "Accrington",
+            "Newport County",
+            0,
+            0
+          ],
+          [
+            "Accrington",
+            "Northampton",
+            1,
+            1
+          ],
+          [
+            "Accrington",
+            "Rotherham",
+            3,
+            3
+          ],
+          [
+            "Accrington",
+            "Salford",
+            1,
+            1
+          ],
+          [
+            "Barnet",
+            "Accrington",
+            2,
+            1
+          ],
+          [
+            "Barnet",
+            "Cheltenham",
+            2,
+            2
+          ],
+          [
+            "Barnet",
+            "Colchester",
+            2,
+            0
+          ],
+          [
+            "Barnet",
+            "Fleetwood Town",
+            3,
+            1
+          ],
+          [
+            "Barnet",
+            "Northampton",
+            1,
+            0
+          ],
+          [
+            "Barnet",
+            "Oldham",
+            1,
+            1
+          ],
+          [
+            "Barnet",
+            "Port Vale",
+            2,
+            1
+          ],
+          [
+            "Barnet",
+            "Rotherham",
+            3,
+            0
+          ],
+          [
+            "Barnet",
+            "Salford",
+            3,
+            1
+          ],
+          [
+            "Barnet",
+            "Swindon",
+            1,
+            3
+          ],
+          [
+            "Barnet",
+            "York",
+            3,
+            1
+          ],
+          [
+            "Bristol Rvs",
+            "Accrington",
+            0,
+            2
+          ],
+          [
+            "Bristol Rvs",
+            "Barnet",
+            1,
+            3
+          ],
+          [
+            "Bristol Rvs",
+            "Chesterfield",
+            0,
+            2
+          ],
+          [
+            "Bristol Rvs",
+            "Colchester",
+            2,
+            0
+          ],
+          [
+            "Bristol Rvs",
+            "Exeter",
+            1,
+            0
+          ],
+          [
+            "Bristol Rvs",
+            "Newport County",
+            5,
+            3
+          ],
+          [
+            "Bristol Rvs",
+            "Rotherham",
+            1,
+            0
+          ],
+          [
+            "Bristol Rvs",
+            "Salford",
+            1,
+            2
+          ],
+          [
+            "Bristol Rvs",
+            "Swindon",
+            0,
+            0
+          ],
+          [
+            "Bristol Rvs",
+            "Tranmere",
+            1,
+            3
+          ],
+          [
+            "Bristol Rvs",
+            "Walsall",
+            1,
+            2
+          ],
+          [
+            "Cheltenham",
+            "Bristol Rvs",
+            0,
+            3
+          ],
+          [
+            "Cheltenham",
+            "Chesterfield",
+            2,
+            1
+          ],
+          [
+            "Cheltenham",
+            "Crewe",
+            4,
+            2
+          ],
+          [
+            "Cheltenham",
+            "Fleetwood Town",
+            4,
+            2
+          ],
+          [
+            "Cheltenham",
+            "Grimsby",
+            2,
+            2
+          ],
+          [
+            "Cheltenham",
+            "Newport County",
+            1,
+            0
+          ],
+          [
+            "Cheltenham",
+            "Port Vale",
+            1,
+            1
+          ],
+          [
+            "Cheltenham",
+            "Rochdale",
+            1,
+            2
+          ],
+          [
+            "Cheltenham",
+            "Rotherham",
+            2,
+            1
+          ],
+          [
+            "Cheltenham",
+            "Salford",
+            0,
+            2
+          ],
+          [
+            "Cheltenham",
+            "York",
+            3,
+            2
+          ],
+          [
+            "Chesterfield",
+            "Barnet",
+            3,
+            3
+          ],
+          [
+            "Chesterfield",
+            "Colchester",
+            1,
+            1
+          ],
+          [
+            "Chesterfield",
+            "Crewe",
+            5,
+            1
+          ],
+          [
+            "Chesterfield",
+            "Exeter",
+            1,
+            0
+          ],
+          [
+            "Chesterfield",
+            "Fleetwood Town",
+            0,
+            1
+          ],
+          [
+            "Chesterfield",
+            "Gillingham",
+            1,
+            1
+          ],
+          [
+            "Chesterfield",
+            "Grimsby",
+            1,
+            0
+          ],
+          [
+            "Chesterfield",
+            "Northampton",
+            3,
+            0
+          ],
+          [
+            "Chesterfield",
+            "Shrewsbury",
+            4,
+            1
+          ],
+          [
+            "Chesterfield",
+            "Tranmere",
+            4,
+            2
+          ],
+          [
+            "Chesterfield",
+            "York",
+            2,
+            0
+          ],
+          [
+            "Colchester",
+            "Cheltenham",
+            1,
+            1
+          ],
+          [
+            "Colchester",
+            "Crawley Town",
+            3,
+            0
+          ],
+          [
+            "Colchester",
+            "Crewe",
+            1,
+            1
+          ],
+          [
+            "Colchester",
+            "Exeter",
+            0,
+            0
+          ],
+          [
+            "Colchester",
+            "Fleetwood Town",
+            0,
+            1
+          ],
+          [
+            "Colchester",
+            "Gillingham",
+            2,
+            0
+          ],
+          [
+            "Colchester",
+            "Oldham",
+            2,
+            1
+          ],
+          [
+            "Colchester",
+            "Port Vale",
+            2,
+            1
+          ],
+          [
+            "Colchester",
+            "Rochdale",
+            1,
+            0
+          ],
+          [
+            "Colchester",
+            "Walsall",
+            1,
+            3
+          ],
+          [
+            "Colchester",
+            "York",
+            2,
+            1
+          ],
+          [
+            "Crawley Town",
+            "Barnet",
+            0,
+            0
+          ],
+          [
+            "Crawley Town",
+            "Bristol Rvs",
+            0,
+            2
+          ],
+          [
+            "Crawley Town",
+            "Cheltenham",
+            1,
+            3
+          ],
+          [
+            "Crawley Town",
+            "Chesterfield",
+            2,
+            2
+          ],
+          [
+            "Crawley Town",
+            "Crewe",
+            0,
+            1
+          ],
+          [
+            "Crawley Town",
+            "Fleetwood Town",
+            2,
+            1
+          ],
+          [
+            "Crawley Town",
+            "Gillingham",
+            2,
+            2
+          ],
+          [
+            "Crawley Town",
+            "Newport County",
+            2,
+            2
+          ],
+          [
+            "Crawley Town",
+            "Port Vale",
+            0,
+            3
+          ],
+          [
+            "Crawley Town",
+            "Shrewsbury",
+            2,
+            3
+          ],
+          [
+            "Crawley Town",
+            "Tranmere",
+            1,
+            1
+          ],
+          [
+            "Crewe",
+            "Barnet",
+            1,
+            1
+          ],
+          [
+            "Crewe",
+            "Bristol Rvs",
+            3,
+            1
+          ],
+          [
+            "Crewe",
+            "Grimsby",
+            2,
+            3
+          ],
+          [
+            "Crewe",
+            "Newport County",
+            2,
+            2
+          ],
+          [
+            "Crewe",
+            "Northampton",
+            1,
+            0
+          ],
+          [
+            "Crewe",
+            "Rochdale",
+            3,
+            2
+          ],
+          [
+            "Crewe",
+            "Salford",
+            1,
+            1
+          ],
+          [
+            "Crewe",
+            "Shrewsbury",
+            1,
+            1
+          ],
+          [
+            "Crewe",
+            "Tranmere",
+            1,
+            0
+          ],
+          [
+            "Crewe",
+            "Walsall",
+            2,
+            2
+          ],
+          [
+            "Crewe",
+            "York",
+            1,
+            1
+          ],
+          [
+            "Exeter",
+            "Accrington",
+            2,
+            0
+          ],
+          [
+            "Exeter",
+            "Barnet",
+            1,
+            1
+          ],
+          [
+            "Exeter",
+            "Cheltenham",
+            1,
+            0
+          ],
+          [
+            "Exeter",
+            "Crawley Town",
+            0,
+            0
+          ],
+          [
+            "Exeter",
+            "Crewe",
+            2,
+            0
+          ],
+          [
+            "Exeter",
+            "Fleetwood Town",
+            2,
+            1
+          ],
+          [
+            "Exeter",
+            "Newport County",
+            0,
+            2
+          ],
+          [
+            "Exeter",
+            "Rochdale",
+            3,
+            2
+          ],
+          [
+            "Exeter",
+            "Rotherham",
+            1,
+            0
+          ],
+          [
+            "Exeter",
+            "Tranmere",
+            0,
+            0
+          ],
+          [
+            "Exeter",
+            "Walsall",
+            0,
+            0
+          ],
+          [
+            "Fleetwood Town",
+            "Accrington",
+            1,
+            1
+          ],
+          [
+            "Fleetwood Town",
+            "Bristol Rvs",
+            3,
+            1
+          ],
+          [
+            "Fleetwood Town",
+            "Crewe",
+            1,
+            1
+          ],
+          [
+            "Fleetwood Town",
+            "Gillingham",
+            0,
+            0
+          ],
+          [
+            "Fleetwood Town",
+            "Oldham",
+            1,
+            1
+          ],
+          [
+            "Fleetwood Town",
+            "Rochdale",
+            1,
+            2
+          ],
+          [
+            "Fleetwood Town",
+            "Rotherham",
+            2,
+            0
+          ],
+          [
+            "Fleetwood Town",
+            "Shrewsbury",
+            2,
+            0
+          ],
+          [
+            "Fleetwood Town",
+            "Swindon",
+            2,
+            0
+          ],
+          [
+            "Fleetwood Town",
+            "Tranmere",
+            1,
+            0
+          ],
+          [
+            "Fleetwood Town",
+            "Walsall",
+            1,
+            1
+          ],
+          [
+            "Gillingham",
+            "Barnet",
+            3,
+            1
+          ],
+          [
+            "Gillingham",
+            "Bristol Rvs",
+            3,
+            0
+          ],
+          [
+            "Gillingham",
+            "Cheltenham",
+            1,
+            0
+          ],
+          [
+            "Gillingham",
+            "Crewe",
+            3,
+            3
+          ],
+          [
+            "Gillingham",
+            "Grimsby",
+            1,
+            4
+          ],
+          [
+            "Gillingham",
+            "Newport County",
+            0,
+            0
+          ],
+          [
+            "Gillingham",
+            "Northampton",
+            1,
+            1
+          ],
+          [
+            "Gillingham",
+            "Port Vale",
+            1,
+            1
+          ],
+          [
+            "Gillingham",
+            "Swindon",
+            1,
+            0
+          ],
+          [
+            "Gillingham",
+            "Tranmere",
+            2,
+            0
+          ],
+          [
+            "Gillingham",
+            "Walsall",
+            0,
+            3
+          ],
+          [
+            "Grimsby",
+            "Barnet",
+            1,
+            1
+          ],
+          [
+            "Grimsby",
+            "Bristol Rvs",
+            2,
+            0
+          ],
+          [
+            "Grimsby",
+            "Colchester",
+            2,
+            1
+          ],
+          [
+            "Grimsby",
+            "Crawley Town",
+            2,
+            0
+          ],
+          [
+            "Grimsby",
+            "Exeter",
+            1,
+            0
+          ],
+          [
+            "Grimsby",
+            "Fleetwood Town",
+            2,
+            2
+          ],
+          [
+            "Grimsby",
+            "Northampton",
+            0,
+            2
+          ],
+          [
+            "Grimsby",
+            "Oldham",
+            2,
+            1
+          ],
+          [
+            "Grimsby",
+            "Rotherham",
+            0,
+            0
+          ],
+          [
+            "Grimsby",
+            "Shrewsbury",
+            1,
+            2
+          ],
+          [
+            "Grimsby",
+            "York",
+            5,
+            2
+          ],
+          [
+            "Newport County",
+            "Chesterfield",
+            4,
+            1
+          ],
+          [
+            "Newport County",
+            "Colchester",
+            1,
+            0
+          ],
+          [
+            "Newport County",
+            "Fleetwood Town",
+            1,
+            1
+          ],
+          [
+            "Newport County",
+            "Grimsby",
+            2,
+            1
+          ],
+          [
+            "Newport County",
+            "Oldham",
+            0,
+            0
+          ],
+          [
+            "Newport County",
+            "Rochdale",
+            3,
+            0
+          ],
+          [
+            "Newport County",
+            "Shrewsbury",
+            0,
+            0
+          ],
+          [
+            "Newport County",
+            "Swindon",
+            2,
+            0
+          ],
+          [
+            "Newport County",
+            "Tranmere",
+            2,
+            2
+          ],
+          [
+            "Newport County",
+            "Walsall",
+            2,
+            2
+          ],
+          [
+            "Newport County",
+            "York",
+            1,
+            1
+          ],
+          [
+            "Northampton",
+            "Cheltenham",
+            1,
+            0
+          ],
+          [
+            "Northampton",
+            "Colchester",
+            2,
+            0
+          ],
+          [
+            "Northampton",
+            "Crawley Town",
+            1,
+            1
+          ],
+          [
+            "Northampton",
+            "Exeter",
+            2,
+            2
+          ],
+          [
+            "Northampton",
+            "Fleetwood Town",
+            0,
+            1
+          ],
+          [
+            "Northampton",
+            "Newport County",
+            1,
+            0
+          ],
+          [
+            "Northampton",
+            "Oldham",
+            0,
+            1
+          ],
+          [
+            "Northampton",
+            "Rochdale",
+            3,
+            2
+          ],
+          [
+            "Northampton",
+            "Rotherham",
+            0,
+            1
+          ],
+          [
+            "Northampton",
+            "Swindon",
+            0,
+            0
+          ],
+          [
+            "Northampton",
+            "Tranmere",
+            0,
+            1
+          ],
+          [
+            "Oldham",
+            "Accrington",
+            0,
+            0
+          ],
+          [
+            "Oldham",
+            "Bristol Rvs",
+            0,
+            0
+          ],
+          [
+            "Oldham",
+            "Cheltenham",
+            4,
+            1
+          ],
+          [
+            "Oldham",
+            "Chesterfield",
+            1,
+            2
+          ],
+          [
+            "Oldham",
+            "Crawley Town",
+            0,
+            1
+          ],
+          [
+            "Oldham",
+            "Exeter",
+            1,
+            1
+          ],
+          [
+            "Oldham",
+            "Gillingham",
+            3,
+            1
+          ],
+          [
+            "Oldham",
+            "Port Vale",
+            2,
+            0
+          ],
+          [
+            "Oldham",
+            "Salford",
+            1,
+            4
+          ],
+          [
+            "Oldham",
+            "Swindon",
+            3,
+            0
+          ],
+          [
+            "Oldham",
+            "York",
+            5,
+            1
+          ],
+          [
+            "Port Vale",
+            "Accrington",
+            4,
+            2
+          ],
+          [
+            "Port Vale",
+            "Bristol Rvs",
+            1,
+            0
+          ],
+          [
+            "Port Vale",
+            "Chesterfield",
+            1,
+            0
+          ],
+          [
+            "Port Vale",
+            "Crewe",
+            0,
+            0
+          ],
+          [
+            "Port Vale",
+            "Exeter",
+            1,
+            0
+          ],
+          [
+            "Port Vale",
+            "Grimsby",
+            1,
+            0
+          ],
+          [
+            "Port Vale",
+            "Newport County",
+            3,
+            2
+          ],
+          [
+            "Port Vale",
+            "Northampton",
+            1,
+            1
+          ],
+          [
+            "Port Vale",
+            "Rochdale",
+            4,
+            2
+          ],
+          [
+            "Port Vale",
+            "Rotherham",
+            3,
+            1
+          ],
+          [
+            "Port Vale",
+            "Tranmere",
+            1,
+            1
+          ],
+          [
+            "Rochdale",
+            "Accrington",
+            0,
+            5
+          ],
+          [
+            "Rochdale",
+            "Barnet",
+            2,
+            1
+          ],
+          [
+            "Rochdale",
+            "Bristol Rvs",
+            1,
+            0
+          ],
+          [
+            "Rochdale",
+            "Crawley Town",
+            1,
+            2
+          ],
+          [
+            "Rochdale",
+            "Gillingham",
+            1,
+            4
+          ],
+          [
+            "Rochdale",
+            "Grimsby",
+            2,
+            2
+          ],
+          [
+            "Rochdale",
+            "Oldham",
+            2,
+            0
+          ],
+          [
+            "Rochdale",
+            "Salford",
+            0,
+            0
+          ],
+          [
+            "Rochdale",
+            "Shrewsbury",
+            3,
+            0
+          ],
+          [
+            "Rochdale",
+            "Swindon",
+            1,
+            0
+          ],
+          [
+            "Rochdale",
+            "York",
+            0,
+            1
+          ],
+          [
+            "Rotherham",
+            "Chesterfield",
+            2,
+            1
+          ],
+          [
+            "Rotherham",
+            "Crewe",
+            1,
+            1
+          ],
+          [
+            "Rotherham",
+            "Gillingham",
+            1,
+            4
+          ],
+          [
+            "Rotherham",
+            "Newport County",
+            2,
+            2
+          ],
+          [
+            "Rotherham",
+            "Oldham",
+            5,
+            0
+          ],
+          [
+            "Rotherham",
+            "Rochdale",
+            2,
+            3
+          ],
+          [
+            "Rotherham",
+            "Salford",
+            3,
+            3
+          ],
+          [
+            "Rotherham",
+            "Shrewsbury",
+            3,
+            3
+          ],
+          [
+            "Rotherham",
+            "Walsall",
+            0,
+            2
+          ],
+          [
+            "Rotherham",
+            "York",
+            1,
+            1
+          ],
+          [
+            "Salford",
+            "Chesterfield",
+            0,
+            1
+          ],
+          [
+            "Salford",
+            "Colchester",
+            1,
+            0
+          ],
+          [
+            "Salford",
+            "Crawley Town",
+            2,
+            1
+          ],
+          [
+            "Salford",
+            "Exeter",
+            2,
+            1
+          ],
+          [
+            "Salford",
+            "Fleetwood Town",
+            1,
+            0
+          ],
+          [
+            "Salford",
+            "Gillingham",
+            1,
+            2
+          ],
+          [
+            "Salford",
+            "Grimsby",
+            1,
+            1
+          ],
+          [
+            "Salford",
+            "Newport County",
+            2,
+            1
+          ],
+          [
+            "Salford",
+            "Northampton",
+            1,
+            1
+          ],
+          [
+            "Salford",
+            "Port Vale",
+            1,
+            0
+          ],
+          [
+            "Salford",
+            "Swindon",
+            1,
+            0
+          ],
+          [
+            "Shrewsbury",
+            "Barnet",
+            1,
+            3
+          ],
+          [
+            "Shrewsbury",
+            "Bristol Rvs",
+            1,
+            0
+          ],
+          [
+            "Shrewsbury",
+            "Cheltenham",
+            1,
+            3
+          ],
+          [
+            "Shrewsbury",
+            "Colchester",
+            2,
+            2
+          ],
+          [
+            "Shrewsbury",
+            "Exeter",
+            0,
+            1
+          ],
+          [
+            "Shrewsbury",
+            "Gillingham",
+            1,
+            2
+          ],
+          [
+            "Shrewsbury",
+            "Northampton",
+            2,
+            0
+          ],
+          [
+            "Shrewsbury",
+            "Oldham",
+            2,
+            1
+          ],
+          [
+            "Shrewsbury",
+            "Port Vale",
+            2,
+            3
+          ],
+          [
+            "Shrewsbury",
+            "Salford",
+            1,
+            0
+          ],
+          [
+            "Shrewsbury",
+            "Swindon",
+            0,
+            1
+          ],
+          [
+            "Swindon",
+            "Accrington",
+            1,
+            1
+          ],
+          [
+            "Swindon",
+            "Cheltenham",
+            2,
+            1
+          ],
+          [
+            "Swindon",
+            "Chesterfield",
+            0,
+            2
+          ],
+          [
+            "Swindon",
+            "Colchester",
+            3,
+            1
+          ],
+          [
+            "Swindon",
+            "Crewe",
+            0,
+            1
+          ],
+          [
+            "Swindon",
+            "Exeter",
+            0,
+            1
+          ],
+          [
+            "Swindon",
+            "Grimsby",
+            1,
+            4
+          ],
+          [
+            "Swindon",
+            "Port Vale",
+            3,
+            1
+          ],
+          [
+            "Swindon",
+            "Rotherham",
+            2,
+            1
+          ],
+          [
+            "Swindon",
+            "Tranmere",
+            1,
+            1
+          ],
+          [
+            "Swindon",
+            "Walsall",
+            1,
+            1
+          ],
+          [
+            "Tranmere",
+            "Accrington",
+            3,
+            0
+          ],
+          [
+            "Tranmere",
+            "Barnet",
+            1,
+            2
+          ],
+          [
+            "Tranmere",
+            "Cheltenham",
+            3,
+            1
+          ],
+          [
+            "Tranmere",
+            "Colchester",
+            2,
+            1
+          ],
+          [
+            "Tranmere",
+            "Oldham",
+            2,
+            0
+          ],
+          [
+            "Tranmere",
+            "Rochdale",
+            1,
+            1
+          ],
+          [
+            "Tranmere",
+            "Rotherham",
+            2,
+            2
+          ],
+          [
+            "Tranmere",
+            "Salford",
+            2,
+            1
+          ],
+          [
+            "Tranmere",
+            "Shrewsbury",
+            2,
+            0
+          ],
+          [
+            "Tranmere",
+            "Walsall",
+            1,
+            1
+          ],
+          [
+            "Tranmere",
+            "York",
+            3,
+            1
+          ],
+          [
+            "Walsall",
+            "Accrington",
+            3,
+            2
+          ],
+          [
+            "Walsall",
+            "Chesterfield",
+            2,
+            1
+          ],
+          [
+            "Walsall",
+            "Crawley Town",
+            0,
+            2
+          ],
+          [
+            "Walsall",
+            "Grimsby",
+            0,
+            0
+          ],
+          [
+            "Walsall",
+            "Northampton",
+            3,
+            0
+          ],
+          [
+            "Walsall",
+            "Oldham",
+            3,
+            0
+          ],
+          [
+            "Walsall",
+            "Port Vale",
+            2,
+            0
+          ],
+          [
+            "Walsall",
+            "Rochdale",
+            0,
+            0
+          ],
+          [
+            "Walsall",
+            "Salford",
+            2,
+            4
+          ],
+          [
+            "Walsall",
+            "Shrewsbury",
+            1,
+            2
+          ],
+          [
+            "York",
+            "Accrington",
+            1,
+            1
+          ],
+          [
+            "York",
+            "Bristol Rvs",
+            3,
+            2
+          ],
+          [
+            "York",
+            "Crawley Town",
+            4,
+            1
+          ],
+          [
+            "York",
+            "Exeter",
+            2,
+            1
+          ],
+          [
+            "York",
+            "Fleetwood Town",
+            2,
+            2
+          ],
+          [
+            "York",
+            "Gillingham",
+            3,
+            0
+          ],
+          [
+            "York",
+            "Northampton",
+            1,
+            1
+          ],
+          [
+            "York",
+            "Port Vale",
+            2,
+            0
+          ],
+          [
+            "York",
+            "Shrewsbury",
+            4,
+            1
+          ],
+          [
+            "York",
+            "Swindon",
+            4,
+            0
+          ],
+          [
+            "York",
+            "Walsall",
+            0,
+            0
+          ]
+        ],
+        "table": [
+          [
+            "Barnet",
+            21,
+            11,
+            7,
+            3,
+            39,
+            25,
+            40
+          ],
+          [
+            "Salford",
+            22,
+            11,
+            6,
+            5,
+            32,
+            23,
+            39
+          ],
+          [
+            "Chesterfield",
+            22,
+            11,
+            4,
+            7,
+            39,
+            27,
+            37
+          ],
+          [
+            "Walsall",
+            21,
+            9,
+            9,
+            3,
+            33,
+            20,
+            36
+          ],
+          [
+            "Grimsby",
+            22,
+            9,
+            8,
+            5,
+            37,
+            26,
+            35
+          ],
+          [
+            "Tranmere",
+            22,
+            9,
+            8,
+            5,
+            33,
+            24,
+            35
+          ],
+          [
+            "Port Vale",
+            22,
+            10,
+            5,
+            7,
+            31,
+            27,
+            35
+          ],
+          [
+            "Gillingham",
+            22,
+            9,
+            7,
+            6,
+            33,
+            31,
+            34
+          ],
+          [
+            "Fleetwood Town",
+            22,
+            8,
+            8,
+            6,
+            28,
+            24,
+            32
+          ],
+          [
+            "Crewe",
+            22,
+            7,
+            11,
+            4,
+            31,
+            31,
+            32
+          ],
+          [
+            "York",
+            22,
+            8,
+            7,
+            7,
+            38,
+            35,
+            31
+          ],
+          [
+            "Exeter",
+            22,
+            8,
+            7,
+            7,
+            19,
+            17,
+            31
+          ],
+          [
+            "Newport County",
+            22,
+            6,
+            11,
+            5,
+            32,
+            26,
+            29
+          ],
+          [
+            "Accrington",
+            22,
+            6,
+            10,
+            6,
+            35,
+            32,
+            28
+          ],
+          [
+            "Cheltenham",
+            22,
+            8,
+            4,
+            10,
+            32,
+            37,
+            28
+          ],
+          [
+            "Rochdale",
+            22,
+            8,
+            4,
+            10,
+            29,
+            37,
+            28
+          ],
+          [
+            "Shrewsbury",
+            22,
+            7,
+            4,
+            11,
+            26,
+            39,
+            25
+          ],
+          [
+            "Oldham",
+            22,
+            6,
+            6,
+            10,
+            26,
+            31,
+            24
+          ],
+          [
+            "Colchester",
+            22,
+            6,
+            6,
+            10,
+            23,
+            29,
+            24
+          ],
+          [
+            "Northampton",
+            22,
+            5,
+            8,
+            9,
+            17,
+            24,
+            23
+          ],
+          [
+            "Swindon",
+            22,
+            6,
+            5,
+            11,
+            18,
+            30,
+            23
+          ],
+          [
+            "Bristol Rvs",
+            22,
+            6,
+            2,
+            14,
+            22,
+            34,
+            20
+          ],
+          [
+            "Crawley Town",
+            21,
+            4,
+            7,
+            10,
+            22,
+            36,
+            19
+          ],
+          [
+            "Rotherham",
+            21,
+            3,
+            8,
+            10,
+            29,
+            39,
+            17
+          ]
+        ],
+        "notes": {}
+      },
+      "clubs": [
+        {
+          "clubId": "eng-barnet",
+          "name": "Barnet",
+          "fullName": "Barnet",
+          "played": 21,
+          "position": 1,
+          "points": 40,
+          "goalDifference": 14,
+          "projectedPoints": 81.61574,
+          "projectedPosition": 1,
+          "meanPosition": 2.71272,
+          "titlePct": 39.032,
+          "automaticPct": 73.882,
+          "playoffsPct": 21.98,
+          "promotionPct": 80.791,
+          "relegationPct": 0,
+          "positionPct": [
+            39.032,
+            21.161,
+            13.689,
+            9.132,
+            6.099,
+            4.08,
+            2.669,
+            1.656,
+            0.99,
+            0.675,
+            0.395,
+            0.221,
+            0.108,
+            0.052,
+            0.035,
+            0.003,
+            0.002,
+            0,
+            0,
+            0,
+            0.001,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "clubId": "eng-walsall",
+          "name": "Walsall",
+          "fullName": "Walsall",
+          "played": 21,
+          "position": 4,
+          "points": 36,
+          "goalDifference": 13,
+          "projectedPoints": 78.25048,
+          "projectedPosition": 2,
+          "meanPosition": 3.82556,
+          "titlePct": 19.82,
+          "automaticPct": 54.977,
+          "playoffsPct": 34.784,
+          "promotionPct": 66.224,
+          "relegationPct": 0,
+          "positionPct": [
+            19.82,
+            19.181,
+            15.976,
+            12.861,
+            9.658,
+            7.191,
+            5.074,
+            3.592,
+            2.543,
+            1.638,
+            1.05,
+            0.661,
+            0.344,
+            0.207,
+            0.107,
+            0.066,
+            0.027,
+            0.003,
+            0.001,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "clubId": "eng-salford-city",
+          "name": "Salford",
+          "fullName": "Salford City",
+          "played": 22,
+          "position": 2,
+          "points": 39,
+          "goalDifference": 9,
+          "projectedPoints": 77.10424,
+          "projectedPosition": 3,
+          "meanPosition": 4.42949,
+          "titlePct": 13.37,
+          "automaticPct": 45.333,
+          "playoffsPct": 39.964,
+          "promotionPct": 56.143,
+          "relegationPct": 0,
+          "positionPct": [
+            13.37,
+            16.312,
+            15.651,
+            13.66,
+            11.253,
+            8.545,
+            6.506,
+            4.912,
+            3.513,
+            2.359,
+            1.631,
+            1.032,
+            0.597,
+            0.367,
+            0.181,
+            0.068,
+            0.027,
+            0.011,
+            0.002,
+            0.003,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "clubId": "eng-chesterfield",
+          "name": "Chesterfield",
+          "fullName": "Chesterfield",
+          "played": 22,
+          "position": 3,
+          "points": 37,
+          "goalDifference": 12,
+          "projectedPoints": 76.64656,
+          "projectedPosition": 4,
+          "meanPosition": 4.48474,
+          "titlePct": 12.936,
+          "automaticPct": 44.451,
+          "playoffsPct": 40.566,
+          "promotionPct": 56.153,
+          "relegationPct": 0,
+          "positionPct": [
+            12.936,
+            15.957,
+            15.558,
+            13.697,
+            11.356,
+            8.867,
+            6.646,
+            4.926,
+            3.485,
+            2.488,
+            1.666,
+            1.071,
+            0.644,
+            0.349,
+            0.197,
+            0.094,
+            0.041,
+            0.01,
+            0.008,
+            0.003,
+            0.001,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "clubId": "eng-grimsby-town",
+          "name": "Grimsby",
+          "fullName": "Grimsby Town",
+          "played": 22,
+          "position": 5,
+          "points": 35,
+          "goalDifference": 11,
+          "projectedPoints": 73.89712,
+          "projectedPosition": 5,
+          "meanPosition": 5.77793,
+          "titlePct": 6.437,
+          "automaticPct": 28.073,
+          "playoffsPct": 44.404,
+          "promotionPct": 40.506,
+          "relegationPct": 0,
+          "positionPct": [
+            6.437,
+            9.856,
+            11.78,
+            12.466,
+            12.097,
+            10.826,
+            9.015,
+            7.569,
+            5.965,
+            4.481,
+            3.349,
+            2.409,
+            1.583,
+            1.022,
+            0.545,
+            0.318,
+            0.173,
+            0.072,
+            0.029,
+            0.006,
+            0.002,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "clubId": "eng-tranmere-rovers",
+          "name": "Tranmere",
+          "fullName": "Tranmere Rovers",
+          "played": 22,
+          "position": 6,
+          "points": 35,
+          "goalDifference": 9,
+          "projectedPoints": 72.59129,
+          "projectedPosition": 6,
+          "meanPosition": 6.52317,
+          "titlePct": 4.183,
+          "automaticPct": 20.844,
+          "playoffsPct": 43.663,
+          "promotionPct": 32.406,
+          "relegationPct": 0.001,
+          "positionPct": [
+            4.183,
+            7.213,
+            9.448,
+            10.618,
+            11.531,
+            11.183,
+            10.331,
+            8.717,
+            7.228,
+            5.886,
+            4.534,
+            3.354,
+            2.379,
+            1.503,
+            0.953,
+            0.497,
+            0.244,
+            0.114,
+            0.059,
+            0.016,
+            0.004,
+            0.004,
+            0.001,
+            0
+          ]
+        },
+        {
+          "clubId": "eng-port-vale",
+          "name": "Port Vale",
+          "fullName": "Port Vale",
+          "played": 22,
+          "position": 7,
+          "points": 35,
+          "goalDifference": 4,
+          "projectedPoints": 70.15082,
+          "projectedPosition": 7,
+          "meanPosition": 8.04348,
+          "titlePct": 1.686,
+          "automaticPct": 10.526,
+          "playoffsPct": 36.466,
+          "promotionPct": 18.357,
+          "relegationPct": 0.005,
+          "positionPct": [
+            1.686,
+            3.533,
+            5.307,
+            7.386,
+            8.79,
+            9.929,
+            10.361,
+            10.149,
+            9.24,
+            8.352,
+            7.038,
+            5.848,
+            4.47,
+            3.211,
+            2.128,
+            1.267,
+            0.656,
+            0.332,
+            0.185,
+            0.08,
+            0.034,
+            0.013,
+            0.005,
+            0
+          ]
+        },
+        {
+          "clubId": "eng-gillingham",
+          "name": "Gillingham",
+          "fullName": "Gillingham",
+          "played": 22,
+          "position": 8,
+          "points": 34,
+          "goalDifference": 2,
+          "projectedPoints": 68.23991,
+          "projectedPosition": 8,
+          "meanPosition": 9.19555,
+          "titlePct": 0.794,
+          "automaticPct": 6.078,
+          "playoffsPct": 28.445,
+          "promotionPct": 11.4,
+          "relegationPct": 0.008,
+          "positionPct": [
+            0.794,
+            1.936,
+            3.348,
+            4.905,
+            6.514,
+            7.993,
+            9.033,
+            9.801,
+            9.984,
+            9.474,
+            8.655,
+            7.684,
+            6.427,
+            4.929,
+            3.409,
+            2.267,
+            1.381,
+            0.749,
+            0.388,
+            0.198,
+            0.098,
+            0.025,
+            0.006,
+            0.002
+          ]
+        },
+        {
+          "clubId": "eng-fleetwood-town",
+          "name": "Fleetwood Town",
+          "fullName": "Fleetwood Town",
+          "played": 22,
+          "position": 9,
+          "points": 32,
+          "goalDifference": 4,
+          "projectedPoints": 67.00807,
+          "projectedPosition": 9,
+          "meanPosition": 9.80134,
+          "titlePct": 0.571,
+          "automaticPct": 4.585,
+          "playoffsPct": 24.373,
+          "promotionPct": 9.804,
+          "relegationPct": 0.023,
+          "positionPct": [
+            0.571,
+            1.414,
+            2.6,
+            3.873,
+            5.36,
+            6.892,
+            8.248,
+            9.053,
+            9.614,
+            9.657,
+            9.243,
+            8.635,
+            7.482,
+            6.025,
+            4.425,
+            2.89,
+            1.813,
+            1.084,
+            0.576,
+            0.321,
+            0.14,
+            0.061,
+            0.02,
+            0.003
+          ]
+        },
+        {
+          "clubId": "eng-york-city",
+          "name": "York",
+          "fullName": "York City",
+          "played": 22,
+          "position": 11,
+          "points": 31,
+          "goalDifference": 3,
+          "projectedPoints": 65.76436,
+          "projectedPosition": 10,
+          "meanPosition": 10.5372,
+          "titlePct": 0.366,
+          "automaticPct": 3.24,
+          "playoffsPct": 19.865,
+          "promotionPct": 7.06,
+          "relegationPct": 0.051,
+          "positionPct": [
+            0.366,
+            1.026,
+            1.848,
+            3.037,
+            4.221,
+            5.64,
+            6.967,
+            8.042,
+            8.925,
+            9.518,
+            9.57,
+            9.075,
+            8.54,
+            7.365,
+            5.669,
+            3.917,
+            2.589,
+            1.698,
+            0.969,
+            0.564,
+            0.274,
+            0.129,
+            0.036,
+            0.015
+          ]
+        },
+        {
+          "clubId": "eng-crewe-alexandra",
+          "name": "Crewe",
+          "fullName": "Crewe Alexandra",
+          "played": 22,
+          "position": 10,
+          "points": 32,
+          "goalDifference": 0,
+          "projectedPoints": 65.20695,
+          "projectedPosition": 11,
+          "meanPosition": 11.04757,
+          "titlePct": 0.237,
+          "automaticPct": 2.323,
+          "playoffsPct": 16.538,
+          "promotionPct": 5.28,
+          "relegationPct": 0.076,
+          "positionPct": [
+            0.237,
+            0.689,
+            1.397,
+            2.371,
+            3.416,
+            4.691,
+            6.06,
+            7.262,
+            8.497,
+            9.211,
+            9.805,
+            9.943,
+            9.435,
+            8.225,
+            6.56,
+            4.643,
+            3.108,
+            2.023,
+            1.209,
+            0.64,
+            0.355,
+            0.147,
+            0.056,
+            0.02
+          ]
+        },
+        {
+          "clubId": "eng-newport-county",
+          "name": "Newport County",
+          "fullName": "Newport County",
+          "played": 22,
+          "position": 13,
+          "points": 29,
+          "goalDifference": 6,
+          "projectedPoints": 65.02574,
+          "projectedPosition": 12,
+          "meanPosition": 10.83849,
+          "titlePct": 0.279,
+          "automaticPct": 2.542,
+          "playoffsPct": 17.917,
+          "promotionPct": 6.735,
+          "relegationPct": 0.077,
+          "positionPct": [
+            0.279,
+            0.766,
+            1.497,
+            2.464,
+            3.804,
+            5.122,
+            6.527,
+            7.7,
+            8.791,
+            9.466,
+            9.739,
+            9.722,
+            8.949,
+            7.731,
+            6.077,
+            4.365,
+            2.909,
+            1.794,
+            1.111,
+            0.609,
+            0.331,
+            0.17,
+            0.061,
+            0.016
+          ]
+        },
+        {
+          "clubId": "eng-exeter-city",
+          "name": "Exeter",
+          "fullName": "Exeter City",
+          "played": 22,
+          "position": 12,
+          "points": 31,
+          "goalDifference": 2,
+          "projectedPoints": 64.49778,
+          "projectedPosition": 13,
+          "meanPosition": 11.35886,
+          "titlePct": 0.17,
+          "automaticPct": 1.648,
+          "playoffsPct": 14.52,
+          "promotionPct": 4.685,
+          "relegationPct": 0.068,
+          "positionPct": [
+            0.17,
+            0.494,
+            0.984,
+            1.771,
+            2.946,
+            4.242,
+            5.561,
+            6.856,
+            7.982,
+            9.326,
+            9.997,
+            10.396,
+            9.999,
+            8.901,
+            7.193,
+            5.041,
+            3.5,
+            2.128,
+            1.216,
+            0.701,
+            0.363,
+            0.165,
+            0.047,
+            0.021
+          ]
+        },
+        {
+          "clubId": "eng-accrington-stanley",
+          "name": "Accrington",
+          "fullName": "Accrington Stanley",
+          "played": 22,
+          "position": 14,
+          "points": 28,
+          "goalDifference": 3,
+          "projectedPoints": 62.95866,
+          "projectedPosition": 14,
+          "meanPosition": 12.15901,
+          "titlePct": 0.11,
+          "automaticPct": 1.256,
+          "playoffsPct": 11.454,
+          "promotionPct": 3.515,
+          "relegationPct": 0.228,
+          "positionPct": [
+            0.11,
+            0.398,
+            0.748,
+            1.351,
+            2.183,
+            3.413,
+            4.507,
+            5.578,
+            6.974,
+            7.946,
+            9.158,
+            9.655,
+            10.18,
+            9.683,
+            8.399,
+            6.601,
+            4.815,
+            3.289,
+            2.213,
+            1.349,
+            0.816,
+            0.406,
+            0.17,
+            0.058
+          ]
+        },
+        {
+          "clubId": "eng-cheltenham-town",
+          "name": "Cheltenham",
+          "fullName": "Cheltenham Town",
+          "played": 22,
+          "position": 15,
+          "points": 28,
+          "goalDifference": -5,
+          "projectedPoints": 58.23425,
+          "projectedPosition": 15,
+          "meanPosition": 15.30423,
+          "titlePct": 0.004,
+          "automaticPct": 0.142,
+          "playoffsPct": 2.348,
+          "promotionPct": 0.478,
+          "relegationPct": 1.771,
+          "positionPct": [
+            0.004,
+            0.042,
+            0.096,
+            0.21,
+            0.395,
+            0.635,
+            1.108,
+            1.807,
+            2.469,
+            3.404,
+            4.814,
+            6.268,
+            7.984,
+            9.75,
+            11.317,
+            11.454,
+            10.372,
+            8.623,
+            6.799,
+            4.991,
+            3.431,
+            2.256,
+            1.258,
+            0.513
+          ]
+        },
+        {
+          "clubId": "eng-rochdale",
+          "name": "Rochdale",
+          "fullName": "Rochdale",
+          "played": 22,
+          "position": 16,
+          "points": 28,
+          "goalDifference": -8,
+          "projectedPoints": 56.61158,
+          "projectedPosition": 16,
+          "meanPosition": 16.32953,
+          "titlePct": 0.003,
+          "automaticPct": 0.056,
+          "playoffsPct": 1.346,
+          "promotionPct": 0.232,
+          "relegationPct": 3.351,
+          "positionPct": [
+            0.003,
+            0.013,
+            0.04,
+            0.112,
+            0.177,
+            0.382,
+            0.675,
+            1.075,
+            1.572,
+            2.369,
+            3.26,
+            4.557,
+            6.146,
+            8.237,
+            10.083,
+            11.331,
+            11.349,
+            10.415,
+            8.715,
+            7.083,
+            5.269,
+            3.786,
+            2.298,
+            1.053
+          ]
+        },
+        {
+          "clubId": "eng-oldham-athletic",
+          "name": "Oldham",
+          "fullName": "Oldham Athletic",
+          "played": 22,
+          "position": 18,
+          "points": 24,
+          "goalDifference": -5,
+          "projectedPoints": 54.17952,
+          "projectedPosition": 17,
+          "meanPosition": 17.46666,
+          "titlePct": 0,
+          "automaticPct": 0.019,
+          "playoffsPct": 0.552,
+          "promotionPct": 0.104,
+          "relegationPct": 6.358,
+          "positionPct": [
+            0,
+            0.003,
+            0.016,
+            0.035,
+            0.087,
+            0.146,
+            0.284,
+            0.514,
+            0.835,
+            1.355,
+            2.023,
+            3.042,
+            4.385,
+            6.207,
+            8.111,
+            10.193,
+            11.032,
+            11.33,
+            10.544,
+            9.431,
+            7.844,
+            6.225,
+            4.123,
+            2.235
+          ]
+        },
+        {
+          "clubId": "eng-colchester-united",
+          "name": "Colchester",
+          "fullName": "Colchester United",
+          "played": 22,
+          "position": 19,
+          "points": 24,
+          "goalDifference": -6,
+          "projectedPoints": 53.56701,
+          "projectedPosition": 18,
+          "meanPosition": 17.83788,
+          "titlePct": 0.002,
+          "automaticPct": 0.021,
+          "playoffsPct": 0.442,
+          "promotionPct": 0.082,
+          "relegationPct": 7.809,
+          "positionPct": [
+            0.002,
+            0.006,
+            0.013,
+            0.029,
+            0.067,
+            0.127,
+            0.219,
+            0.381,
+            0.628,
+            1.088,
+            1.628,
+            2.484,
+            3.74,
+            5.435,
+            7.424,
+            9.529,
+            11.036,
+            11.577,
+            11.155,
+            10.089,
+            8.701,
+            6.833,
+            5.027,
+            2.782
+          ]
+        },
+        {
+          "clubId": "eng-northampton-town",
+          "name": "Northampton",
+          "fullName": "Northampton Town",
+          "played": 22,
+          "position": 20,
+          "points": 23,
+          "goalDifference": -7,
+          "projectedPoints": 51.46094,
+          "projectedPosition": 19,
+          "meanPosition": 18.94433,
+          "titlePct": 0,
+          "automaticPct": 0.002,
+          "playoffsPct": 0.136,
+          "promotionPct": 0.022,
+          "relegationPct": 13.441,
+          "positionPct": [
+            0,
+            0,
+            0.002,
+            0.006,
+            0.022,
+            0.042,
+            0.066,
+            0.15,
+            0.29,
+            0.487,
+            0.854,
+            1.346,
+            2.21,
+            3.481,
+            5.131,
+            7.312,
+            9.265,
+            10.764,
+            11.744,
+            11.995,
+            11.348,
+            10.044,
+            8.221,
+            5.22
+          ]
+        },
+        {
+          "clubId": "eng-shrewsbury-town",
+          "name": "Shrewsbury",
+          "fullName": "Shrewsbury Town",
+          "played": 22,
+          "position": 17,
+          "points": 25,
+          "goalDifference": -13,
+          "projectedPoints": 51.41305,
+          "projectedPosition": 20,
+          "meanPosition": 19.20157,
+          "titlePct": 0,
+          "automaticPct": 0,
+          "playoffsPct": 0.151,
+          "promotionPct": 0.015,
+          "relegationPct": 15.802,
+          "positionPct": [
+            0,
+            0,
+            0,
+            0.009,
+            0.017,
+            0.035,
+            0.09,
+            0.159,
+            0.277,
+            0.445,
+            0.815,
+            1.266,
+            2.024,
+            3.076,
+            4.774,
+            6.546,
+            8.374,
+            9.896,
+            11.393,
+            12.04,
+            11.751,
+            11.211,
+            9.312,
+            6.49
+          ]
+        },
+        {
+          "clubId": "eng-swindon-town",
+          "name": "Swindon",
+          "fullName": "Swindon Town",
+          "played": 22,
+          "position": 21,
+          "points": 23,
+          "goalDifference": -12,
+          "projectedPoints": 49.16154,
+          "projectedPosition": 21,
+          "meanPosition": 20.24993,
+          "titlePct": 0,
+          "automaticPct": 0.002,
+          "playoffsPct": 0.041,
+          "promotionPct": 0.004,
+          "relegationPct": 25.152,
+          "positionPct": [
+            0,
+            0,
+            0.002,
+            0.004,
+            0.002,
+            0.007,
+            0.028,
+            0.045,
+            0.085,
+            0.163,
+            0.332,
+            0.552,
+            0.974,
+            1.681,
+            2.721,
+            4.253,
+            6.07,
+            8.172,
+            10.19,
+            12.14,
+            13.372,
+            14.055,
+            13.733,
+            11.419
+          ]
+        },
+        {
+          "clubId": "eng-rotherham-united",
+          "name": "Rotherham",
+          "fullName": "Rotherham United",
+          "played": 21,
+          "position": 24,
+          "points": 17,
+          "goalDifference": -10,
+          "projectedPoints": 46.89327,
+          "projectedPosition": 22,
+          "meanPosition": 21.02318,
+          "titlePct": 0,
+          "automaticPct": 0,
+          "playoffsPct": 0.029,
+          "promotionPct": 0.003,
+          "relegationPct": 37.645,
+          "positionPct": [
+            0,
+            0,
+            0,
+            0.002,
+            0.002,
+            0.008,
+            0.017,
+            0.033,
+            0.047,
+            0.09,
+            0.202,
+            0.36,
+            0.625,
+            1.082,
+            1.925,
+            2.979,
+            4.446,
+            6.025,
+            7.709,
+            9.893,
+            12.291,
+            14.619,
+            17.38,
+            20.265
+          ]
+        },
+        {
+          "clubId": "eng-bristol-rovers",
+          "name": "Bristol Rvs",
+          "fullName": "Bristol Rovers",
+          "played": 22,
+          "position": 22,
+          "points": 20,
+          "goalDifference": -12,
+          "projectedPoints": 46.77395,
+          "projectedPosition": 23,
+          "meanPosition": 21.20289,
+          "titlePct": 0,
+          "automaticPct": 0,
+          "playoffsPct": 0.009,
+          "promotionPct": 0,
+          "relegationPct": 39.214,
+          "positionPct": [
+            0,
+            0,
+            0,
+            0.001,
+            0.001,
+            0.003,
+            0.004,
+            0.01,
+            0.041,
+            0.067,
+            0.131,
+            0.237,
+            0.471,
+            0.892,
+            1.54,
+            2.539,
+            3.854,
+            5.64,
+            7.635,
+            9.711,
+            12.593,
+            15.416,
+            18.569,
+            20.645
+          ]
+        },
+        {
+          "clubId": "eng-crawley-town",
+          "name": "Crawley Town",
+          "fullName": "Crawley Town",
+          "played": 21,
+          "position": 23,
+          "points": 19,
+          "goalDifference": -14,
+          "projectedPoints": 45.58505,
+          "projectedPosition": 24,
+          "meanPosition": 21.70469,
+          "titlePct": 0,
+          "automaticPct": 0,
+          "playoffsPct": 0.007,
+          "promotionPct": 0.001,
+          "relegationPct": 48.92,
+          "positionPct": [
+            0,
+            0,
+            0,
+            0,
+            0.002,
+            0.001,
+            0.004,
+            0.013,
+            0.025,
+            0.055,
+            0.111,
+            0.182,
+            0.304,
+            0.589,
+            1.096,
+            1.827,
+            2.917,
+            4.251,
+            6.15,
+            8.137,
+            10.981,
+            14.435,
+            19.677,
+            29.243
           ]
         }
       ]

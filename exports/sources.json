@@ -7,21 +7,21 @@
       "results": {
         "url": "https://en.wikipedia.org/wiki/2026–27_EFL_Championship?oldid=1394088074",
         "asOf": "2026-12-29",
-        "checked": "2026-12-31T02:51:22.661Z"
+        "checked": "2026-12-31T13:17:42.664Z"
       },
       "leaders": [
         {
-          "checked": "2026-12-31T02:51:22.661Z",
+          "checked": "2026-12-31T13:17:42.664Z",
           "url": "https://en.wikipedia.org/wiki/2026–27_EFL_Championship?oldid=1394088074"
         },
         {
-          "checked": "2026-12-31T02:51:22.661Z",
+          "checked": "2026-12-31T13:17:42.664Z",
           "url": "https://en.wikipedia.org/wiki/2026–27_EFL_Championship?oldid=1394088074"
         }
       ],
       "openFootball": {
         "url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.2.json",
-        "checked": "2026-12-31T02:51:22.661Z"
+        "checked": "2026-12-31T13:17:42.664Z"
       },
       "clubPages": [],
       "roster": null
@@ -29,14 +29,14 @@
     {
       "division": "eng-league-one",
       "results": {
-        "url": "https://en.wikipedia.org/wiki/2026–27_EFL_League_One?oldid=1394119233",
+        "url": "https://en.wikipedia.org/wiki/2026–27_EFL_League_One?oldid=1394214329",
         "asOf": "2026-12-29",
-        "checked": "2026-12-31T02:51:23.174Z"
+        "checked": "2026-12-31T13:17:43.082Z"
       },
       "leaders": [
         {
-          "checked": "2026-12-31T02:51:23.174Z",
-          "url": "https://en.wikipedia.org/wiki/2026–27_EFL_League_One?oldid=1394119233"
+          "checked": "2026-12-31T13:17:43.082Z",
+          "url": "https://en.wikipedia.org/wiki/2026–27_EFL_League_One?oldid=1394214329"
         },
         null
       ],
@@ -45,7 +45,7 @@
         {
           "name": "AFC Wimbledon",
           "url": "https://en.wikipedia.org/wiki/2026–27_AFC_Wimbledon_season?oldid=1393963196",
-          "checked": "2026-12-30T12:58:11.949Z",
+          "checked": "2026-12-31T13:17:44.819Z",
           "omitted": []
         },
         {
@@ -57,127 +57,127 @@
         {
           "name": "Blackpool",
           "url": "https://en.wikipedia.org/wiki/2026–27_Blackpool_F.C._season?oldid=1393971271",
-          "checked": "2026-12-30T12:58:14.988Z",
+          "checked": "2026-12-31T13:17:47.445Z",
           "omitted": []
         },
         {
           "name": "Bradford",
           "url": "https://en.wikipedia.org/wiki/2026–27_Bradford_City_A.F.C._season?oldid=1393971423",
-          "checked": "2026-12-30T12:58:16.723Z",
+          "checked": "2026-12-31T13:17:48.792Z",
           "omitted": []
         },
         {
           "name": "Burton",
           "url": "https://en.wikipedia.org/wiki/2026–27_Burton_Albion_F.C._season?oldid=1393969883",
-          "checked": "2026-12-30T12:58:20.044Z",
+          "checked": "2026-12-31T13:17:51.702Z",
           "omitted": []
         },
         {
           "name": "Cambridge",
           "url": "https://en.wikipedia.org/wiki/2026–27_Cambridge_United_F.C._season?oldid=1393972590",
-          "checked": "2026-12-30T12:58:21.634Z",
+          "checked": "2026-12-31T13:17:53.189Z",
           "omitted": []
         },
         {
           "name": "Doncaster",
           "url": "https://en.wikipedia.org/wiki/2026–27_Doncaster_Rovers_F.C._season?oldid=1393972618",
-          "checked": "2026-12-30T12:58:23.277Z",
+          "checked": "2026-12-31T13:17:54.662Z",
           "omitted": []
         },
         {
           "name": "Huddersfield",
           "url": "https://en.wikipedia.org/wiki/2026–27_Huddersfield_Town_A.F.C._season?oldid=1393985044",
-          "checked": "2026-12-30T12:58:24.992Z",
+          "checked": "2026-12-31T13:17:55.995Z",
           "omitted": []
         },
         {
           "name": "Leicester",
-          "url": "https://en.wikipedia.org/wiki/2026–27_Leicester_City_F.C._season?oldid=1394006231",
-          "checked": "2026-12-30T12:58:26.761Z",
+          "url": "https://en.wikipedia.org/wiki/2026–27_Leicester_City_F.C._season?oldid=1394128320",
+          "checked": "2026-12-31T13:17:57.735Z",
           "omitted": []
         },
         {
           "name": "Leyton Orient",
           "url": "https://en.wikipedia.org/wiki/2026–27_Leyton_Orient_F.C._season?oldid=1393973543",
-          "checked": "2026-12-30T12:58:28.514Z",
+          "checked": "2026-12-31T13:18:02.333Z",
           "omitted": []
         },
         {
           "name": "Mansfield",
           "url": "https://en.wikipedia.org/wiki/2026–27_Mansfield_Town_F.C._season?oldid=1393984555",
-          "checked": "2026-12-30T12:58:32.007Z",
+          "checked": "2026-12-31T13:18:05.185Z",
           "omitted": []
         },
         {
           "name": "Milton Keynes Dons",
           "url": "https://en.wikipedia.org/wiki/2026–27_Milton_Keynes_Dons_F.C._season?oldid=1393981547",
-          "checked": "2026-12-30T12:58:33.693Z",
+          "checked": "2026-12-31T13:18:06.581Z",
           "omitted": []
         },
         {
           "name": "Notts County",
-          "url": "https://en.wikipedia.org/wiki/2026–27_Notts_County_F.C._season?oldid=1393772207",
-          "checked": "2026-12-30T12:58:35.366Z",
+          "url": "https://en.wikipedia.org/wiki/2026–27_Notts_County_F.C._season?oldid=1394069862",
+          "checked": "2026-12-31T13:18:08.114Z",
           "omitted": []
         },
         {
           "name": "Oxford",
           "url": "https://en.wikipedia.org/wiki/2026–27_Oxford_United_F.C._season?oldid=1393971861",
-          "checked": "2026-12-30T12:58:37.046Z",
+          "checked": "2026-12-31T13:18:09.405Z",
           "omitted": []
         },
         {
           "name": "Peterboro",
-          "url": "https://en.wikipedia.org/wiki/2026–27_Peterborough_United_F.C._season?oldid=1393936762",
-          "checked": "2026-12-30T12:58:38.744Z",
+          "url": "https://en.wikipedia.org/wiki/2026–27_Peterborough_United_F.C._season?oldid=1394072751",
+          "checked": "2026-12-31T13:18:10.842Z",
           "omitted": []
         },
         {
           "name": "Plymouth",
           "url": "https://en.wikipedia.org/wiki/2026–27_Plymouth_Argyle_F.C._season?oldid=1393979536",
-          "checked": "2026-12-30T12:58:40.433Z",
+          "checked": "2026-12-31T13:18:12.330Z",
           "omitted": []
         },
         {
           "name": "Sheffield Weds",
           "url": "https://en.wikipedia.org/wiki/2026–27_Sheffield_Wednesday_F.C._season?oldid=1393935777",
-          "checked": "2026-12-30T12:58:44.041Z",
+          "checked": "2026-12-31T13:18:15.267Z",
           "omitted": []
         },
         {
           "name": "Stevenage",
-          "url": "https://en.wikipedia.org/wiki/2026–27_Stevenage_F.C._season?oldid=1393409823",
-          "checked": "2026-12-30T12:58:45.575Z",
+          "url": "https://en.wikipedia.org/wiki/2026–27_Stevenage_F.C._season?oldid=1394071712",
+          "checked": "2026-12-31T13:18:16.696Z",
           "omitted": []
         },
         {
           "name": "Stockport",
           "url": "https://en.wikipedia.org/wiki/2026–27_Stockport_County_F.C._season?oldid=1393985081",
-          "checked": "2026-12-30T12:58:47.265Z",
+          "checked": "2026-12-31T13:18:18.044Z",
           "omitted": []
         },
         {
           "name": "Wigan",
-          "url": "https://en.wikipedia.org/wiki/2026–27_Wigan_Athletic_F.C._season?oldid=1393940787",
-          "checked": "2026-12-30T12:58:48.909Z",
+          "url": "https://en.wikipedia.org/wiki/2026–27_Wigan_Athletic_F.C._season?oldid=1394070493",
+          "checked": "2026-12-31T13:18:19.527Z",
           "omitted": []
         },
         {
           "name": "Wycombe",
-          "url": "https://en.wikipedia.org/wiki/2026–27_Wycombe_Wanderers_F.C._season?oldid=1393935840",
-          "checked": "2026-12-30T12:58:50.671Z",
+          "url": "https://en.wikipedia.org/wiki/2026–27_Wycombe_Wanderers_F.C._season?oldid=1394084078",
+          "checked": "2026-12-31T13:18:21.067Z",
           "omitted": []
         },
         {
           "name": "Bromley",
           "url": "https://en.wikipedia.org/wiki/2026–27_Bromley_F.C._season?oldid=1393971894",
-          "checked": "2026-12-30T12:58:18.431Z",
+          "checked": "2026-12-31T13:17:50.293Z",
           "omitted": []
         },
         {
           "name": "Luton",
           "url": "https://en.wikipedia.org/wiki/2026–27_Luton_Town_F.C._season?oldid=1393963230",
-          "checked": "2026-12-30T12:58:30.284Z",
+          "checked": "2026-12-31T13:18:03.770Z",
           "omitted": [
             [
               "Luton",
@@ -194,15 +194,15 @@
       "results": {
         "url": "https://en.wikipedia.org/wiki/2026–27_EFL_League_Two?oldid=1393932467",
         "asOf": "2026-12-29",
-        "checked": "2026-12-31T02:51:26.980Z"
+        "checked": "2026-12-31T13:18:21.075Z"
       },
       "leaders": [
         {
-          "checked": "2026-12-31T02:51:26.980Z",
+          "checked": "2026-12-31T13:18:21.075Z",
           "url": "https://en.wikipedia.org/wiki/2026–27_EFL_League_Two?oldid=1393932467"
         },
         {
-          "checked": "2026-12-31T02:51:26.980Z",
+          "checked": "2026-12-31T13:18:21.075Z",
           "url": "https://en.wikipedia.org/wiki/2026–27_EFL_League_Two?oldid=1393932467"
         }
       ],
@@ -210,56 +210,56 @@
       "clubPages": [
         {
           "name": "Accrington",
-          "url": "https://en.wikipedia.org/wiki/2026–27_Accrington_Stanley_F.C._season?oldid=1393775523",
-          "checked": "2026-12-30T12:58:52.738Z",
+          "url": "https://en.wikipedia.org/wiki/2026–27_Accrington_Stanley_F.C._season?oldid=1394073977",
+          "checked": "2026-12-31T13:18:22.678Z",
           "omitted": []
         },
         {
           "name": "Barnet",
-          "url": "https://en.wikipedia.org/wiki/2026–27_Barnet_F.C._season?oldid=1393910867",
-          "checked": "2026-12-30T12:58:54.413Z",
+          "url": "https://en.wikipedia.org/wiki/2026–27_Barnet_F.C._season?oldid=1394088592",
+          "checked": "2026-12-31T13:18:24.109Z",
           "omitted": []
         },
         {
           "name": "Bristol Rvs",
-          "url": "https://en.wikipedia.org/wiki/2026–27_Bristol_Rovers_F.C._season?oldid=1393709804",
-          "checked": "2026-12-30T12:58:56.083Z",
+          "url": "https://en.wikipedia.org/wiki/2026–27_Bristol_Rovers_F.C._season?oldid=1394093686",
+          "checked": "2026-12-31T13:18:25.451Z",
           "omitted": []
         },
         {
           "name": "Cheltenham",
-          "url": "https://en.wikipedia.org/wiki/2026–27_Cheltenham_Town_F.C._season?oldid=1393908264",
-          "checked": "2026-12-30T12:58:57.701Z",
+          "url": "https://en.wikipedia.org/wiki/2026–27_Cheltenham_Town_F.C._season?oldid=1394092451",
+          "checked": "2026-12-31T13:18:26.735Z",
           "omitted": []
         },
         {
           "name": "Chesterfield",
-          "url": "https://en.wikipedia.org/wiki/2026–27_Chesterfield_F.C._season?oldid=1393570893",
-          "checked": "2026-12-30T12:58:59.313Z",
+          "url": "https://en.wikipedia.org/wiki/2026–27_Chesterfield_F.C._season?oldid=1394115339",
+          "checked": "2026-12-31T13:18:28.035Z",
           "omitted": []
         },
         {
           "name": "Colchester",
-          "url": "https://en.wikipedia.org/wiki/2026–27_Colchester_United_F.C._season?oldid=1393911043",
-          "checked": "2026-12-30T12:59:00.867Z",
+          "url": "https://en.wikipedia.org/wiki/2026–27_Colchester_United_F.C._season?oldid=1394086565",
+          "checked": "2026-12-31T13:18:29.370Z",
           "omitted": []
         },
         {
           "name": "Crawley Town",
-          "url": "https://en.wikipedia.org/wiki/2026–27_Crawley_Town_F.C._season?oldid=1393868919",
-          "checked": "2026-12-30T12:59:02.534Z",
+          "url": "https://en.wikipedia.org/wiki/2026–27_Crawley_Town_F.C._season?oldid=1394086653",
+          "checked": "2026-12-31T13:18:30.764Z",
           "omitted": []
         },
         {
           "name": "Crewe",
-          "url": "https://en.wikipedia.org/wiki/2026–27_Crewe_Alexandra_F.C._season?oldid=1393616200",
-          "checked": "2026-12-30T12:59:04.333Z",
+          "url": "https://en.wikipedia.org/wiki/2026–27_Crewe_Alexandra_F.C._season?oldid=1394087149",
+          "checked": "2026-12-31T13:18:32.313Z",
           "omitted": []
         },
         {
           "name": "Exeter",
           "url": "https://en.wikipedia.org/wiki/2026–27_Exeter_City_F.C._season?oldid=1394031960",
-          "checked": "2026-12-30T12:59:05.997Z",
+          "checked": "2026-12-31T13:18:33.614Z",
           "omitted": []
         },
         {
@@ -270,74 +270,74 @@
         },
         {
           "name": "Gillingham",
-          "url": "https://en.wikipedia.org/wiki/2026–27_Gillingham_F.C._season?oldid=1393772990",
-          "checked": "2026-12-30T12:59:09.120Z",
+          "url": "https://en.wikipedia.org/wiki/2026–27_Gillingham_F.C._season?oldid=1394088577",
+          "checked": "2026-12-31T13:18:36.646Z",
           "omitted": []
         },
         {
           "name": "Northampton",
-          "url": "https://en.wikipedia.org/wiki/2026–27_Northampton_Town_F.C._season?oldid=1393701935",
-          "checked": "2026-12-30T12:59:13.962Z",
+          "url": "https://en.wikipedia.org/wiki/2026–27_Northampton_Town_F.C._season?oldid=1394216253",
+          "checked": "2026-12-31T13:18:40.642Z",
           "omitted": []
         },
         {
           "name": "Port Vale",
           "url": "https://en.wikipedia.org/wiki/2026–27_Port_Vale_F.C._season?oldid=1393928243",
-          "checked": "2026-12-30T12:59:16.994Z",
+          "checked": "2026-12-31T13:18:43.321Z",
           "omitted": []
         },
         {
           "name": "Rochdale",
-          "url": "https://en.wikipedia.org/wiki/2026–27_Rochdale_A.F.C._season?oldid=1393614940",
-          "checked": "2026-12-30T12:59:18.669Z",
+          "url": "https://en.wikipedia.org/wiki/2026–27_Rochdale_A.F.C._season?oldid=1394094250",
+          "checked": "2026-12-31T13:18:44.641Z",
           "omitted": []
         },
         {
           "name": "Rotherham",
-          "url": "https://en.wikipedia.org/wiki/2026–27_Rotherham_United_F.C._season?oldid=1393756555",
-          "checked": "2026-12-30T12:59:20.314Z",
+          "url": "https://en.wikipedia.org/wiki/2026–27_Rotherham_United_F.C._season?oldid=1394073995",
+          "checked": "2026-12-31T13:18:45.970Z",
           "omitted": []
         },
         {
           "name": "Salford",
-          "url": "https://en.wikipedia.org/wiki/2026–27_Salford_City_F.C._season?oldid=1393883660",
-          "checked": "2026-12-30T12:59:21.882Z",
+          "url": "https://en.wikipedia.org/wiki/2026–27_Salford_City_F.C._season?oldid=1394094270",
+          "checked": "2026-12-31T13:18:47.409Z",
           "omitted": []
         },
         {
           "name": "Shrewsbury",
-          "url": "https://en.wikipedia.org/wiki/2026–27_Shrewsbury_Town_F.C._season?oldid=1393907745",
-          "checked": "2026-12-30T12:59:23.448Z",
+          "url": "https://en.wikipedia.org/wiki/2026–27_Shrewsbury_Town_F.C._season?oldid=1394090505",
+          "checked": "2026-12-31T13:18:48.942Z",
           "omitted": []
         },
         {
           "name": "Swindon",
-          "url": "https://en.wikipedia.org/wiki/2026–27_Swindon_Town_F.C._season?oldid=1393943068",
-          "checked": "2026-12-30T12:59:25.019Z",
+          "url": "https://en.wikipedia.org/wiki/2026–27_Swindon_Town_F.C._season?oldid=1394070173",
+          "checked": "2026-12-31T13:18:50.291Z",
           "omitted": []
         },
         {
           "name": "Tranmere",
-          "url": "https://en.wikipedia.org/wiki/2026–27_Tranmere_Rovers_F.C._season?oldid=1393771731",
-          "checked": "2026-12-30T12:59:26.726Z",
+          "url": "https://en.wikipedia.org/wiki/2026–27_Tranmere_Rovers_F.C._season?oldid=1394087170",
+          "checked": "2026-12-31T13:18:51.803Z",
           "omitted": []
         },
         {
           "name": "Walsall",
-          "url": "https://en.wikipedia.org/wiki/2026–27_Walsall_F.C._season?oldid=1393946641",
-          "checked": "2026-12-30T12:59:28.416Z",
+          "url": "https://en.wikipedia.org/wiki/2026–27_Walsall_F.C._season?oldid=1394115281",
+          "checked": "2026-12-31T13:18:53.124Z",
           "omitted": []
         },
         {
           "name": "York",
-          "url": "https://en.wikipedia.org/wiki/2026–27_York_City_F.C._season?oldid=1393869355",
-          "checked": "2026-12-30T12:59:29.978Z",
+          "url": "https://en.wikipedia.org/wiki/2026–27_York_City_F.C._season?oldid=1394219958",
+          "checked": "2026-12-31T13:18:54.612Z",
           "omitted": []
         },
         {
           "name": "Grimsby",
-          "url": "https://en.wikipedia.org/wiki/2026–27_Grimsby_Town_F.C._season?oldid=1394024615",
-          "checked": "2026-12-30T12:59:11.106Z",
+          "url": "https://en.wikipedia.org/wiki/2026–27_Grimsby_Town_F.C._season?oldid=1394089040",
+          "checked": "2026-12-31T13:18:38.059Z",
           "omitted": [
             [
               "Oldham",

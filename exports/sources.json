@@ -7,21 +7,21 @@
       "results": {
         "url": "https://en.wikipedia.org/wiki/2026–27_EFL_Championship?oldid=1394442848",
         "asOf": "2027-01-01",
-        "checked": "2027-01-01T22:21:18.795Z"
+        "checked": "2027-01-02T02:46:35.577Z"
       },
       "leaders": [
         {
-          "checked": "2027-01-01T22:21:18.795Z",
+          "checked": "2027-01-02T02:46:35.577Z",
           "url": "https://en.wikipedia.org/wiki/2026–27_EFL_Championship?oldid=1394442848"
         },
         {
-          "checked": "2027-01-01T22:21:18.795Z",
+          "checked": "2027-01-02T02:46:35.577Z",
           "url": "https://en.wikipedia.org/wiki/2026–27_EFL_Championship?oldid=1394442848"
         }
       ],
       "openFootball": {
         "url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.2.json",
-        "checked": "2027-01-01T22:21:18.795Z"
+        "checked": "2027-01-02T02:46:35.577Z"
       },
       "clubPages": [],
       "roster": null
@@ -31,11 +31,11 @@
       "results": {
         "url": "https://en.wikipedia.org/wiki/2026–27_EFL_League_One?oldid=1394443905",
         "asOf": "2027-01-01",
-        "checked": "2027-01-01T22:21:19.492Z"
+        "checked": "2027-01-02T02:46:36.187Z"
       },
       "leaders": [
         {
-          "checked": "2027-01-01T22:21:19.492Z",
+          "checked": "2027-01-02T02:46:36.187Z",
           "url": "https://en.wikipedia.org/wiki/2026–27_EFL_League_One?oldid=1394443905"
         },
         null
@@ -192,9 +192,9 @@
     {
       "division": "eng-league-two",
       "results": {
-        "url": "https://en.wikipedia.org/wiki/2026–27_EFL_League_Two?oldid=1394408409",
+        "url": "https://en.wikipedia.org/wiki/2026–27_EFL_League_Two?oldid=1394453533",
         "asOf": "2027-01-01",
-        "checked": "2027-01-01T22:21:29.307Z"
+        "checked": "2027-01-02T02:46:41.367Z"
       },
       "leaders": [
         {
@@ -202,8 +202,8 @@
           "url": "https://en.wikipedia.org/wiki/2026–27_EFL_League_Two?oldid=1393932467"
         },
         {
-          "checked": "2027-01-01T22:21:29.307Z",
-          "url": "https://en.wikipedia.org/wiki/2026–27_EFL_League_Two?oldid=1394408409"
+          "checked": "2027-01-02T02:46:41.367Z",
+          "url": "https://en.wikipedia.org/wiki/2026–27_EFL_League_Two?oldid=1394453533"
         }
       ],
       "openFootball": null,
